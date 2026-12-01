@@ -9,6 +9,10 @@ Práctica del TOEFL ITP por sección (Listening, Structure, Written Expression, 
 - El progreso y las preguntas marcadas se guardan en el navegador de cada persona.
 - Para usarlo sin internet: descarga el repositorio y abre `index.html`.
 
+## Modo examen
+
+`exam.html` simula el TOEFL ITP con preguntas que no están en el drill: audio una sola vez, cronómetro por sección, sin pistas, y al final un puntaje estimado con la revisión del profesor. Tiene tres modos: 15 minutos, 45 minutos y completo (formato real: 50 + 40 + 50 preguntas).
+
 ## Archivos
 
 | Archivo | Contenido |
@@ -23,4 +27,6 @@ Práctica del TOEFL ITP por sección (Listening, Structure, Written Expression, 
 | `strategy.js` | Método general por tipo de pregunta (todas las secciones) |
 | `hints-structure.js`, `hints-written.js`, `hints-reading.js` | Pista del profesor antes de responder |
 | `teach-reading.js` | Explicación paso a paso del profesor (Reading) |
+| `exam.html` | Modo examen |
+| `exam1-listening.js`, `exam1-grammar.js`, `exam1-reading.js` | Examen 1 (140 preguntas exclusivas del modo examen) |
 | `teach-listening.js` | Pista y explicación paso a paso del profesor (Listening) |
