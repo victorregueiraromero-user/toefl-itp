@@ -80,7 +80,19 @@ const BC=[
 [/./,"Detalle","La correcta parafrasea el audio. Si una opción mezcla dos datos reales (un lugar con la fecha de otro), es trampa."]];
 
 const pick=(list,t)=>list.find(([re])=>re.test(t));
+const SW={
+S:["Structure",["Antes de mirar las opciones, encuentra el **sujeto** y el **verbo principal** de la oración. La mayoría de las respuestas se decide con esto.",
+"Si ya hay sujeto y verbo, lo que falta NO puede llevar otro verbo conjugado (piensa en -ing, participio, sustantivo o una cláusula con which/who).",
+"Si falta el verbo, busca uno conjugado que concuerde con el sujeto. Si falta el sujeto, busca solo un sustantivo.",
+"Revisa palabras pareja: both/and, either/or, not only/but also, so/that, the more/the more.",
+"Cuidado con las opciones largas con palabras de más (it, that, there): casi siempre son incorrectas."]],
+W:["Written Expression",["Encuentra el sujeto y el verbo principal y revisa que concuerden (singular/plural, tiempo verbal).",
+"Revisa las cuatro partes subrayadas una por una con preguntas fijas: ¿forma correcta? (sustantivo, adjetivo, adverbio), ¿singular o plural?, ¿preposición correcta?",
+"Las partes no subrayadas siempre están bien: úsalas como pistas (palabras de tiempo como yesterday, since, last).",
+"Errores más comunes en el ITP: concordancia, forma de la palabra, paralelismo en listas, verbo después de modal o auxiliar, y palabras duplicadas.",
+"Si no encuentras el error en 30 segundos, elige la sospechosa y sigue."]]};
 return function(q){
+  if(SW[q.sec])return {t:SW[q.sec][0],s:SW[q.sec][1]};
   if(q.sec==="R"){const [,t,s]=pick(R,q.topic);return {t,s}}
   if(q.sec!=="L")return null;
   if(q.part==="Part A"){const [,t,s]=pick(A,q.topic);return {t:"Part A: "+t,s:[s,...A_GEN]}}

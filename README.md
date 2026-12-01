@@ -20,4 +20,7 @@ Práctica del TOEFL ITP por sección (Listening, Structure, Written Expression, 
 | `bank-reading.js` | Lecturas y sus preguntas |
 | `bank-hard.js` | Preguntas difíciles de todas las secciones |
 | `bank-easy.js` | Preguntas fáciles de gramática (Structure y Written Expression) |
-| `strategy.js` | Estrategias de examen por tipo de pregunta (Listening y Reading) |
+| `strategy.js` | Método general por tipo de pregunta (todas las secciones) |
+| `hints-structure.js`, `hints-written.js`, `hints-reading.js` | Pista del profesor antes de responder |
+| `teach-reading.js` | Explicación paso a paso del profesor (Reading) |
+| `teach-listening.js` | Pista y explicación paso a paso del profesor (Listening) |
