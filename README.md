@@ -1,0 +1,21 @@
+# TOEFL ITP Drill
+
+Práctica del TOEFL ITP por sección (Listening, Structure, Written Expression, Reading), con filtro de dificultad y explicación en español de cada respuesta.
+
+**Usar en línea:** https://victorregueiraromero-user.github.io/toefl-itp/
+
+- 272 preguntas originales con el formato del TOEFL ITP (no son preguntas oficiales de ETS).
+- El Listening usa la voz en inglés del navegador (mejor en Chrome o Safari).
+- El progreso y las preguntas marcadas se guardan en el navegador de cada persona.
+- Para usarlo sin internet: descarga el repositorio y abre `index.html`.
+
+## Archivos
+
+| Archivo | Contenido |
+|---|---|
+| `index.html` | La aplicación y las primeras 54 preguntas |
+| `bank-listening.js` | Listening Part A, B y C |
+| `bank-structure.js` | Structure |
+| `bank-written.js` | Written Expression |
+| `bank-reading.js` | Lecturas y sus preguntas |
+| `bank-hard.js` | Preguntas difíciles de todas las secciones |

@@ -1,0 +1,612 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>TOEFL ITP Drill</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;500;600;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet">
+<style>
+/* VOICE everyday study tool
+   IDEA the TOEFL ITP answer sheet: one item per card, pencil bubbles that fill in graphite
+   PICTURE the question card itself, large, with the bubbles and the graded explanation
+   COLOUR white paper ground, graphite ink, answer-sheet blue, green and red only for grading
+   TYPE Public Sans for the interface + Source Serif 4 for test text
+   LAYOUT title and filters on top, card full width; reading splits passage | question from 900px; phone stacks */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121417);--ink:light-dark(#15171c,#eceef2);--mut:light-dark(#5b606d,#a0a6b3);--line:light-dark(#dde1e8,#2d3139);--soft:light-dark(#f3f5f9,#1a1d22);--acc:light-dark(#1f47d1,#86a2ff);--accbg:light-dark(#eaf0ff,#1a2240);--ok:light-dark(#0d7440,#55d391);--okbg:light-dark(#e7f5ed,#122519);--bad:light-dark(#bf2f1b,#ff8270);--badbg:light-dark(#fcebe7,#2b1714);--gr:light-dark(#2a2d33,#e2e5ea)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 "Public Sans",system-ui,sans-serif;overflow-x:clip;margin:0}
+button,select{font:inherit;color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding-block:28px 56px;padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+header{display:flex;flex-wrap:wrap;gap:16px;align-items:flex-end;justify-content:space-between;padding-bottom:18px;border-bottom:1px solid var(--line)}
+h1{font-size:clamp(30px,4.4vw,44px);line-height:1.05;letter-spacing:-.02em;margin:0;font-weight:800}
+.sub{color:var(--mut);margin:6px 0 0;font-size:15px}
+.goal{display:flex;gap:18px;flex-wrap:wrap}
+.goal div{font-size:13px;color:var(--mut)}
+.goal b{display:block;font-size:22px;color:var(--ink);font-variant-numeric:tabular-nums}
+.bar{display:flex;flex-wrap:wrap;gap:8px;align-items:center;padding:16px 0}
+.chip{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:8px 12px;cursor:pointer;min-height:40px;font-size:15px}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip small{opacity:.7;margin-left:4px}
+.lbl{font-size:14px;color:var(--mut);margin-left:10px}
+.chk{display:flex;align-items:center;gap:6px;font-size:15px;padding:0 6px;cursor:pointer}
+.chk input{width:18px;height:18px;accent-color:var(--acc)}
+.primary{background:var(--acc);color:#fff;border:0;border-radius:8px;padding:10px 18px;font-weight:600;cursor:pointer;min-height:42px}
+.primary:disabled{opacity:.4;cursor:default}
+.card{border:1px solid var(--line);border-radius:14px;background:var(--bg);box-shadow:0 1px 0 var(--line)}
+.top{display:grid;grid-template-columns:auto 1fr auto;gap:12px;align-items:center;padding:14px 16px;border-bottom:1px solid var(--line)}
+.nav{display:flex;gap:8px}
+.btn{border:1px solid var(--line);background:var(--bg);border-radius:8px;padding:8px 14px;cursor:pointer;min-height:40px}
+.btn:hover:not(:disabled){background:var(--soft)}
+.btn:disabled{opacity:.4;cursor:default}
+.btn[aria-pressed=true]{color:#c98a00;border-color:#c98a00}
+.count{text-align:center}
+.count b{font-size:28px;font-variant-numeric:tabular-nums}
+.count span{color:var(--mut);font-size:18px}
+.stats{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums}
+.stats b{color:var(--ink);font-size:15px}
+.stats .g b{color:var(--ok)}.stats .r b{color:var(--bad)}
+.body{padding:20px clamp(16px,3vw,28px) 24px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}
+.tag{font-size:13px;border:1px solid var(--line);border-radius:99px;padding:3px 10px;color:var(--mut)}
+.tag.sec{background:var(--accbg);color:var(--acc);border-color:transparent;font-weight:600}
+.split{display:grid;gap:22px}
+@media(min-width:900px){.split.has-p{grid-template-columns:minmax(0,1.05fr) minmax(0,1fr)}.split.has-p .passage{position:sticky;top:12px;max-height:78vh;overflow:auto}}
+.passage{background:var(--soft);border-radius:10px;padding:18px 20px;font:17px/1.65 "Source Serif 4",Georgia,serif}
+.passage h3{font:600 15px "Public Sans",sans-serif;margin:0 0 8px;color:var(--mut)}
+.passage p{margin:0 0 12px;display:grid;grid-template-columns:22px 1fr;gap:6px}
+.passage p i{font:600 13px "Public Sans",sans-serif;color:var(--mut);font-style:normal;padding-top:4px}
+.passage p.hl{background:color-mix(in srgb,var(--acc) 10%,transparent);border-radius:6px;margin-inline:-8px;padding:4px 8px}
+.audio{display:flex;flex-wrap:wrap;gap:10px;align-items:center;background:var(--soft);border-radius:10px;padding:14px 16px;margin-bottom:6px}
+.play{display:flex;align-items:center;gap:10px;background:var(--ink);color:var(--bg);border:0;border-radius:99px;padding:10px 20px 10px 14px;cursor:pointer;font-weight:600;min-height:44px}
+.play svg{width:20px;height:20px}
+.audio select{border:1px solid var(--line);border-radius:8px;padding:8px;background:var(--bg);min-height:40px}
+.audio .note{font-size:13px;color:var(--mut);flex-basis:100%}
+.tx{margin:10px 0 0;padding:12px 16px;border-left:3px solid var(--line);font:16px/1.6 "Source Serif 4",Georgia,serif}
+.tx div{margin-bottom:4px}.tx b{font:600 13px "Public Sans",sans-serif;color:var(--mut);margin-right:6px}
+.q{font:600 clamp(18px,2.2vw,21px)/1.45 "Source Serif 4",Georgia,serif;margin:16px 0 14px}
+.inst{font-size:14px;color:var(--mut);margin:14px 0 -6px}
+.sent{font:clamp(19px,2.4vw,22px)/2.6 "Source Serif 4",Georgia,serif;margin:10px 0 14px}
+.seg{position:relative;text-decoration:underline 1.5px;text-underline-offset:5px;white-space:nowrap}
+.seg i{position:absolute;left:50%;top:1.55em;transform:translateX(-50%);font:600 12px/1 "Public Sans",sans-serif;font-style:normal;color:var(--acc)}
+.opts{display:grid;gap:10px}
+.opt{display:grid;grid-template-columns:28px 1fr 26px;gap:12px;align-items:center;text-align:left;border:1px solid var(--line);border-radius:10px;background:var(--bg);padding:14px 16px;cursor:pointer;font-size:17px;line-height:1.45}
+.opt:hover:not(:disabled){border-color:var(--mut)}
+.opt:disabled{cursor:default}
+.opt .l{font-weight:800;color:var(--acc)}
+.bub{width:24px;height:24px;border-radius:50%;border:2px solid var(--mut);display:grid;place-items:center;font-size:11px;font-weight:700;color:var(--mut)}
+.opt.sel{border-color:var(--gr);box-shadow:inset 0 0 0 1px var(--gr)}
+.opt.sel .bub{background:var(--gr);border-color:var(--gr);color:var(--bg)}
+.opt.right{border-color:var(--ok);background:var(--okbg)}
+.opt.right .bub{border-color:var(--ok)}
+.opt.right.sel .bub{background:var(--ok)}
+.opt.wrong{border-color:var(--bad);background:var(--badbg)}
+.opt.wrong .bub{background:var(--bad);border-color:var(--bad)}
+.foot{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px}
+.foot span{color:var(--mut);font-size:14px}
+.fb{margin-top:18px;border-radius:10px;padding:16px 18px;border:1px solid}
+.fb.ok{background:var(--okbg);border-color:var(--ok)}
+.fb.bad{background:var(--badbg);border-color:var(--bad)}
+.fb h4{margin:0 0 6px;font-size:18px}
+.fb.ok h4{color:var(--ok)}.fb.bad h4{color:var(--bad)}
+.fb p{margin:6px 0}
+.fb ul{list-style:none;padding:0;margin:12px 0 0;display:grid;gap:8px}
+.fb li{display:grid;grid-template-columns:24px 1fr;gap:8px;font-size:15px;background:var(--bg);border-radius:8px;padding:8px 10px}
+.fb li b.l{color:var(--acc)}
+.fb li.c b.l{color:var(--ok)}
+.fb li em{font-style:normal;color:var(--mut)}
+.trap{margin-top:12px!important;font-size:15px;padding:10px 12px;border-radius:8px;background:var(--bg);border:1px dashed var(--mut)}
+.prog{margin-top:28px;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px 28px}
+.prog h2{grid-column:1/-1;font-size:18px;margin:0;display:flex;justify-content:space-between;align-items:baseline}
+.row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 10px;font-size:14px}
+.row .t{height:8px;border-radius:4px;background:var(--soft);grid-column:1/-1;overflow:hidden}
+.row .t i{display:block;height:100%;background:var(--acc);border-radius:4px}
+.row b{font-variant-numeric:tabular-nums}
+.link{background:none;border:0;color:var(--mut);text-decoration:underline;cursor:pointer;font-size:13px;padding:4px}
+details{margin-top:18px;font-size:15px;color:var(--mut)}
+details summary{cursor:pointer}
+kbd{border:1px solid var(--line);border-radius:4px;padding:0 5px;font-size:13px}
+.end{text-align:center;padding:40px 16px}
+.end b{font-size:56px;display:block;line-height:1}
+@media(max-width:600px){.top{grid-template-columns:1fr 1fr;}.count{grid-column:1/-1;order:-1}.nav:last-child{justify-content:flex-end}.opt{font-size:16px;padding:12px}}
+@media(prefers-reduced-motion:no-preference){.opt,.bub{transition:background .15s,border-color .15s}}
+</style>
+
+<div class="wrap">
+  <header>
+    <div>
+      <h1>TOEFL ITP Drill</h1>
+      <p class="sub">Práctica por sección con explicación en español. Meta: 450 / 677.</p>
+    </div>
+    <div class="goal">
+      <div><b>140</b>preguntas en el examen</div>
+      <div><b>115</b>minutos aprox.</div>
+      <div><b>450</b>tu meta</div>
+    </div>
+  </header>
+
+  <div class="bar" id="bar"></div>
+  <div class="card" id="card"></div>
+  <section class="prog" id="prog"></section>
+
+  <details>
+    <summary>Atajos de teclado y cómo funciona el audio</summary>
+    <p><kbd>A</kbd>-<kbd>D</kbd> o <kbd>1</kbd>-<kbd>4</kbd> eligen opción, <kbd>Enter</kbd> revisa, <kbd>←</kbd> <kbd>→</kbd> navegan, <kbd>P</kbd> reproduce el audio.</p>
+    <p>El Listening usa la voz en inglés de tu navegador (funciona mejor en Chrome o Safari). En el examen real escuchas cada audio una sola vez y no ves la transcripción: intenta responder con un solo play.</p>
+    <p>Tu progreso y las preguntas marcadas con estrella se guardan en este navegador.</p>
+  </details>
+</div>
+
+<script src="bank-listening.js"></script>
+<script src="bank-structure.js"></script>
+<script src="bank-written.js"></script>
+<script src="bank-reading.js"></script>
+<script src="bank-hard.js"></script>
+<script>
+{
+const SEC={L:"Listening",S:"Structure",W:"Written Expression",R:"Reading"};
+const SPK={W:"Woman",M:"Man",N:"Narrator",P:"Professor"};
+
+const P={
+monarch:{t:"The Monarch Migration",p:[
+"Every autumn, millions of monarch butterflies leave Canada and the northern United States and fly south. Their journey can be more than 4,000 kilometers long. They travel to the mountains of central Mexico, where they spend the winter in forests of tall fir trees. Thousands of butterflies often rest on a single tree, and the branches look orange instead of green.",
+"The butterflies that make this trip are different from the ones born in early summer. A summer monarch lives only two to six weeks. However, the monarchs that migrate can live up to eight months. They do not lay eggs right away, so they can save their energy for the long flight.",
+"Scientists are still studying how monarchs find their way. One important tool is the sun. The butterflies use its position in the sky, together with an internal clock, to keep flying in the correct direction. This is remarkable because no single butterfly has ever made the trip before.",
+"In spring, the monarchs fly north again. On the way, they stop to lay eggs on milkweed, the only plant their caterpillars can eat. The new generation continues the journey. In this way, it takes several generations to complete the return trip."]},
+sleep:{t:"Why We Sleep",p:[
+"Most people spend about one third of their lives asleep. For a long time, scientists thought that sleep was simply a time when the body and the brain rested. Today, we know that the brain stays very active during the night.",
+"One of the most important jobs of sleep is to help us remember. During the day, we receive a huge amount of new information. While we sleep, the brain sorts this information. It keeps what is useful and moves it into long-term memory. This is why students who sleep well after studying often remember more than students who stay up all night.",
+"Sleep also helps the body. During deep sleep, the body repairs muscles and produces important hormones. People who do not get enough sleep are more likely to get sick, because their immune system becomes weaker.",
+"Experts recommend that most adults sleep seven to nine hours each night, while teenagers need even more. Unfortunately, many people use their phones late at night. The light from screens can make it harder to fall asleep."]}
+};
+
+const CONV=[["W","Hi, Mr. Lopez. I want to take the biology lab this semester, but the online system says the class is full."],["M","Yes, that lab fills up quickly. But there is a waiting list. If a student drops the class in the first week, the next person on the list gets the place."],["W","How many people are on the list now?"],["M","Three. You would be number four."],["W","Hmm. Is there any other option?"],["M","There's a new evening section on Thursdays. It just opened, so it still has space."],["W","Thursdays work for me. My job ends at five."],["M","Great. The lab starts at six thirty, so you'll have time. I can register you right now."]];
+const TALK=[["P","Today we're going to talk about how honeybees communicate. When a worker bee finds a good group of flowers, she returns to the hive and performs a special movement called the waggle dance. The direction of the dance tells the other bees which way to fly, using the sun as a reference. The length of the dance shows how far away the flowers are. A longer dance means a longer distance. Amazingly, the other bees can find the flowers without ever seeing them first."]];
+
+const Q=[
+// ---------- LISTENING ----------
+{id:"L1",sec:"L",part:"Part A",diff:"Fácil",topic:"Rechazo amable",lines:[["W","Do you want to go to the movies tonight?"],["M","I wish I could, but I have a chemistry exam tomorrow morning."]],q:"What does the man mean?",a:1,o:[
+["He will go to the movies with her.","'I wish I could' significa que NO puede ir."],
+["He needs to prepare for a test.",""],
+["He doesn't enjoy movies.","Nunca dice que no le gusten; dice que no puede."],
+["His exam was this morning.","Dice 'tomorrow morning', no hoy."]],
+why:"'I wish I could, but...' es un **rechazo amable**: le gustaría ir, pero tiene examen mañana, así que debe estudiar.",trap:"I wish I could = no puedo. Aparece mucho en Part A."},
+{id:"L2",sec:"L",part:"Part A",diff:"Fácil",topic:"Inferencia",lines:[["M","Have you finished the report for Professor Hall?"],["W","Not yet, but I'm almost done."]],q:"What does the woman mean?",a:1,o:[
+["She hasn't started the report.","'Not yet' solo indica que aún no termina; 'almost done' dice que ya casi."],
+["She will finish the report soon.",""],
+["She finished it yesterday.","Contradice 'Not yet'."],
+["She doesn't want to write it.","No expresa ninguna opinión negativa."]],
+why:"'Almost done' = **casi terminado**. La idea es que lo termina pronto.",trap:"Las respuestas correctas suelen parafrasear (almost done = finish soon), no repetir palabras."},
+{id:"L3",sec:"L",part:"Part A",diff:"Media",topic:"Idiom de acuerdo",lines:[["W","This soup is way too salty."],["M","You can say that again."]],q:"What does the man mean?",a:1,o:[
+["He wants her to repeat what she said.","Trampa literal: suena a 'repítelo', pero es una expresión idiomática."],
+["He agrees that the soup is too salty.",""],
+["He didn't hear her.","No hay nada que indique que no escuchó."],
+["He thinks the soup needs more salt.","Es lo contrario: está de acuerdo en que tiene demasiada."]],
+why:"'You can say that again' es una expresión de **acuerdo total**: 'tienes toda la razón'.",trap:"Idioms de acuerdo frecuentes: You can say that again, Tell me about it, You said it, I'll say."},
+{id:"L4",sec:"L",part:"Part A",diff:"Fácil",topic:"Sugerencia",lines:[["M","I can't find my keys anywhere."],["W","Have you looked in your jacket pocket?"]],q:"What does the woman suggest?",a:2,o:[
+["Buying new keys","Ella no menciona comprar nada."],
+["Asking a friend for help","No habla de amigos."],
+["Checking his jacket",""],
+["Looking under the table","Nunca menciona la mesa."]],
+why:"Una pregunta como 'Have you looked in...?' funciona como **sugerencia**: revisa tu chaqueta.",trap:"Preguntas con 'Have you tried...?', 'Why don't you...?', 'How about...?' son sugerencias."},
+{id:"L5",sec:"L",part:"Part A",diff:"Media",topic:"Idiom de sorpresa",lines:[["W","Did you hear? Professor Smith canceled today's class."],["M","Really? That's news to me."]],q:"What does the man mean?",a:1,o:[
+["He read about it in the news.","Trampa de palabra: 'news' aquí no es el noticiero."],
+["He didn't know the class was canceled.",""],
+["He already knew about it.","Es lo contrario de lo que dice."],
+["He will call Professor Smith.","No lo menciona."]],
+why:"'That's news to me' = **no lo sabía**, me entero ahora.",trap:"Si una opción repite una palabra exacta del audio (news), sospecha."},
+{id:"L6",sec:"L",part:"Part A",diff:"Media",topic:"Inferencia",lines:[["M","Should I take the bus to the art museum?"],["W","Why bother? It's only two blocks from here."]],q:"What does the woman imply?",a:3,o:[
+["The bus is faster.","Ella no compara velocidades."],
+["The museum is closed.","No dice nada del horario."],
+["She will drive him there.","No ofrece llevarlo."],
+["The man should walk.",""]],
+why:"'Why bother?' = **no vale la pena**. Si está a dos cuadras, la implicación es que puede ir caminando.",trap:"'Imply' = la respuesta no se dice directamente; debes deducirla."},
+{id:"L7",sec:"L",part:"Part A",diff:"Fácil",topic:"Contraste con but",lines:[["W","How was the new restaurant?"],["M","The food was excellent, but I won't be going back. The waiters ignored us for almost an hour."]],q:"What does the man mean?",a:0,o:[
+["He didn't like the service.",""],
+["The food was bad.","Dijo que la comida fue 'excellent'."],
+["He will return soon.","Dijo 'I won't be going back'."],
+["The restaurant was empty.","No lo menciona."]],
+why:"Lo importante viene **después de 'but'**: los meseros los ignoraron, así que el problema fue el servicio.",trap:"En Part A, la información clave suele estar después de but, however o actually."},
+{id:"L8",sec:"L",part:"Part A",diff:"Media",topic:"Condicional",lines:[["M","Could I borrow your notes from yesterday's lecture?"],["W","I would if I could. I missed it too."]],q:"What does the woman mean?",a:2,o:[
+["She will lend him her notes.","'I would if I could' significa que no puede."],
+["She doesn't want to help him.","Sí quiere ('I would'), pero no puede."],
+["She doesn't have notes because she was absent.",""],
+["The lecture was canceled.","Ella faltó; la clase sí ocurrió."]],
+why:"'I missed it too' = **ella también faltó**, por eso no tiene apuntes.",trap:"I would if I could / I wish I could = negativa por imposibilidad, no por falta de ganas."},
+{id:"L9",sec:"L",part:"Part A",diff:"Fácil",topic:"Petición",lines:[["W","I'm heading to the library. Do you need anything?"],["M","Now that you mention it, could you return this book for me?"]],q:"What does the man want the woman to do?",a:1,o:[
+["Buy him a book","'Return' es devolver, no comprar."],
+["Take a book back to the library",""],
+["Study with him","No lo pide."],
+["Mention his name to the librarian","Trampa: repite 'mention' del audio."]],
+why:"'Return this book' = **devolver el libro** a la biblioteca.",trap:"return = devolver; take back = devolver. Es una paráfrasis típica."},
+{id:"L10",sec:"L",part:"Part A",diff:"Media",topic:"Idiom",lines:[["M","Are you going to Mark's party on Saturday?"],["W","I wouldn't miss it for the world."]],q:"What does the woman mean?",a:0,o:[
+["She will definitely go.",""],
+["She will miss the party.","Trampa: escuchas 'miss' pero la frase es negativa: no se la perdería."],
+["She is traveling around the world.","Trampa: repite 'world'."],
+["She doesn't know Mark.","No lo dice."]],
+why:"'I wouldn't miss it for the world' = **no me lo perdería por nada**. Irá seguro.",trap:"Cuando una opción repite palabras del audio (miss, world), casi siempre es incorrecta."},
+{id:"L11",sec:"L",part:"Part B",diff:"Media",topic:"Problema principal",lines:CONV,q:"What is the woman's problem?",a:1,o:[
+["She can't find the biology building.","No habla de ubicación."],
+["The lab she wants is full.",""],
+["She failed her biology class.","No menciona calificaciones."],
+["She has to work on Thursdays.","Dice que los jueves SÍ le funcionan."]],
+why:"Al inicio dice: 'the online system says the class is full'. El **problema** casi siempre aparece en las primeras líneas.",trap:"Pregunta de 'problem' o 'main topic': concéntrate en el principio de la conversación."},
+{id:"L12",sec:"L",part:"Part B",diff:"Media",topic:"Detalle",lines:CONV,q:"According to the advisor, what happens if a student drops the class?",a:3,o:[
+["The class is canceled.","No se dice."],
+["The woman becomes number three.","Ella sería la número cuatro; el número no cambia por eso."],
+["The lab moves to Thursday.","La sección del jueves es otra, nueva."],
+["The next student on the waiting list gets the place.",""]],
+why:"El asesor dice: 'the next person on the list gets the place'.",trap:"'According to' = respuesta literal (parafraseada) del audio. No infieras."},
+{id:"L13",sec:"L",part:"Part B",diff:"Media",topic:"Qué hará después",lines:CONV,q:"What will the woman probably do next?",a:2,o:[
+["Wait for someone to drop the class","Hay tres personas antes que ella; acepta otra opción."],
+["Change her work schedule","Su trabajo termina a las 5 y el lab empieza a las 6:30; no necesita cambiarlo."],
+["Register for the Thursday evening lab",""],
+["Take biology next year","No lo menciona."]],
+why:"Dice 'Thursdays work for me' y el asesor ofrece 'I can register you right now'. Lo más probable es que se **inscriba en la sección del jueves**.",trap:"Preguntas de 'do next': la respuesta está en las últimas líneas."},
+{id:"L14",sec:"L",part:"Part C",diff:"Media",topic:"Idea principal",lines:TALK,q:"What is the talk mainly about?",a:1,o:[
+["How bees make honey","Nunca habla de miel."],
+["How bees tell other bees where food is",""],
+["Why bees are in danger","No menciona peligros."],
+["How flowers grow","Las flores solo son el destino."]],
+why:"Desde la primera frase: 'how honeybees communicate'. Todo explica cómo el baile indica **dónde están las flores**.",trap:"La primera oración de una charla (Part C) casi siempre anuncia el tema."},
+{id:"L15",sec:"L",part:"Part C",diff:"Difícil",topic:"Detalle",lines:TALK,q:"According to the professor, what does the length of the dance show?",a:0,o:[
+["How far away the flowers are",""],
+["Which direction to fly","Eso lo indica la dirección del baile, no su duración."],
+["How many flowers there are","No se dice."],
+["What time of day it is","El sol es la referencia de dirección, no de hora."]],
+why:"'The length of the dance shows how far away the flowers are. A longer dance means a longer distance.'",trap:"Dos datos parecidos en el audio (dirección vs. duración) = el examen preguntará por uno y pondrá el otro como trampa."},
+
+// ---------- STRUCTURE ----------
+{id:"S1",sec:"S",part:"Structure",diff:"Media",topic:"Aposición",q:"Jupiter, _____ planet in the solar system, is made mostly of hydrogen and helium.",a:0,o:[
+["the largest",""],
+["it is the largest","Agrega sujeto y verbo: quedan dos oraciones pegadas sin conector."],
+["is the largest","Agrega un segundo verbo; la oración ya tiene 'is made'."],
+["which the largest","'which' necesita verbo: 'which is the largest'."]],
+why:"Entre comas va una **aposición**: un sustantivo que describe a Jupiter. La oración ya tiene sujeto (Jupiter) y verbo (is made).",trap:"Si la oración ya tiene sujeto + verbo, lo que va entre comas suele ser una aposición o una cláusula reducida."},
+{id:"S2",sec:"S",part:"Structure",diff:"Fácil",topic:"Voz pasiva",q:"Coffee _____ to Europe in the seventeenth century.",a:1,o:[
+["introduced","Activa: diría que el café introdujo algo."],
+["was introduced",""],
+["it was introduced","'it' repite el sujeto (Coffee it was...)."],
+["introducing","Una forma -ing sola no es verbo principal."]],
+why:"Falta el verbo principal. El café no introduce: **fue introducido**. Voz pasiva: was + participio.",trap:"Pregúntate: ¿el sujeto hace la acción o la recibe? Si la recibe, pasiva."},
+{id:"S3",sec:"S",part:"Structure",diff:"Difícil",topic:"Inversión",q:"Not only _____ flowers, but they also eat insects that damage crops.",a:1,o:[
+["bats pollinate","Orden normal; después de 'Not only' al inicio no se permite."],
+["do bats pollinate",""],
+["bats do pollinate","El auxiliar va antes del sujeto, no después."],
+["pollinate bats","Cambia el significado: 'polinizan murciélagos'."]],
+why:"Con **Not only** al inicio hay **inversión**, como en una pregunta: auxiliar + sujeto + verbo (do bats pollinate).",trap:"Not only, Never, Rarely, Seldom, Hardly al inicio = orden de pregunta."},
+{id:"S4",sec:"S",part:"Structure",diff:"Media",topic:"Doble comparativo",q:"The more you practice listening, _____ it becomes.",a:1,o:[
+["easier","Falta 'the'."],
+["the easier",""],
+["the more easy","'easy' hace 'easier', no 'more easy'."],
+["easiest","Superlativo; aquí se describe un cambio proporcional."]],
+why:"Estructura: **The + comparativo..., the + comparativo**. Si empieza con 'The more', la segunda parte también lleva 'the'.",trap:"'The more... the more', 'The bigger... the better'. Siempre en pareja."},
+{id:"S5",sec:"S",part:"Structure",diff:"Fácil",topic:"Conectores",q:"_____ water freezes, it expands.",a:0,o:[
+["When",""],
+["It is when","Agrega sujeto y verbo extra; la oración se rompe."],
+["Because of","Va con sustantivo (because of the cold), no con cláusula."],
+["During","También va con sustantivo (during the winter)."]],
+why:"Hay dos cláusulas (water freezes / it expands). Necesitas un **conector de cláusulas** como When.",trap:"Cláusula (sujeto + verbo): because, when, although. Sustantivo: because of, during, despite."},
+{id:"S6",sec:"S",part:"Structure",diff:"Media",topic:"Cláusula con that",q:"Most scientists agree _____ birds evolved from dinosaurs.",a:1,o:[
+["what","'what' se usa cuando a la cláusula le falta algo (what they found). Aquí está completa."],
+["that",""],
+["which","'which' describe un sustantivo anterior; aquí no hay."],
+["it","'agree it birds...' no es gramatical."]],
+why:"Después de agree, believe, think, say, una oración completa se introduce con **that**.",trap:"Lo que sigue está completo: that. Le falta sujeto u objeto: what."},
+{id:"S7",sec:"S",part:"Structure",diff:"Difícil",topic:"Inversión",q:"Rarely _____ snow in Miami.",a:1,o:[
+["there is","Orden normal, no permitido después de Rarely al inicio."],
+["is there",""],
+["there has","'there has snow' no existe; sería 'there has been'."],
+["it is","'it is snow' significa 'eso es nieve'."]],
+why:"**Rarely** al inicio exige inversión: 'there is' se convierte en 'is there'.",trap:"Misma familia que Not only: palabras negativas al inicio invierten."},
+{id:"S8",sec:"S",part:"Structure",diff:"Media",topic:"Cláusula reducida",q:"The book _____ on the table belongs to my teacher.",a:1,o:[
+["lies","Dos verbos conjugados sin conector (lies... belongs)."],
+["lying",""],
+["is lying","'is lying' y 'belongs' compiten como verbo principal."],
+["it lies","Agrega sujeto y verbo."]],
+why:"El verbo principal es **belongs**. El hueco describe al libro: the book that is lying → the book **lying**.",trap:"Cuenta los verbos conjugados: una cláusula, un verbo. Si el principal ya está, el hueco va con -ing o participio."},
+{id:"S9",sec:"S",part:"Structure",diff:"Fácil",topic:"Pronombre relativo",q:"Penguins are birds _____ cannot fly.",a:2,o:[
+["they","Crea dos oraciones sin conector."],
+["who","'who' es para personas."],
+["that",""],
+["what","'what' nunca va justo después de un sustantivo."]],
+why:"Cláusula relativa que describe 'birds' (animales): **that** o which.",trap:"who = personas; which / that = cosas y animales."},
+{id:"S10",sec:"S",part:"Structure",diff:"Fácil",topic:"Superlativo",q:"Mount Everest is _____ mountain in the world.",a:1,o:[
+["higher","Comparativo: es para comparar dos cosas."],
+["the highest",""],
+["the most high","Adjetivo corto: highest, no 'most high'."],
+["highest","Falta 'the'."]],
+why:"Uno contra todos ('in the world') = **superlativo**: the + -est.",trap:"'in the world', 'of all', 'ever' = superlativo con the."},
+{id:"S11",sec:"S",part:"Structure",diff:"Difícil",topic:"Frase participial",q:"_____ in 1876, the telephone changed the way people communicate.",a:0,o:[
+["Invented",""],
+["It was invented","Oración completa antes de la coma, sin conector."],
+["Inventing","Activo: el teléfono estaría inventando algo."],
+["Was invented","Verbo sin sujeto."]],
+why:"Frase participial al inicio. El sujeto (the telephone) **fue inventado**: significado pasivo, participio 'Invented'.",trap:"El sujeto después de la coma hace o recibe la acción de la frase inicial. Si la recibe: -ed."},
+{id:"S12",sec:"S",part:"Structure",diff:"Media",topic:"Tercer condicional",q:"If the students had studied more, they _____ the test.",a:2,o:[
+["would pass","Segundo condicional; no combina con 'had studied'."],
+["will pass","Primer condicional; situación real o futura."],
+["would have passed",""],
+["had passed","'had passed' va en la parte del if, no en el resultado."]],
+why:"Pasado irreal: **If + had + participio, would have + participio**.",trap:"had studied → would have passed. Memoriza las parejas de condicionales."},
+{id:"S13",sec:"S",part:"Structure",diff:"Media",topic:"Despite vs although",q:"Despite _____, the team finished the project on time.",a:1,o:[
+["it rained","Es una cláusula; necesitaría 'Although it rained'."],
+["the rain",""],
+["of the rain","'Despite of' es un error clásico; es 'despite' o 'in spite of'."],
+["although rain","Mezcla dos conectores."]],
+why:"**Despite** va seguido de sustantivo o de -ing, nunca de una cláusula.",trap:"Despite / in spite of + sustantivo. Although / though + cláusula."},
+{id:"S14",sec:"S",part:"Structure",diff:"Media",topic:"Which con comas",q:"The museum, _____ opened in 1990, attracts thousands of visitors every year.",a:1,o:[
+["that","'that' no se usa entre comas."],
+["which",""],
+["it","Crea otra oración dentro de la oración."],
+["what","'what' no describe un sustantivo."]],
+why:"Con comas es una cláusula **no restrictiva** (información extra). Se usa which, nunca that.",trap:"Coma + that = casi siempre incorrecto en el TOEFL."},
+{id:"S15",sec:"S",part:"Structure",diff:"Media",topic:"Paralelismo",q:"Honey is sweet, thick, and _____.",a:1,o:[
+["it lasts long","Cláusula completa en una lista de adjetivos."],
+["long-lasting",""],
+["lasting for long time","Frase verbal y además falta 'a' (for a long time)."],
+["lasts a long time","Verbo en una lista de adjetivos."]],
+why:"**Paralelismo**: en una lista, todo tiene la misma forma. sweet y thick son adjetivos, entonces long-lasting.",trap:"En listas con 'and', iguala la forma: adjetivo, adjetivo, adjetivo."},
+
+// ---------- WRITTEN EXPRESSION ----------
+{id:"W1",sec:"W",part:"Written Expression",diff:"Fácil",topic:"Concordancia",q:"The {A:children} {B:was} playing {C:in} the park {D:yesterday} afternoon.",a:1,fix:"were",n:["Correcto: plural irregular de child.","","Correcto: 'in the park'.","Correcto."],
+why:"**children** es plural, así que el verbo debe ser **were**.",trap:"Plurales irregulares: children, people, men, women, feet, teeth. Verbo en plural."},
+{id:"W2",sec:"W",part:"Written Expression",diff:"Fácil",topic:"for vs since",q:"She {A:has lived} in Mexico City {B:since} {C:five} {D:years}.",a:1,fix:"for",n:["Correcto: presente perfecto para algo que continúa.","","Correcto.","Correcto."],
+why:"Con una **duración** (five years) se usa **for**. 'since' va con un punto de inicio (since 2019).",trap:"for + duración; since + momento."},
+{id:"W3",sec:"W",part:"Written Expression",diff:"Fácil",topic:"Superlativo",q:"Elephants {A:are} {B:the most large} land animals {C:on} {D:Earth}.",a:1,fix:"the largest",n:["Correcto: sujeto plural.","","Correcto: 'on Earth'.","Correcto."],
+why:"large es corto: el superlativo es **the largest**.",trap:"1 sílaba (o 2 terminadas en -y): -est. 2+ sílabas: most."},
+{id:"W4",sec:"W",part:"Written Expression",diff:"Media",topic:"Concordancia",q:"Each of the students {A:have} {B:a} different {C:schedule} {D:this} semester.",a:0,fix:"has",n:["","Correcto: 'a different'.","Correcto.","Correcto."],
+why:"El sujeto real es **Each** (singular), no 'students'. Each of + plural lleva verbo singular: **has**.",trap:"Each, every, one of, either, neither = singular."},
+{id:"W5",sec:"W",part:"Written Expression",diff:"Media",topic:"Forma de palabra",q:"The scientist {A:made} {B:an} important {C:discover} {D:in} 1928.",a:2,fix:"discovery",n:["Correcto: 'make a discovery'.","Correcto: 'an' antes de vocal (important).","","Correcto: 'in' + año."],
+why:"Después de 'an important' (artículo + adjetivo) necesitas un **sustantivo**: discovery. 'discover' es verbo.",trap:"Mira lo que va antes: artículo o adjetivo pide sustantivo."},
+{id:"W6",sec:"W",part:"Written Expression",diff:"Media",topic:"Paralelismo",q:"Bees {A:collect} nectar, {B:make} honey, and {C:pollinating} flowers {D:at the same time}.",a:2,fix:"pollinate",n:["Correcto.","Correcto.","","Correcto."],
+why:"Paralelismo: collect, make, **pollinate**. Los tres verbos van en la misma forma.",trap:"En una lista, si dos elementos son iguales y uno es distinto, ese es el error."},
+{id:"W7",sec:"W",part:"Written Expression",diff:"Media",topic:"Conectores dobles",q:"{A:Although} the weather was cold, {B:but} we {C:went} {D:swimming}.",a:1,fix:"(eliminar 'but')",n:["Correcto.","","Correcto: pasado simple.","Correcto: 'go swimming'."],
+why:"'Although' ya conecta las dos cláusulas. En inglés no se usa **although... but** juntos (en español coloquial sí: 'aunque... pero').",trap:"Interferencia del español: although/because + but/so en la misma oración es error."},
+{id:"W8",sec:"W",part:"Written Expression",diff:"Fácil",topic:"One of the + plural",q:"Tokyo is one of the {A:biggest} {B:city} {C:in} the {D:world}.",a:1,fix:"cities",n:["Correcto: superlativo.","","Correcto.","Correcto."],
+why:"**one of the** + superlativo + **sustantivo plural**: one of the biggest cities.",trap:"one of the... siempre termina en plural."},
+{id:"W9",sec:"W",part:"Written Expression",diff:"Fácil",topic:"Verbo base",q:"My brother {A:doesn't} {B:likes} {C:to} eat {D:vegetables}.",a:1,fix:"like",n:["Correcto: tercera persona.","","Correcto: 'like to eat'.","Correcto."],
+why:"Después de un auxiliar (doesn't) el verbo va en **forma base**: doesn't like.",trap:"does / doesn't / did / didn't + verbo sin -s ni -ed."},
+{id:"W10",sec:"W",part:"Written Expression",diff:"Difícil",topic:"Sujeto oculto",q:"The information {A:in} these books {B:are} {C:very} {D:useful}.",a:1,fix:"is",n:["Correcto.","","Correcto.","Correcto: adjetivo después de 'be'."],
+why:"El sujeto es **information** (incontable, singular). 'these books' está dentro de una frase preposicional y no cuenta.",trap:"Tacha las frases preposicionales (in these books) para encontrar el sujeto real."},
+{id:"W11",sec:"W",part:"Written Expression",diff:"Media",topic:"Gerundio",q:"He {A:enjoys} {B:to read} novels {C:during} his {D:free} time.",a:1,fix:"reading",n:["Correcto: tercera persona.","","Correcto: during + sustantivo.","Correcto."],
+why:"**enjoy** va seguido de -ing: enjoys reading.",trap:"enjoy, finish, avoid, mind, suggest, keep + -ing."},
+{id:"W12",sec:"W",part:"Written Expression",diff:"Fácil",topic:"Verbo irregular",q:"The museum {A:was} {B:builded} {C:in} the {D:early} 1900s.",a:1,fix:"built",n:["Correcto: pasiva en pasado.","","Correcto.","Correcto."],
+why:"build es irregular: build, **built**, built.",trap:"Repasa la lista de verbos irregulares: aparecen en casi todos los exámenes."},
+
+// ---------- READING ----------
+{id:"R1",sec:"R",part:"Reading",diff:"Fácil",topic:"Idea principal",ctx:"monarch",q:"What is the passage mainly about?",a:1,o:[
+["How to grow milkweed","Solo se menciona en el último párrafo."],
+["The long migration of monarch butterflies",""],
+["The fir forests of Mexico","Es un detalle del párrafo 1."],
+["Why monarch butterflies are orange","El texto no lo explica."]],
+why:"Todos los párrafos hablan del **viaje**: a dónde van, quién viaja, cómo se orientan y cómo regresan.",trap:"Las opciones de idea principal incorrectas suelen ser detalles reales del texto, pero muy pequeños."},
+{id:"R2",sec:"R",part:"Reading",diff:"Fácil",topic:"Detalle",ctx:"monarch",hl:2,q:"According to paragraph 2, how long can a migrating monarch live?",a:2,o:[
+["Two weeks","Es el mínimo de una mariposa de verano."],
+["Six weeks","Es el máximo de una mariposa de verano, no de una migratoria."],
+["Up to eight months",""],
+["Several generations","Eso describe el viaje de regreso, no la vida de una mariposa."]],
+why:"'the monarchs that migrate can live up to **eight months**'.",trap:"El texto da dos cifras parecidas; el examen pone la del otro grupo como trampa."},
+{id:"R3",sec:"R",part:"Reading",diff:"Media",topic:"Vocabulario",ctx:"monarch",hl:3,q:"The word 'remarkable' in paragraph 3 is closest in meaning to",a:0,o:[
+["amazing",""],
+["normal","Es lo contrario."],
+["dangerous","No tiene relación con el contexto."],
+["easy","No tiene relación con el contexto."]],
+why:"Es **sorprendente** que encuentren el camino si ninguna mariposa ha hecho el viaje antes. remarkable = amazing, impressive.",trap:"Sustituye cada opción en la oración y lee: la correcta conserva el sentido."},
+{id:"R4",sec:"R",part:"Reading",diff:"Media",topic:"Referencia",ctx:"monarch",hl:3,q:"The word 'its' in paragraph 3 refers to",a:1,o:[
+["a butterfly","Las mariposas no tienen 'position in the sky'."],
+["the sun",""],
+["the sky","La frase dice 'its position in the sky'; no puede ser el cielo dentro del cielo."],
+["an internal clock","Aparece después, no antes."]],
+why:"'One important tool is **the sun**. The butterflies use **its** position in the sky'. La posición en el cielo es la del sol.",trap:"Busca el sustantivo singular anterior más lógico y sustitúyelo en la frase."},
+{id:"R5",sec:"R",part:"Reading",diff:"Difícil",topic:"Inferencia",ctx:"monarch",hl:4,q:"It can be inferred from paragraph 4 that",a:3,o:[
+["the same butterflies that went to Mexico arrive back in Canada","El texto dice que toma varias generaciones."],
+["monarchs prefer spring to autumn","No se compara ninguna preferencia."],
+["caterpillars eat fir leaves","Dice que solo comen milkweed."],
+["without milkweed, monarchs could not complete the return trip",""]],
+why:"Las orugas solo comen **milkweed** y la nueva generación es la que continúa el viaje. Sin milkweed no hay nueva generación.",trap:"Inferencia = conclusión lógica de lo que dice el texto, no información nueva."},
+{id:"R6",sec:"R",part:"Reading",diff:"Media",topic:"EXCEPT",ctx:"monarch",q:"All of the following are true about monarchs EXCEPT:",a:2,o:[
+["They rest in fir trees in Mexico.","Verdadero: párrafo 1."],
+["They use the sun to navigate.","Verdadero: párrafo 3."],
+["Summer monarchs live longer than migrating monarchs.",""],
+["Their trip can be more than 4,000 kilometers.","Verdadero: párrafo 1."]],
+why:"Es al revés: las de verano viven **2 a 6 semanas** y las migratorias **hasta 8 meses**.",trap:"En preguntas EXCEPT / NOT buscas la opción falsa. Ve marcando las verdaderas."},
+{id:"R7",sec:"R",part:"Reading",diff:"Fácil",topic:"Propósito",ctx:"sleep",q:"What is the author's main purpose?",a:0,o:[
+["To explain why sleep is important",""],
+["To sell a product for better sleep","No hay ningún producto."],
+["To describe what people dream about","No habla de sueños (dreams)."],
+["To compare students from different schools","Los estudiantes son solo un ejemplo."]],
+why:"El texto explica qué hace el sueño por la memoria y por el cuerpo: **por qué es importante**.",trap:"Purpose: explain, describe, compare, argue. Elige el verbo que encaja con todo el texto."},
+{id:"R8",sec:"R",part:"Reading",diff:"Fácil",topic:"Detalle",ctx:"sleep",hl:2,q:"According to paragraph 2, what does the brain do during sleep?",a:3,o:[
+["It completely stops working.","El párrafo 1 dice que se mantiene muy activo."],
+["It forgets everything from the day.","Guarda lo útil."],
+["It receives new information.","Eso pasa durante el día."],
+["It keeps useful information and stores it.",""]],
+why:"'It keeps what is useful and moves it into long-term memory.'",trap:"Una opción que contradice otro párrafo (stops working) es trampa frecuente."},
+{id:"R9",sec:"R",part:"Reading",diff:"Media",topic:"Vocabulario",ctx:"sleep",hl:2,q:"The word 'sorts' in paragraph 2 is closest in meaning to",a:0,o:[
+["organizes",""],
+["forgets","La siguiente oración dice que lo guarda."],
+["buys","Sin relación."],
+["breaks","Sin relación."]],
+why:"El cerebro **clasifica** la información: decide qué guardar. sort = organize.",trap:"La oración siguiente casi siempre aclara el significado de la palabra."},
+{id:"R10",sec:"R",part:"Reading",diff:"Media",topic:"Inferencia",ctx:"sleep",hl:2,q:"Which student would probably remember the most on a test?",a:1,o:[
+["One who studied and then stayed up all night","El texto dice que recuerdan menos."],
+["One who studied and then slept eight hours",""],
+["One who did not study but slept ten hours","No hay información nueva que guardar."],
+["One who studied in bed using a phone until 2 a.m.","El texto dice que las pantallas dificultan dormir."]],
+why:"El párrafo 2 dice que los que **duermen bien después de estudiar** recuerdan más.",trap:"Aplica la regla del texto a un caso nuevo."},
+{id:"R11",sec:"R",part:"Reading",diff:"Media",topic:"Referencia",ctx:"sleep",hl:3,q:"The word 'their' in paragraph 3 refers to",a:2,o:[
+["muscles","Los músculos no tienen sistema inmune."],
+["hormones","Las hormonas no tienen sistema inmune."],
+["people who do not get enough sleep",""],
+["experts","Aparecen hasta el párrafo 4."]],
+why:"'People who do not get enough sleep are more likely to get sick, because **their** immune system becomes weaker.'",trap:"El referente suele estar en la misma oración, antes del pronombre."},
+{id:"R12",sec:"R",part:"Reading",diff:"Fácil",topic:"Ubicación",ctx:"sleep",q:"Where does the author mention a habit that makes it difficult to fall asleep?",a:3,o:[
+["Paragraph 1","Habla de cuánto dormimos."],
+["Paragraph 2","Habla de memoria."],
+["Paragraph 3","Habla del cuerpo."],
+["Paragraph 4",""]],
+why:"Párrafo 4: usar el **teléfono** de noche; la luz de la pantalla dificulta dormir.",trap:"Lee la primera oración de cada párrafo para ubicar temas rápido."}
+];
+
+Object.assign(P,window.BANK_P||{});
+Q.push(...(window.BANK_Q||[]));
+
+// ---------- STATE ----------
+const KEY="toeflitp-drill-v1";
+let S={seen:0,ok:0,bad:0,streak:0,best:0,sec:{L:[0,0],S:[0,0],W:[0,0],R:[0,0]},stars:[]};
+try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.sec)S=s}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const DIFF={"Fácil":"Fácil","Media":"Normal","Difícil":"Difícil"};
+let secs=new Set(["L","S","W","R"]),diffs=new Set(Object.keys(DIFF)),starOnly=false,shuf=true,deck=[],pos=0,ans={},showTx=false,rate=0.9,playing=false,resetArm=false;
+
+const $=id=>document.getElementById(id);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmt=s=>esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>");
+const shuffle=a=>{for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const L4="ABCD";
+const segs=q=>[...q.q.matchAll(/\{([A-D]):([^}]+)\}/g)].map(m=>m[2]);
+const optText=(q,i)=>q.sec==="W"?segs(q)[i]:q.o[i][0];
+
+function newDeck(){
+  let items=Q.filter(q=>secs.has(q.sec)&&diffs.has(q.diff)&&(!starOnly||S.stars.includes(q.id)));
+  if(shuf)items=shuffle([...items]);
+  deck=items.map(q=>({q,p:q.sec==="W"?[0,1,2,3]:shuffle([0,1,2,3])}));
+  pos=0;ans={};stopAudio();render();
+}
+
+// ---------- AUDIO ----------
+const hasTTS="speechSynthesis" in window;
+let voices=[];
+const loadV=()=>{try{voices=speechSynthesis.getVoices().filter(v=>/^en[-_]/i.test(v.lang))}catch(e){}};
+if(hasTTS){loadV();speechSynthesis.onvoiceschanged=loadV}
+const MALE=/(alex|daniel|fred|aaron|arthur|david|guy|tom|oliver|rishi|george|ryan|male)/i;
+const FEM=/(samantha|karen|moira|tessa|zira|aria|victoria|allison|ava|susan|serena|jenny|libby|kate|female)/i;
+const pick=(re,skip)=>voices.find(v=>re.test(v.name)&&v!==skip&&/en[-_]US/i.test(v.lang))||voices.find(v=>re.test(v.name)&&v!==skip);
+function stopAudio(){if(hasTTS){try{speechSynthesis.cancel()}catch(e){}}playing=false}
+function speak(q){
+  if(!hasTTS)return;
+  stopAudio();
+  const m=pick(MALE),f=pick(FEM),n=pick(FEM,f)||f||voices[0];
+  const lines=[...q.lines,["N",q.q]];
+  playing=true;
+  lines.forEach(([s,t],i)=>{
+    const u=new SpeechSynthesisUtterance(t);
+    u.lang="en-US";u.rate=rate;
+    const v=s==="W"?f:s==="N"?n:m;
+    if(v)u.voice=v;
+    u.pitch=s==="W"?1.15:s==="N"?1:0.85;
+    if(i===lines.length-1)u.onend=()=>{playing=false;updPlay()};
+    speechSynthesis.speak(u);
+  });
+  updPlay();
+}
+function updPlay(){const b=$("play");if(b)b.innerHTML=playing?ICON.stop+"Detener":ICON.play+"Escuchar"}
+const ICON={play:'<svg viewBox="0 0 20 20"><path d="M6 4l10 6-10 6z" fill="currentColor"/></svg>',stop:'<svg viewBox="0 0 20 20"><rect x="5" y="5" width="10" height="10" rx="1.5" fill="currentColor"/></svg>'};
+
+// ---------- RENDER ----------
+function renderBar(){
+  const cnt=k=>Q.filter(q=>q.sec===k).length;
+  $("bar").innerHTML=Object.keys(SEC).map(k=>`<button class="chip" data-sec="${k}" aria-pressed="${secs.has(k)}">${SEC[k]}<small>${cnt(k)}</small></button>`).join("")+
+  `<span class="lbl">Dificultad</span>`+Object.keys(DIFF).map(d=>`<button class="chip" data-diff="${d}" aria-pressed="${diffs.has(d)}">${DIFF[d]}<small>${Q.filter(q=>q.diff===d&&secs.has(q.sec)).length}</small></button>`).join("")+
+  `<span class="lbl"></span><button class="chip" id="staronly" aria-pressed="${starOnly}">Solo marcadas<small>${S.stars.length}</small></button>
+   <label class="chk"><input type="checkbox" id="shuf" ${shuf?"checked":""}> Mezclar</label>
+   <button class="primary" id="newdeck">Nuevo mazo</button>`;
+}
+function renderProg(){
+  const rows=Object.keys(SEC).map(k=>{const[o,t]=S.sec[k];const p=t?Math.round(o/t*100):0;
+    return `<div class="row"><span>${SEC[k]}</span><b>${t?p+"%":"sin datos"} <small style="color:var(--mut);font-weight:400">${o}/${t}</small></b><div class="t"><i style="width:${p}%"></i></div></div>`}).join("");
+  $("prog").innerHTML=`<h2>Tu precisión por sección <button class="link" id="reset">${resetArm?"Confirmar: borrar todo el progreso":"Reiniciar progreso"}</button></h2>${rows}`;
+}
+function stats(){
+  return `<div class="stats"><span>vistas <b>${S.seen}</b></span><span class="g">bien <b>${S.ok}</b></span><span class="r">mal <b>${S.bad}</b></span><span>racha <b>${S.streak}</b></span><span>mejor <b>${S.best}</b></span></div>`;
+}
+function render(){
+  renderBar();renderProg();
+  const card=$("card");
+  if(!deck.length){card.innerHTML=`<div class="end"><p>No hay preguntas con estos filtros.</p><p style="color:var(--mut)">Activa al menos una sección y una dificultad, o desmarca "Solo marcadas".</p></div>`;return}
+  if(pos>=deck.length){
+    const done=Object.values(ans).filter(a=>a.done),ok=done.filter(a=>a.ok).length;
+    card.innerHTML=`<div class="top"><div class="nav"><button class="btn" id="back">← Atrás</button></div><div class="count"><b>Fin</b>${stats()}</div><div class="nav"></div></div>
+    <div class="end"><b>${done.length?Math.round(ok/done.length*100):0}%</b><p>Respondiste ${ok} de ${done.length} correctamente en este mazo.</p><button class="primary" id="newdeck2">Nuevo mazo</button></div>`;return;
+  }
+  const {q,p}=deck[pos],st=ans[q.id]||{},done=!!st.done,right=p.indexOf(q.a);
+  const star=S.stars.includes(q.id);
+  let ctx="";
+  if(q.ctx){const ps=P[q.ctx];ctx=`<div class="passage"><h3>${esc(ps.t)}</h3>${ps.p.map((t,i)=>`<p class="${q.hl===i+1?"hl":""}"><i>${i+1}</i><span>${esc(t)}</span></p>`).join("")}</div>`}
+  let audio="";
+  if(q.lines){
+    const tx=(done||showTx)?`<div class="tx">${q.lines.map(([s,t])=>`<div><b>${SPK[s]}</b>${esc(t)}</div>`).join("")}<div><b>Narrator</b>${esc(q.q)}</div></div>`:"";
+    audio=`<div class="audio">${hasTTS?`<button class="play" id="play"></button>
+      <select id="rate" aria-label="Velocidad">${[[0.8,"Lento"],[0.9,"Normal"],[1,"Rápido"]].map(([v,l])=>`<option value="${v}" ${v===rate?"selected":""}>${l}</option>`).join("")}</select>`:""}
+      ${done?"":`<button class="btn" id="tx">${showTx?"Ocultar":"Ver"} transcripción</button>`}
+      <span class="note">${hasTTS?"Escucha la conversación y la pregunta. En el examen real solo la oyes una vez.":"Tu navegador no tiene voz en inglés; usa la transcripción."}</span></div>${tx}`;
+  }
+  const qhtml=q.sec==="W"
+    ?`<p class="inst">Identifica la palabra o frase subrayada que es INCORRECTA.</p><div class="sent">${esc(q.q).replace(/\{([A-D]):([^}]+)\}/g,'<u class="seg">$2<i>$1</i></u>')}</div>`
+    :`<div class="q">${q.lines?"Q: ":""}${esc(q.q)}</div>`;
+  const opts=p.map((oi,d)=>{
+    let c="opt";if(st.sel===d)c+=" sel";if(done&&d===right)c+=" right";if(done&&st.sel===d&&d!==right)c+=" wrong";
+    return `<button class="${c}" data-d="${d}" ${done?"disabled":""}><span class="l">${L4[d]}</span><span>${esc(optText(q,oi))}</span><span class="bub">${L4[d]}</span></button>`}).join("");
+  let fb="";
+  if(done){
+    const notes=p.map((oi,d)=>{const t=optText(q,oi),n=q.sec==="W"?q.n[oi]:q.o[oi][1];
+      return `<li class="${d===right?"c":""}"><b class="l">${L4[d]}</b><span><b>${esc(t)}</b> <em>${d===right?(q.sec==="W"?"Aquí está el error.":"Correcta."):esc(n)}</em></span></li>`}).join("");
+    fb=`<div class="fb ${st.ok?"ok":"bad"}"><h4>${st.ok?"Correcto":"Incorrecto. La respuesta es "+L4[right]}</h4>
+      <p>${fmt(q.why)}</p>${q.fix?`<p>Corrección: <s>${esc(segs(q)[q.a])}</s> → <b>${esc(q.fix)}</b></p>`:""}
+      <ul>${notes}</ul><p class="trap"><b>Trampa del examen:</b> ${esc(q.trap)}</p></div>`;
+  }
+  card.innerHTML=`<div class="top">
+    <div class="nav"><button class="btn" id="back" ${pos?"":"disabled"}>← Atrás</button><button class="btn" id="repeat" ${done?"":"disabled"}>Repetir</button></div>
+    <div class="count"><b>${pos+1}</b><span>/${deck.length}</span>${stats()}</div>
+    <div class="nav"><button class="btn" id="star" aria-pressed="${star}" aria-label="Marcar">${star?"★":"☆"}</button><button class="btn" id="next">Siguiente →</button></div></div>
+    <div class="body"><div class="tags"><span class="tag sec">${SEC[q.sec]}</span><span class="tag">${q.part}</span><span class="tag">${DIFF[q.diff]}</span><span class="tag">${esc(q.topic)}</span></div>
+    <div class="split ${ctx?"has-p":""}">${ctx}<div>${audio}${qhtml}<div class="opts">${opts}</div>
+    ${done?"":`<div class="foot"><button class="primary" id="check" ${st.sel==null?"disabled":""}>Revisar</button><span>${st.sel==null?"Elige una opción":"Opción "+L4[st.sel]}</span></div>`}${fb}</div></div></div>`;
+  updPlay();
+}
+
+// ---------- ACTIONS ----------
+function choose(d){const {q}=deck[pos]||{};if(!q||ans[q.id]?.done)return;ans[q.id]={sel:d};render()}
+function check(){
+  const it=deck[pos];if(!it)return;const {q,p}=it,st=ans[q.id];if(!st||st.sel==null||st.done)return;
+  st.done=true;st.ok=p[st.sel]===q.a;
+  S.seen++;S.sec[q.sec][1]++;
+  if(st.ok){S.ok++;S.streak++;S.best=Math.max(S.best,S.streak);S.sec[q.sec][0]++}else{S.bad++;S.streak=0}
+  save();render();
+}
+function go(n){const t=pos+n;if(t<0||t>deck.length)return;pos=t;showTx=false;stopAudio();render();window.scrollTo({top:$("card").offsetTop-12})}
+
+document.addEventListener("click",e=>{
+  const t=e.target.closest("button,input");if(!t)return;
+  if(t.dataset.sec){secs.has(t.dataset.sec)?secs.delete(t.dataset.sec):secs.add(t.dataset.sec);newDeck();return}
+  if(t.dataset.diff){diffs.has(t.dataset.diff)?diffs.delete(t.dataset.diff):diffs.add(t.dataset.diff);newDeck();return}
+  if(t.dataset.d!=null){choose(+t.dataset.d);return}
+  switch(t.id){
+    case "staronly":starOnly=!starOnly;newDeck();break;
+    case "shuf":shuf=t.checked;break;
+    case "newdeck":case "newdeck2":newDeck();break;
+    case "check":check();break;
+    case "next":go(1);break;
+    case "back":go(-1);break;
+    case "repeat":{const {q}=deck[pos];delete ans[q.id];showTx=false;render();break}
+    case "star":{const id=deck[pos].q.id,i=S.stars.indexOf(id);i<0?S.stars.push(id):S.stars.splice(i,1);save();render();break}
+    case "play":playing?(stopAudio(),updPlay()):speak(deck[pos].q);break;
+    case "tx":showTx=!showTx;render();break;
+    case "reset":if(resetArm){const st=S.stars;S={seen:0,ok:0,bad:0,streak:0,best:0,sec:{L:[0,0],S:[0,0],W:[0,0],R:[0,0]},stars:st};save();resetArm=false}else resetArm=true;render();break;
+  }
+});
+document.addEventListener("change",e=>{if(e.target.id==="rate")rate=+e.target.value});
+document.addEventListener("keydown",e=>{
+  if(e.target.closest("select,input")||e.metaKey||e.ctrlKey||e.altKey)return;
+  const k=e.key.toLowerCase(),i="abcd".indexOf(k),n="1234".indexOf(k);
+  if(i>=0||n>=0){choose(i>=0?i:n);return}
+  if(k==="enter"){const st=deck[pos]&&ans[deck[pos].q.id];if(st&&st.done)go(1);else check();e.preventDefault()}
+  else if(k==="arrowright")go(1);
+  else if(k==="arrowleft")go(-1);
+  else if(k==="p"&&deck[pos]?.q.lines)playing?(stopAudio(),updPlay()):speak(deck[pos].q);
+});
+
+newDeck();
+}
+</script>
