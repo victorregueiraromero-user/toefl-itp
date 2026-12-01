@@ -11,7 +11,7 @@ Práctica del TOEFL ITP por sección (Listening, Structure, Written Expression, 
 
 ## Modo examen
 
-`exam.html` simula el TOEFL ITP con preguntas que no están en el drill: audio una sola vez, cronómetro por sección, sin pistas, y al final un puntaje estimado con la revisión del profesor. Tiene tres modos: 15 minutos, 45 minutos y completo (formato real: 50 + 40 + 50 preguntas).
+`exam.html` simula el TOEFL ITP con preguntas que no están en el drill: audio una sola vez, cronómetro por sección, sin pistas, y al final un puntaje estimado con la revisión del profesor. Tiene tres modos: 15 minutos, 45 minutos y completo (formato real: 50 + 40 + 50 preguntas), con dos versiones del examen completo. Incluye una tabla de cuánto vale cada acierto y cuántos necesitas para 450 (aproximación, no la tabla oficial de ETS).
 
 ## Archivos
 
@@ -28,5 +28,5 @@ Práctica del TOEFL ITP por sección (Listening, Structure, Written Expression, 
 | `hints-structure.js`, `hints-written.js`, `hints-reading.js` | Pista del profesor antes de responder |
 | `teach-reading.js` | Explicación paso a paso del profesor (Reading) |
 | `exam.html` | Modo examen |
-| `exam1-listening.js`, `exam1-grammar.js`, `exam1-reading.js` | Examen 1 (140 preguntas exclusivas del modo examen) |
+| `exam1-*.js`, `exam2-*.js` | Exámenes 1 y 2 (140 preguntas exclusivas cada uno) |
 | `teach-listening.js` | Pista y explicación paso a paso del profesor (Listening) |

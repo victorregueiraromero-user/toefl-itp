@@ -68,12 +68,20 @@ a{color:var(--acc)}
 .warn{color:var(--bad)}
 ul.rules{padding-left:20px}ul.rules li{margin:4px 0}
 .hist{font-size:14px;color:var(--mut)}
+.tw{overflow-x:auto}
+table.st{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}
+table.st th,table.st td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;white-space:nowrap}
+table.st th{color:var(--mut);font-weight:600;font-size:13px}
+.okc{color:var(--ok);font-weight:700}.badc{color:var(--bad);font-weight:700}
 </style>
 <body>
 <div class="wrap" id="app"></div>
 <script src="exam1-listening.js"></script>
 <script src="exam1-grammar.js"></script>
 <script src="exam1-reading.js"></script>
+<script src="exam2-listening.js"></script>
+<script src="exam2-grammar.js"></script>
+<script src="exam2-reading.js"></script>
 <script>
 {
 const $=id=>document.getElementById(id),app=$("app");
@@ -96,9 +104,9 @@ function prep(item,key,pos){const perm=shuffle([1,2,3],rng(hash(key)));perm.spli
 const balanced=(n,seed)=>shuffle(Array.from({length:n},(_,i)=>i%4),rng(hash(seed)));
 
 // --- banco de examen ---
-function pool(){
-  const E=Object.values(window.EXAM_DATA||{}),P={A:[],B:[],C:[],S:[],W:[],R:[]};
-  E.forEach((e,ei)=>{const id="E"+(ei+1);
+function pool(only){
+  const E=Object.entries(window.EXAM_DATA||{}).filter(([k])=>!only||k===only),P={A:[],B:[],C:[],S:[],W:[],R:[]};
+  E.forEach(([id,e])=>{
     const nL=e.L.A.length+[...e.L.B,...e.L.C].reduce((a,g)=>a+g.qs.length,0),nR=e.R.reduce((a,p)=>a+p.qs.length,0);
     const bL=balanced(nL,id+"L"),bS=balanced(e.S.length,id+"S"),bR=balanced(nR,id+"R");let iL=0,iR=0;
     e.L.A.forEach((x,i)=>P.A.push(prep(x,id+"A"+i,bL[iL++])));
@@ -110,8 +118,8 @@ function pool(){
   });
   return P;
 }
-function build(mk){
-  const m=MODES[mk],P=pool(),full=mk==="full";
+function build(mk,ex){
+  const m=MODES[mk],full=mk==="full",P=pool(full?ex:null);
   const pick=(a,n)=>full?a.slice(0,n):sample(a,n);
   const A=pick(P.A,m.L.A),B=pick(P.B,m.L.B),C=pick(P.C,m.L.C);
   const L=[];let n=0;
@@ -124,7 +132,7 @@ function build(mk){
     let qs=ps.qs;if(m.R.per<qs.length){const rest=sample(qs.slice(1),m.R.per-1);qs=[qs[0],...qs.filter(q=>rest.includes(q))]}
     qs.forEach(q=>R.push({...q,ps}));
   });
-  return {mk,m,L,Lqs,SW:[...S,...W],R,ans:{L:{},SW:{},R:{}},flags:{SW:{},R:{}},hasTTS:"speechSynthesis" in window};
+  return {mk,ex:full?ex:null,m,L,Lqs,SW:[...S,...W],R,ans:{L:{},SW:{},R:{}},flags:{SW:{},R:{}},hasTTS:"speechSynthesis" in window};
 }
 
 // --- audio ---
@@ -175,8 +183,19 @@ function home(){
   <li>No hay pistas ni explicaciones hasta el final. Al final ves tu puntaje estimado y la explicación de cada pregunta.</li>
   <li>Las preguntas del examen no están en el drill. Haz primero el <b>Completo</b>: los modos de 15 y 45 minutos usan preguntas del mismo banco al azar.</li>
   <li>Usa audífonos, Chrome o Safari, y no recargues la página durante el examen.</li></ul></div>
-  ${h.length?`<div class="card"><h2>Tus últimos intentos</h2>${h.map(r=>`<div class="hist">${new Date(r.d).toLocaleString("es")} · ${MODES[r.mk].name}: <b>${r.total??"-"}</b> (L ${r.L??"-"} · S ${r.S} · R ${r.R})</div>`).join("")}</div>`:""}`;
-  app.querySelectorAll(".mode").forEach(b=>b.onclick=()=>{X=build(b.dataset.m);introL()});
+  <div class="card"><h2>¿Cuánto vale cada pregunta? (examen completo)</h2>
+  <p>Cada sección se convierte a una escala de 31 a 68 (Reading de 31 a 67), y el total es la suma de las tres × 10 ÷ 3. Para llegar a <b>450</b> necesitas en promedio <b>45 puntos por sección</b>.</p>
+  ${scoreTable({L:50,SW:40,R:50})}
+  <p class="qn">Aproximación lineal, no la tabla oficial de ETS (cambia en cada versión del examen). Puedes compensar: si te va mejor en una sección, necesitas menos aciertos en otra.</p></div>
+  ${h.length?`<div class="card"><h2>Tus últimos intentos</h2>${h.map(r=>`<div class="hist">${new Date(r.d).toLocaleString("es")} · ${MODES[r.mk].name}${r.ex?" ("+esc(window.EXAM_DATA[r.ex].title)+")":""}: <b>${r.total??"-"}</b> (L ${r.L??"-"} · S ${r.S} · R ${r.R})</div>`).join("")}</div>`:""}`;
+  app.querySelectorAll(".mode").forEach(b=>b.onclick=()=>{
+    if(b.dataset.m!=="full"){X=build(b.dataset.m);introL();return}
+    const done=new Set(hist().map(r=>r.ex).filter(Boolean));
+    app.innerHTML=`<h1>Examen completo</h1><p class="sub"><a href="#" id="back">← Volver</a></p><p>Elige la versión. Cada una tiene 140 preguntas distintas.</p>
+    <div class="modes">${Object.entries(window.EXAM_DATA).map(([k,e])=>`<button class="mode" data-e="${k}"><b>${esc(e.title)}</b><span>${done.has(k)?"Ya lo hiciste":"Sin intentos"}</span></button>`).join("")}</div>`;
+    $("back").onclick=e=>{e.preventDefault();home()};
+    app.querySelectorAll("[data-e]").forEach(x=>x.onclick=()=>{X=build("full",x.dataset.e);introL()});
+  });
 }
 
 // --- Listening ---
@@ -301,18 +320,30 @@ document.addEventListener("keydown",e=>{
 // --- resultados ---
 // Estimación aproximada: ETS usa tablas propias por versión; esto solo da una idea.
 const scale=(c,n,max)=>n?Math.round(31+(max-31)*c/n):null;
+// Valor aproximado de cada acierto y aciertos necesarios para llegar a 450 (45 por sección en promedio)
+const SECS=[["L","Listening",68],["SW","Structure y Written Expression",68],["R","Reading",67]];
+const perQ=(n,max)=>(max-31)/n*10/3;                 // puntos del total que suma cada acierto
+const need=(n,max,target=45)=>Math.ceil((target-31)/(max-31)*n);
+function scoreTable(ns,got){ // ns: {L,SW,R} número de preguntas; got: aciertos (opcional)
+  const rows=SECS.filter(([k])=>ns[k]).map(([k,name,max])=>{const n=ns[k],nd=need(n,max),c=got?got[k]:null,sc=c==null?null:scale(c,n,max);
+    return `<tr><td>${name}</td><td>${n}</td><td>${perQ(n,max).toFixed(1)} pts</td><td>${nd} de ${n} (${Math.round(nd/n*100)}%)</td>${got?`<td>${c==null?"—":c+" de "+n}</td><td>${sc??"—"}</td><td class="${c==null?"":c>=nd?"okc":"badc"}">${c==null?"—":c>=nd?"Sí":"No, faltan "+(nd-c)}</td>`:""}</tr>`}).join("");
+  return `<div class="tw"><table class="st"><thead><tr><th>Sección</th><th>Preguntas</th><th>Vale cada acierto</th><th>Aciertos para 450</th>${got?"<th>Tus aciertos</th><th>Puntaje sección</th><th>¿Alcanza?</th>":""}</tr></thead><tbody>${rows}</tbody></table></div>`;
+}
 function results(){
   stopAll();X.done=true;
   const cnt=(qs,sec)=>qs.filter(q=>X.ans[sec][q.key]===q.ans).length;
   const cL=cnt(X.Lqs,"L"),cSW=cnt(X.SW,"SW"),cR=cnt(X.R,"R");
   const sL=X.skipL?null:scale(cL,X.Lqs.length,68),sS=scale(cSW,X.SW.length,68),sR=scale(cR,X.R.length,67);
   const total=sL==null?null:Math.round((sL+sS+sR)*10/3);
-  const h=hist();h.push({d:Date.now(),mk:X.mk,L:sL,S:sS,R:sR,total});localStorage.setItem(KEY,JSON.stringify(h.slice(-30)));
+  const h=hist();h.push({d:Date.now(),mk:X.mk,ex:X.ex,L:sL,S:sS,R:sR,total});localStorage.setItem(KEY,JSON.stringify(h.slice(-30)));
   const gap=total==null?"":total>=450?`<p style="color:var(--ok)"><b>Superaste la meta de 450.</b> Repite el examen en otro momento para confirmar que no fue suerte.</p>`:`<p>Te faltan <b>${450-total}</b> puntos para 450. Revisa abajo las preguntas falladas: la explicación dice exactamente dónde estaba la respuesta.</p>`;
   const weakest=[["Listening",sL],["Structure / Written Expression",sS],["Reading",sR]].filter(x=>x[1]!=null).sort((a,b)=>a[1]-b[1])[0];
   app.innerHTML=`<h1>Resultado · ${MODES[X.mk].name}</h1><p class="sub"><a href="#" id="home">← Volver al inicio del modo examen</a></p>
   <div class="card"><div class="big">${total??"—"}</div><p class="sub">Puntaje total estimado (escala 310 - 677)${total==null?" · sin Listening no se puede calcular":""}</p>${gap}
   <div class="res"><div><b>${sL??"—"}</b><span>Listening (31-68) · ${cL}/${X.Lqs.length}</span></div><div><b>${sS}</b><span>Structure y Written Expr. (31-68) · ${cSW}/${X.SW.length}</span></div><div><b>${sR}</b><span>Reading (31-67) · ${cR}/${X.R.length}</span></div></div>
+  <h2 style="margin-top:18px">¿Pasarías con este resultado?</h2>
+  <p>${total==null?"Sin Listening no se puede calcular el total.":total>=450?`<b style="color:var(--ok)">Sí: ${total} ≥ 450.</b>`:`<b style="color:var(--bad)">Todavía no: ${total} &lt; 450.</b>`}</p>
+  ${scoreTable({L:X.skipL?0:X.Lqs.length,SW:X.SW.length,R:X.R.length},{L:X.skipL?null:cL,SW:cSW,R:cR})}
   <p>Tu sección más débil: <b>${weakest[0]}</b>. Practica esa sección en el drill con dificultad Difícil.</p>
   <p class="qn">El puntaje es una estimación aproximada. ETS convierte los aciertos con tablas propias que cambian en cada versión del examen; usa este número para ver tu avance, no como resultado oficial.</p></div>
   <div class="card"><h2>Revisión con el profesor</h2><div class="nav"><button class="btn" data-f="bad">Solo errores</button><button class="btn" data-f="all">Todas</button></div><div id="rv"></div></div>`;
