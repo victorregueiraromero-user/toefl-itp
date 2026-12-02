@@ -121,7 +121,7 @@ kbd{border:1px solid var(--line);border-radius:4px;padding:0 5px;font-size:13px}
 
 /* ===== Rediseño: colores por sección y dificultad, panel de filtros, animaciones ===== */
 :root{--cL:light-dark(#2f63e0,#7ea3ff);--cS:light-dark(#7a3fe0,#b796ff);--cW:light-dark(#d1541a,#ff9d66);--cR:light-dark(#0e8a77,#4fd3b8);
-  --dE:light-dark(#11804a,#56d494);--dN:light-dark(#b7791f,#f5c451);--dH:light-dark(#c5321f,#ff7f6e);--star:light-dark(#c98a00,#f5c451)}
+  --dE:light-dark(#11804a,#56d494);--dN:light-dark(#b7791f,#f5c451);--dH:light-dark(#c5321f,#ff7f6e);--dX:light-dark(#6741d9,#b197fc);--star:light-dark(#c98a00,#f5c451)}
 .hero{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;padding-bottom:20px;border-bottom:0}
 .eyebrow{display:inline-flex;gap:8px;align-items:center;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);background:var(--accbg);padding:4px 10px;border-radius:99px;margin-bottom:10px}
 .hero h1 span{background:linear-gradient(90deg,var(--cL),var(--cS) 45%,var(--cW) 75%,var(--cR));-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -259,6 +259,7 @@ kbd{border:1px solid var(--line);border-radius:4px;padding:0 5px;font-size:13px}
 <script src="bank-reading.js"></script>
 <script src="bank-hard.js"></script>
 <script src="bank-easy.js"></script>
+<script src="bank-real.js"></script>
 <script src="strategy.js"></script>
 <script src="hints-structure.js"></script>
 <script src="hints-written.js"></script>
@@ -580,8 +581,8 @@ const KEY="toeflitp-drill-v1";
 let S={seen:0,ok:0,bad:0,streak:0,best:0,sec:{L:[0,0],S:[0,0],W:[0,0],R:[0,0]},stars:[]};
 try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.sec)S=s}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
-const DIFF={"Fácil":"Fácil","Media":"Normal","Difícil":"Difícil"};
-const DCOL={"Fácil":"dE","Media":"dN","Difícil":"dH"};
+const DIFF={"Fácil":"Fácil","Media":"Normal","Difícil":"Difícil","Real":"Nivel examen"};
+const DCOL={"Fácil":"dE","Media":"dN","Difícil":"dH","Real":"dX"};
 let lastId=null,fx="",secs=new Set(["L","S","W","R"]),diffs=new Set(Object.keys(DIFF)),starOnly=false,shuf=true,deck=[],pos=0,ans={},showTx=false,rate=0.9,playing=false,resetArm=false;
 
 const $=id=>document.getElementById(id);
