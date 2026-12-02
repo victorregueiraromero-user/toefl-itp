@@ -196,26 +196,61 @@ kbd{border:1px solid var(--line);border-radius:4px;padding:0 5px;font-size:13px}
 @keyframes glow{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--ok) 60%,transparent)}100%{box-shadow:0 0 0 12px transparent}}
 @keyframes shine{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
 @media(max-width:600px){.flabel{min-width:100%}.exambtn{width:100%}}
+
+/* ===== Estructura: barra lateral + columna de pregunta ===== */
+.app{display:grid;grid-template-columns:300px minmax(0,1fr);min-height:100vh}
+.side{position:sticky;top:0;height:100vh;overflow:auto;display:flex;flex-direction:column;gap:22px;padding:26px 20px 20px;background:var(--soft);border-right:1px solid var(--line)}
+.brand h1{font-size:26px;letter-spacing:-.02em}
+.brand .sub{font-size:13.5px;line-height:1.45;margin-top:6px}
+.grp h2{font-size:14px;font-weight:700;margin:0 0 8px;display:flex;justify-content:space-between;align-items:baseline;gap:8px}
+.grp h2 small{font-weight:400;color:var(--mut);font-size:12px}
+.secb{display:grid;grid-template-columns:18px 1fr auto;gap:2px 10px;align-items:center;width:100%;text-align:left;border:1.5px solid transparent;background:none;border-radius:12px;padding:9px 10px;cursor:pointer;margin-bottom:4px;transition:background .2s,border-color .2s}
+.secb:hover{background:color-mix(in srgb,var(--c) 8%,transparent)}
+.secb[aria-pressed=true]{background:var(--bg);border-color:color-mix(in srgb,var(--c) 70%,transparent)}
+.secb .box{width:16px;height:16px;border-radius:5px;border:2px solid var(--c);transition:background .2s}
+.secb[aria-pressed=true] .box{background:var(--c);box-shadow:inset 0 0 0 2px var(--bg)}
+.secb[aria-pressed=false] .nm{color:var(--mut)}
+.secb .nm{font-weight:600}
+.secb .pc{font-weight:800;font-variant-numeric:tabular-nums;color:var(--c)}
+.secb .t{grid-column:2/-1;height:6px;border-radius:3px;background:color-mix(in srgb,var(--c) 14%,var(--soft));overflow:hidden;margin-top:4px}
+.secb .t i{display:block;height:100%;background:var(--c);border-radius:3px;transition:width .6s ease}
+.secb small{grid-column:2/-1;font-size:12px;color:var(--mut)}
+.side .segc{display:grid;grid-template-columns:1fr 1fr;width:100%}
+.side .segc button{justify-content:center}
+.side .segc button[data-diff=all][aria-pressed=true]{background:transparent;color:var(--acc);box-shadow:inset 0 0 0 1.5px var(--acc)}
+.opts2{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:10px}
+.primary.wide{width:100%}
+.side .stats{justify-content:flex-start;gap:6px}
+.side .link{margin-top:8px;padding:0}
+.side .exambtn{margin-top:auto;padding:14px 16px;border-radius:14px;animation:none}
+.exambtn small{display:block}
+.main{padding:26px clamp(16px,3.5vw,44px) 56px;max-width:1180px;width:100%}
+.main .card{margin:0}
+#bar{display:grid;gap:22px}
+@media(max-width:900px){
+  .app{grid-template-columns:minmax(0,1fr)}
+  #bar .grp:first-child{display:grid;grid-template-columns:1fr 1fr;gap:6px}
+  #bar .grp:first-child h2{grid-column:1/-1}
+  .secb{margin:0;padding:8px}.secb small{display:none}
+  .side{position:static;height:auto;border-right:0;border-bottom:1px solid var(--line);gap:16px;padding:20px 16px}
+  .side .exambtn{margin-top:0}
+  .main{padding:18px 12px 48px}
+}
 </style>
 
-<div class="wrap">
-  <header class="hero">
-    <div>
-      <span class="eyebrow">TOEFL ITP · Meta 450 / 677</span>
-      <h1>TOEFL ITP <span>Drill</span></h1>
-      <p class="sub">Practica por sección y dificultad, con pistas y explicaciones de un profesor en español.</p>
+<div class="app">
+  <aside class="side">
+    <div class="brand">
+      <h1>TOEFL ITP Drill</h1>
+      <p class="sub">Meta: 450 de 677. Pistas y explicaciones del profesor en español.</p>
     </div>
+    <div id="bar"></div>
     <a class="exambtn" href="exam.html">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6M12 2v3"/></svg>
-      <span><b>Modo examen</b><small>Simulacro cronometrado: 15 min, 45 min o completo</small></span>
-      <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+      <span><b>Modo examen</b><small>Simulacro de 15 min, 45 min o completo</small></span>
     </a>
-  </header>
-
-  <div class="panel" id="bar"></div>
-  <div class="card" id="card"></div>
-  <section class="prog" id="prog"></section>
-
+  </aside>
+  <main class="main"><div class="card" id="card"></div></main>
 </div>
 
 <script src="bank-listening.js"></script>
@@ -597,30 +632,29 @@ const ICON={play:'<svg viewBox="0 0 20 20"><path d="M6 4l10 6-10 6z" fill="curre
 function renderBar(){
   const cnt=k=>Q.filter(q=>q.sec===k).length;
   const all=diffs.size===Object.keys(DIFF).length,nd=d=>Q.filter(q=>(d==="all"||q.diff===d)&&secs.has(q.sec)).length;
-  $("bar").innerHTML=`<div class="frow"><span class="flabel">1 · Secciones<small>Puedes elegir varias</small></span><div class="chips">${Object.keys(SEC).map(k=>`<button class="chip" style="--c:var(--c${k})" data-sec="${k}" aria-pressed="${secs.has(k)}"><i class="dot"></i>${SEC[k]}<small>${cnt(k)}</small></button>`).join("")}</div></div>
-  <div class="frow"><span class="flabel">2 · Dificultad<small>Elige una</small></span><div class="segc" role="group">
+  $("bar").innerHTML=`<section class="grp"><h2>Secciones <small>toca para incluir u ocultar</small></h2>
+  ${Object.keys(SEC).map(k=>{const[o,t]=S.sec[k],p=t?Math.round(o/t*100):0;
+    return `<button class="secb" style="--c:var(--c${k})" data-sec="${k}" aria-pressed="${secs.has(k)}"><i class="box" aria-hidden="true"></i><span class="nm">${SEC[k]}</span><span class="pc">${t?p+"%":"–"}</span><span class="t"><i style="width:${p}%"></i></span><small>${cnt(k)} preguntas · ${t?o+" de "+t+" bien":"sin intentos"}</small></button>`}).join("")}</section>
+  <section class="grp"><h2>Dificultad <small>puedes combinar</small></h2><div class="segc" role="group">
     <button style="--c:var(--acc)" data-diff="all" aria-pressed="${all}">Todas<small>${nd("all")}</small></button>
-    ${Object.keys(DIFF).map(d=>`<button style="--c:var(--${DCOL[d]})" data-diff="${d}" aria-pressed="${!all&&diffs.has(d)}"><i class="dot"></i>${DIFF[d]}<small>${nd(d)}</small></button>`).join("")}</div></div>
-  <div class="frow"><span class="flabel">3 · Opciones</span><div class="chips">
+    ${Object.keys(DIFF).map(d=>`<button style="--c:var(--${DCOL[d]})" data-diff="${d}" aria-pressed="${diffs.has(d)}"><i class="dot"></i>${DIFF[d]}<small>${nd(d)}</small></button>`).join("")}</div></section>
+  <section class="grp"><h2>Mazo</h2><div class="opts2">
     <button class="chip" style="--c:var(--star)" id="staronly" aria-pressed="${starOnly}">★ Solo marcadas<small>${S.stars.length}</small></button>
-    <label class="switch"><input type="checkbox" id="shuf" ${shuf?"checked":""}><span></span>Mezclar</label>
-    <button class="primary" id="newdeck">Nuevo mazo</button></div></div>`;
-}
-function renderProg(){
-  const rows=Object.keys(SEC).map(k=>{const[o,t]=S.sec[k];const p=t?Math.round(o/t*100):0;
-    return `<div class="row" style="--c:var(--c${k})"><span>${SEC[k]}</span><b>${t?p+"%":"sin datos"} <small style="color:var(--mut);font-weight:400">${o}/${t}</small></b><div class="t"><i style="width:${p}%"></i></div></div>`}).join("");
-  $("prog").innerHTML=`<h2>Tu precisión por sección <button class="link" id="reset">${resetArm?"Confirmar: borrar todo el progreso":"Reiniciar progreso"}</button></h2>${rows}<p class="note">Tu progreso y tus preguntas marcadas se guardan en este navegador.</p>`;
+    <label class="switch"><input type="checkbox" id="shuf" ${shuf?"checked":""}><span></span>Mezclar</label></div>
+    <button class="primary wide" id="newdeck">Nuevo mazo</button></section>
+  <section class="grp"><h2>Tu historial</h2>${stats()}
+    <button class="link" id="reset">${resetArm?"Confirmar: borrar todo el progreso":"Reiniciar progreso"}</button></section>`;
 }
 function stats(){
   return `<div class="stats"><span>vistas <b>${S.seen}</b></span><span class="g">bien <b>${S.ok}</b></span><span class="r">mal <b>${S.bad}</b></span><span class="s">racha <b>${S.streak}</b></span><span>mejor <b>${S.best}</b></span></div>`;
 }
 function render(){
-  renderBar();renderProg();
+  renderBar();
   const card=$("card");
   if(!deck.length){card.innerHTML=`<div class="end"><p>No hay preguntas con estos filtros.</p><p style="color:var(--mut)">Activa al menos una sección y una dificultad, o desmarca "Solo marcadas".</p></div>`;return}
   if(pos>=deck.length){
     const done=Object.values(ans).filter(a=>a.done),ok=done.filter(a=>a.ok).length;
-    card.innerHTML=`<div class="top"><div class="nav"><button class="btn" id="back">← Atrás</button></div><div class="count"><b>Fin</b>${stats()}</div><div class="nav"></div></div>
+    card.innerHTML=`<div class="top"><div class="nav"><button class="btn" id="back">← Atrás</button></div><div class="count"><b>Fin</b></div><div class="nav"></div></div>
     <div class="end"><b>${done.length?Math.round(ok/done.length*100):0}%</b><p>Respondiste ${ok} de ${done.length} correctamente en este mazo.</p><button class="primary" id="newdeck2">Nuevo mazo</button></div>`;return;
   }
   const {q,p}=deck[pos],st=ans[q.id]||{},done=!!st.done,right=p.indexOf(q.a);
@@ -659,7 +693,7 @@ function render(){
   const anim=(enter?" enter":"")+(fx==="pop"?" pop":"")+(fx==="judge"?" judged":"");fx="";
   card.innerHTML=`<div class="top">
     <div class="nav"><button class="btn" id="back" ${pos?"":"disabled"}>← Atrás</button><button class="btn" id="repeat" ${done?"":"disabled"}>Repetir</button></div>
-    <div class="count"><b>${pos+1}</b><span>/${deck.length}</span>${stats()}</div>
+    <div class="count"><b>${pos+1}</b><span>/${deck.length}</span></div>
     <div class="nav"><button class="btn" id="star" aria-pressed="${star}" aria-label="Marcar">${star?"★":"☆"}</button><button class="btn" id="next">Siguiente →</button></div></div>
     <div class="pbar"><i style="width:${(pos+1)/deck.length*100}%"></i></div>
     <div class="body${anim}"><div class="tags"><span class="tag sec">${SEC[q.sec]}</span><span class="tag">${q.part}</span><span class="tag dif" style="--d:var(--${DCOL[q.diff]})">${DIFF[q.diff]}</span><span class="tag">${esc(q.topic)}</span></div>
@@ -682,7 +716,10 @@ function go(n){const t=pos+n;if(t<0||t>deck.length)return;pos=t;showTx=false;sto
 document.addEventListener("click",e=>{
   const t=e.target.closest("button,input");if(!t)return;
   if(t.dataset.sec){secs.has(t.dataset.sec)?secs.delete(t.dataset.sec):secs.add(t.dataset.sec);newDeck();return}
-  if(t.dataset.diff){diffs=t.dataset.diff==="all"?new Set(Object.keys(DIFF)):new Set([t.dataset.diff]);newDeck();return}
+  if(t.dataset.diff){const d=t.dataset.diff;
+    if(d==="all")diffs=new Set(Object.keys(DIFF));
+    else if(diffs.has(d)){if(diffs.size>1)diffs.delete(d)}else diffs.add(d);
+    newDeck();return}
   if(t.dataset.d!=null){choose(+t.dataset.d);return}
   switch(t.id){
     case "staronly":starOnly=!starOnly;newDeck();break;
