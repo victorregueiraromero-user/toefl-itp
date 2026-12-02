@@ -73,6 +73,64 @@ table.st{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}
 table.st th,table.st td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;white-space:nowrap}
 table.st th{color:var(--mut);font-weight:600;font-size:13px}
 .okc{color:var(--ok);font-weight:700}.badc{color:var(--bad);font-weight:700}
+
+/* ===== Rediseño: color por modo y sección, animaciones ===== */
+:root{--cL:light-dark(#2f63e0,#7ea3ff);--cSW:light-dark(#7a3fe0,#b796ff);--cR:light-dark(#0e8a77,#4fd3b8)}
+#app{--c:var(--acc)}
+.hero{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;justify-content:space-between;margin-bottom:6px}
+.eyebrow{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);background:var(--accbg);padding:4px 10px;border-radius:99px;margin-bottom:10px}
+.back{display:inline-flex;align-items:center;gap:6px;text-decoration:none;font-weight:600;border:1px solid var(--line);border-radius:99px;padding:8px 14px;color:var(--ink);transition:background .2s,transform .15s}
+.back:hover{background:var(--soft);transform:translateX(-2px)}
+.modes{gap:16px;margin-top:20px}
+.mode{--m:var(--acc);position:relative;overflow:hidden;display:flex;flex-direction:column;gap:10px;border:1.5px solid color-mix(in srgb,var(--m) 35%,var(--line));border-radius:18px;padding:20px;
+  background:linear-gradient(160deg,color-mix(in srgb,var(--m) 16%,var(--bg)),var(--bg) 70%);transition:transform .2s,box-shadow .2s,border-color .2s}
+.mode:hover{transform:translateY(-4px);border-color:var(--m);box-shadow:0 16px 34px -18px var(--m)}
+.mode .ic{width:46px;height:46px;border-radius:14px;display:grid;place-items:center;background:var(--m);color:var(--bg)}
+.mode .ic svg{width:26px;height:26px}
+.mode .tm{font-size:34px;font-weight:800;line-height:1;color:var(--m);letter-spacing:-.02em}
+.mode b{font-size:17px}
+.mode .badge{position:absolute;top:16px;right:16px;font-size:12px;font-weight:700;padding:3px 10px;border-radius:99px;background:var(--m);color:var(--bg)}
+.mode .go{margin-top:auto;font-weight:700;color:var(--m);display:flex;align-items:center;gap:6px}
+.mode .go i{font-style:normal;transition:transform .2s}.mode:hover .go i{transform:translateX(5px)}
+.mix{display:grid;gap:6px;font-size:13px;color:var(--mut)}
+.mix div{display:grid;grid-template-columns:110px 1fr 28px;gap:8px;align-items:center}
+.mix s{display:block;height:8px;border-radius:4px;background:var(--soft);text-decoration:none;overflow:hidden}
+.mix s i{display:block;height:100%;border-radius:4px}
+.mix b{font-size:13px;color:var(--ink);text-align:right;font-variant-numeric:tabular-nums}
+.card{border-radius:16px;position:relative;overflow:hidden}
+.card.sx{border-top:4px solid var(--c)}
+.card h2 .n{display:inline-grid;place-items:center;width:30px;height:30px;border-radius:9px;background:var(--c);color:var(--bg);font-size:16px;margin-right:8px;vertical-align:2px}
+.btn{border-radius:10px;transition:background .2s,transform .15s,filter .2s}
+.btn:hover:not(:disabled){transform:translateY(-1px)}
+.btn.pri{background:var(--c);border-color:var(--c)}
+.btn.pri:hover:not(:disabled){filter:brightness(1.1)}
+.top{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:3px solid var(--c)}
+.sec{color:var(--c);display:flex;align-items:center;gap:8px}
+.sec::before{content:"";width:10px;height:10px;border-radius:50%;background:var(--c)}
+.timer{padding:2px 12px;border-radius:10px;background:var(--soft)}
+.timer.low{background:var(--badbg)}
+.opt{transition:border-color .15s,background .15s,transform .15s}
+.opt:hover:not(:disabled){border-color:var(--c);transform:translateX(3px)}
+.opt .l{color:var(--c)}
+.opt.sel{border-color:var(--c);background:color-mix(in srgb,var(--c) 12%,var(--bg))}
+.sent u i{color:var(--c)}
+.grid button{transition:background .15s,transform .15s}
+.grid button:hover{transform:scale(1.08)}
+.grid button.ans{background:color-mix(in srgb,var(--c) 22%,var(--bg));border-color:var(--c)}
+.grid button.cur{outline-color:var(--c)}
+.gq.cur{border-color:var(--c)}
+.listen{border-left:4px solid var(--c)}
+.res div{border-top:4px solid var(--c)}
+.big{background:linear-gradient(90deg,var(--cL),var(--cSW),var(--cR));-webkit-background-clip:text;background-clip:text;color:transparent}
+@media(prefers-reduced-motion:no-preference){
+  .anim>.card,.anim .mode,.anim.card,.anim .qbody{animation:fadeUp .4s ease both}
+  .anim .mode:nth-child(2){animation-delay:.08s}.anim .mode:nth-child(3){animation-delay:.16s}
+  .anim>.card:nth-of-type(2){animation-delay:.1s}.anim>.card:nth-of-type(3){animation-delay:.18s}
+  .opt.sel .l{animation:pop .25s ease}
+  .timer.low{animation:p 1s infinite}
+}
+@keyframes fadeUp{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{transform:scale(.6)}60%{transform:scale(1.3)}100%{transform:scale(1)}}
 </style>
 <body>
 <div class="wrap" id="app"></div>
@@ -88,6 +146,8 @@ const $=id=>document.getElementById(id),app=$("app");
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const fmt=s=>esc(s).replace(/\*\*(.+?)\*\*/g,"<b>$1</b>");
 const L4="ABCD",KEY="toeflitp-exam-v1";
+const theme=k=>{app.style.setProperty("--c",k?`var(--c${k})`:"var(--acc)");app.classList.add("anim")};
+const MSTY={m15:["light-dark(#0b8a63,#38d9a9)","Práctica diaria"],m45:["light-dark(#d9480f,#ffa94d)","Media sesión"],full:["light-dark(#6741d9,#b197fc)","Simulacro real"]};
 const MODES={
   m15:{name:"Rápido",time:"15 min",desc:"8 diálogos cortos · 8 de gramática en 5 min · 1 texto con 7 preguntas en 7 min",L:{A:8,B:0,C:0},S:3,W:5,swMin:5,R:{n:1,per:7},rMin:7},
   m45:{name:"Medio",time:"45 min",desc:"12 diálogos + 1 conversación + 1 charla · 16 de gramática en 10 min · 2 textos con 20 preguntas en 22 min",L:{A:12,B:1,C:1},S:6,W:10,swMin:10,R:{n:2,per:10},rMin:22},
@@ -174,8 +234,14 @@ window.addEventListener("beforeunload",e=>{if(X&&!X.done){e.preventDefault();e.r
 function home(){
   stopAll();X=null;
   const h=hist().slice(-5).reverse();
-  app.innerHTML=`<h1>Modo examen</h1><p class="sub">Simulacro con las reglas del TOEFL ITP. <a href="index.html">← Volver al drill</a></p>
-  <div class="modes">${Object.entries(MODES).map(([k,m])=>`<button class="mode" data-m="${k}"><b>${m.name} · ${m.time}</b><span>${m.desc}</span></button>`).join("")}</div>
+  theme();
+  const cnt=m=>({L:m.L.A+(m.L.B+m.L.C)*4,SW:m.S+m.W,R:m.R.n*m.R.per});
+  const ICON=`<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>`;
+  app.innerHTML=`<div class="hero"><div><span class="eyebrow">Simulacro con reglas reales</span><h1>Modo examen</h1><p class="sub">Elige cuánto tiempo tienes. El examen avanza solo y no hay pistas hasta el final.</p></div><a class="back" href="index.html">← Volver al drill</a></div>
+  <div class="modes">${Object.entries(MODES).map(([k,m])=>{const c=cnt(m),[col,tag]=MSTY[k];return `<button class="mode" style="--m:${col}" data-m="${k}">${k==="full"?`<span class="badge">Recomendado</span>`:""}
+    <span class="ic">${ICON}</span><span class="tm">${m.time}</span><b>${m.name} · ${tag}</b>
+    <span class="mix">${[["L","Listening"],["SW","Gramática"],["R","Reading"]].map(([s,n])=>`<div><span>${n}</span><s><i style="width:${c[s]/50*100}%;background:var(--c${s})"></i></s><b>${c[s]}</b></div>`).join("")}</span>
+    <span class="go">Empezar <i>→</i></span></button>`}).join("")}</div>
   <div class="card"><h2>Reglas (igual que el examen real)</h2><ul class="rules">
   <li><b>Listening:</b> cada audio suena <b>una sola vez</b>, a velocidad normal. La pregunta solo se escucha, no se lee. Tienes unos 12 segundos para contestar y el examen avanza solo.</li>
   <li><b>Structure y Written Expression</b> comparten un solo cronómetro. <b>Reading</b> tiene el suyo.</li>
@@ -191,8 +257,8 @@ function home(){
   app.querySelectorAll(".mode").forEach(b=>b.onclick=()=>{
     if(b.dataset.m!=="full"){X=build(b.dataset.m);introL();return}
     const done=new Set(hist().map(r=>r.ex).filter(Boolean));
-    app.innerHTML=`<h1>Examen completo</h1><p class="sub"><a href="#" id="back">← Volver</a></p><p>Elige la versión. Cada una tiene 140 preguntas distintas.</p>
-    <div class="modes">${Object.entries(window.EXAM_DATA).map(([k,e])=>`<button class="mode" data-e="${k}"><b>${esc(e.title)}</b><span>${done.has(k)?"Ya lo hiciste":"Sin intentos"}</span></button>`).join("")}</div>`;
+    app.innerHTML=`<div class="hero"><div><span class="eyebrow">Completo · ~2 horas</span><h1>Elige la versión</h1><p class="sub">Cada versión tiene 140 preguntas distintas.</p></div><a class="back" href="#" id="back">← Volver</a></div>
+    <div class="modes">${Object.entries(window.EXAM_DATA).map(([k,e],i)=>`<button class="mode" style="--m:${["light-dark(#6741d9,#b197fc)","light-dark(#c2255c,#f783ac)","light-dark(#1971c2,#74c0fc)"][i%3]}" data-e="${k}"><span class="tm">${i+1}</span><b>${esc(e.title)}</b><span class="qn">${done.has(k)?"Ya lo hiciste":"Sin intentos"}</span><span class="go">Empezar <i>→</i></span></button>`).join("")}</div>`;
     $("back").onclick=e=>{e.preventDefault();home()};
     app.querySelectorAll("[data-e]").forEach(x=>x.onclick=()=>{X=build("full",x.dataset.e);introL()});
   });
@@ -200,7 +266,8 @@ function home(){
 
 // --- Listening ---
 function introL(){
-  app.innerHTML=`<div class="card"><h2>Sección 1 · Listening Comprehension</h2>
+  theme("L");
+  app.innerHTML=`<div class="card sx"><h2><span class="n">1</span>Listening Comprehension</h2>
   <p>En esta sección vas a escuchar conversaciones y charlas en inglés. <b>Cada audio suena una sola vez.</b> Después de cada pregunta tienes unos 12 segundos para elegir la mejor respuesta. Puedes leer las opciones mientras escuchas.</p>
   <p><b>Part A:</b> conversaciones cortas entre dos personas. <b>Part B:</b> conversaciones largas. <b>Part C:</b> charlas. ${X.L.length} grupos, ${X.Lqs.length} preguntas.</p>
   ${X.hasTTS?"":`<p class="warn">Tu navegador no tiene voz en inglés. No puedes hacer el Listening aquí; se omitirá y no se calculará el puntaje total.</p>`}
@@ -234,12 +301,13 @@ async function runL(){
   }
   if(run===X.run)introSW();
 }
-async function narr(t){app.innerHTML=`<div class="card"><div class="listen"><span class="dot on"></span><b>Instrucciones</b></div><p>${esc(t)}</p></div>`;await say([["N",t]])}
+async function narr(t){app.innerHTML=`<div class="card sx"><div class="listen"><span class="dot on"></span><b>Instrucciones</b></div><p>${esc(t)}</p></div>`;await say([["N",t]])}
 function renderL(it,qi,status){
+  const k="L"+it.nums[0]+":"+qi;app.classList.toggle("anim",X.lastQ!==k);X.lastQ=k;
   const blocks=it.kind==="A"?[{q:it.item,num:it.nums[0],idx:0}]:it.g.qs.map((q,i)=>({q,num:it.nums[i],idx:i}));
   app.innerHTML=`<div class="top"><span class="sec">Listening · Part ${it.kind==="A"?"A":it.part}</span><span>Pregunta ${blocks[Math.max(qi,0)].num} de ${X.Lqs.length}</span></div>
   <div class="listen"><span class="dot ${status.startsWith("Escucha")?"on":""}" id="dot"></span><span id="st">${esc(status)}</span></div>
-  ${blocks.map(b=>`<div class="${it.kind==="G"?"gq"+(b.idx===qi?" cur":""):""}"><div class="qn">${b.num}.</div><div class="opts">${b.q.opts.map((o,d)=>`<button class="opt ${X.ans.L[b.q.key]===d?"sel":""}" data-k="${b.q.key}" data-d="${d}"><span class="l">${L4[d]}</span><span>${esc(o)}</span></button>`).join("")}</div></div>`).join("")}`;
+  ${blocks.map(b=>`<div class="qbody ${it.kind==="G"?"gq"+(b.idx===qi?" cur":""):""}"><div class="qn">${b.num}.</div><div class="opts">${b.q.opts.map((o,d)=>`<button class="opt ${X.ans.L[b.q.key]===d?"sel":""}" data-k="${b.q.key}" data-d="${d}"><span class="l">${L4[d]}</span><span>${esc(o)}</span></button>`).join("")}</div></div>`).join("")}`;
   app.querySelectorAll(".opt").forEach(b=>b.onclick=()=>{X.ans.L[b.dataset.k]=+b.dataset.d;app.querySelectorAll(`.opt[data-k="${b.dataset.k}"]`).forEach(o=>o.classList.toggle("sel",o===b))});
 }
 function countdown(it,qi,sec){
@@ -262,7 +330,8 @@ function startTimer(min,onEnd){
 function introSW(){
   stopAll();X.run=null;
   const nS=X.SW.filter(q=>q.sec==="S").length,nW=X.SW.length-nS;
-  app.innerHTML=`<div class="card"><h2>Sección 2 · Structure and Written Expression</h2>
+  theme("SW");
+  app.innerHTML=`<div class="card sx"><h2><span class="n">2</span>Structure and Written Expression</h2>
   <p><b>Tiempo: ${X.m.swMin} minutos</b> para ${X.SW.length} preguntas (${nS} de Structure y ${nW} de Written Expression).</p>
   <p><b>Structure:</b> elige la palabra o frase que completa correctamente la oración. <b>Written Expression:</b> cada oración tiene cuatro partes subrayadas; elige la que es <b>incorrecta</b>.</p>
   <p>Puedes moverte entre preguntas y marcar las que quieras revisar. Cuando el tiempo llegue a cero, la sección se entrega sola.</p>
@@ -271,7 +340,8 @@ function introSW(){
 }
 function introR(){
   stopAll();
-  app.innerHTML=`<div class="card"><h2>Sección 3 · Reading Comprehension</h2>
+  theme("R");
+  app.innerHTML=`<div class="card sx"><h2><span class="n">3</span>Reading Comprehension</h2>
   <p><b>Tiempo: ${X.m.rMin} minutos</b> para ${X.R.length} preguntas sobre ${new Set(X.R.map(q=>q.ps)).size} texto(s).</p>
   <p>Lee cada texto y contesta según lo que el texto dice o implica. Recuerda: aproximadamente un minuto por pregunta.</p>
   <div class="nav"><button class="btn pri" id="go">Empezar (inicia el cronómetro)</button></div></div>`;
@@ -280,7 +350,7 @@ function introR(){
 function finishSW(){if(X.secDone==="SW")return;X.secDone="SW";X.view=null;introR()}
 function finishR(){if(X.secDone==="R")return;X.secDone="R";X.view=null;results()}
 function renderQ(sec){
-  X.view=sec;
+  X.view=sec;const k=sec+X.cur;app.classList.toggle("anim",X.lastQ!==k);X.lastQ=k;
   const list=X[sec],q=list[X.cur],sel=X.ans[sec][q.key];
   let body;
   if(q.sec==="W"){
@@ -294,7 +364,7 @@ function renderQ(sec){
   const passage=sec==="R"?`<div class="passage"><h3>${esc(q.ps.t)}</h3>${q.ps.p.map((t,i)=>`<p><i>${i+1}</i><span>${esc(t)}</span></p>`).join("")}</div>`:"";
   const answered=list.filter(x=>X.ans[sec][x.key]!=null).length;
   app.innerHTML=`<div class="top"><span class="sec">${sec==="R"?"Reading Comprehension":"Structure and Written Expression"}</span><span>Pregunta ${X.cur+1} de ${list.length} · contestadas ${answered}</span><span class="timer" id="timer"></span></div>
-  <div class="card ${sec==="R"?"split":""}" style="border:0;padding:12px 0">${passage}<div>${body}
+  <div class="card ${sec==="R"?"split":""}" style="border:0;padding:12px 0">${passage}<div class="qbody">${body}
   <div class="nav"><button class="btn" id="prev" ${X.cur?"":"disabled"}>← Anterior</button><button class="btn" id="next" ${X.cur<list.length-1?"":"disabled"}>Siguiente →</button>
   <button class="btn" id="flag">${X.flags[sec][q.key]?"Quitar marca":"Marcar para revisar"}</button></div>
   <div class="grid">${list.map((x,i)=>`<button data-i="${i}" class="${X.ans[sec][x.key]!=null?"ans":""} ${i===X.cur?"cur":""} ${X.flags[sec][x.key]?"flag":""}">${i+1}</button>`).join("")}</div>
@@ -308,15 +378,6 @@ function renderQ(sec){
     e.dataset.c=1;e.textContent="Confirmar: terminar sección";$("endmsg").textContent=`Sin contestar: ${list.length-answered}. No podrás volver.`};
 }
 function startTimerUpd(){const t=$("timer");if(!t)return;const left=Math.max(0,deadline-Date.now()),m=Math.floor(left/60000),s=Math.floor(left%60000/1000);t.textContent=m+":"+String(s).padStart(2,"0")}
-document.addEventListener("keydown",e=>{
-  if(!X||!X.view||!$("end"))return;
-  const sec=X.view,list=X[sec];
-  const k=e.key.toUpperCase(),d="ABCD".indexOf(k)>=0?"ABCD".indexOf(k):"1234".indexOf(k);
-  if(d>=0&&!e.metaKey&&!e.ctrlKey){X.ans[sec][list[X.cur].key]=d;renderQ(sec)}
-  else if(e.key==="ArrowRight"&&X.cur<list.length-1){X.cur++;renderQ(sec)}
-  else if(e.key==="ArrowLeft"&&X.cur>0){X.cur--;renderQ(sec)}
-});
-
 // --- resultados ---
 // Estimación aproximada: ETS usa tablas propias por versión; esto solo da una idea.
 const scale=(c,n,max)=>n?Math.round(31+(max-31)*c/n):null;
@@ -338,6 +399,7 @@ function results(){
   const h=hist();h.push({d:Date.now(),mk:X.mk,ex:X.ex,L:sL,S:sS,R:sR,total});localStorage.setItem(KEY,JSON.stringify(h.slice(-30)));
   const gap=total==null?"":total>=450?`<p style="color:var(--ok)"><b>Superaste la meta de 450.</b> Repite el examen en otro momento para confirmar que no fue suerte.</p>`:`<p>Te faltan <b>${450-total}</b> puntos para 450. Revisa abajo las preguntas falladas: la explicación dice exactamente dónde estaba la respuesta.</p>`;
   const weakest=[["Listening",sL],["Structure / Written Expression",sS],["Reading",sR]].filter(x=>x[1]!=null).sort((a,b)=>a[1]-b[1])[0];
+  theme();
   app.innerHTML=`<h1>Resultado · ${MODES[X.mk].name}</h1><p class="sub"><a href="#" id="home">← Volver al inicio del modo examen</a></p>
   <div class="card"><div class="big">${total??"—"}</div><p class="sub">Puntaje total estimado (escala 310 - 677)${total==null?" · sin Listening no se puede calcular":""}</p>${gap}
   <div class="res"><div><b>${sL??"—"}</b><span>Listening (31-68) · ${cL}/${X.Lqs.length}</span></div><div><b>${sS}</b><span>Structure y Written Expr. (31-68) · ${cSW}/${X.SW.length}</span></div><div><b>${sR}</b><span>Reading (31-67) · ${cR}/${X.R.length}</span></div></div>

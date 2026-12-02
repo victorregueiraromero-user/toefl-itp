@@ -118,31 +118,104 @@ kbd{border:1px solid var(--line);border-radius:4px;padding:0 5px;font-size:13px}
 .end b{font-size:56px;display:block;line-height:1}
 @media(max-width:600px){.top{grid-template-columns:1fr 1fr;}.count{grid-column:1/-1;order:-1}.nav:last-child{justify-content:flex-end}.opt{font-size:16px;padding:12px}}
 @media(prefers-reduced-motion:no-preference){.opt,.bub{transition:background .15s,border-color .15s}}
+
+/* ===== Rediseño: colores por sección y dificultad, panel de filtros, animaciones ===== */
+:root{--cL:light-dark(#2f63e0,#7ea3ff);--cS:light-dark(#7a3fe0,#b796ff);--cW:light-dark(#d1541a,#ff9d66);--cR:light-dark(#0e8a77,#4fd3b8);
+  --dE:light-dark(#11804a,#56d494);--dN:light-dark(#b7791f,#f5c451);--dH:light-dark(#c5321f,#ff7f6e);--star:light-dark(#c98a00,#f5c451)}
+.hero{display:flex;flex-wrap:wrap;gap:18px;align-items:center;justify-content:space-between;padding-bottom:20px;border-bottom:0}
+.eyebrow{display:inline-flex;gap:8px;align-items:center;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--acc);background:var(--accbg);padding:4px 10px;border-radius:99px;margin-bottom:10px}
+.hero h1 span{background:linear-gradient(90deg,var(--cL),var(--cS) 45%,var(--cW) 75%,var(--cR));-webkit-background-clip:text;background-clip:text;color:transparent}
+.exambtn{display:flex;align-items:center;gap:14px;text-decoration:none;color:#fff;padding:14px 18px 14px 16px;border-radius:16px;
+  background:linear-gradient(135deg,#3b5bdb,#7048e8 55%,#c2255c);box-shadow:0 8px 24px -10px #7048e8;transition:transform .2s,box-shadow .2s}
+.exambtn:hover{transform:translateY(-2px);box-shadow:0 14px 30px -10px #7048e8}
+.exambtn svg{width:30px;height:30px;flex:none}
+.exambtn b{display:block;font-size:18px}.exambtn small{opacity:.85;font-size:13px}
+.exambtn .arr{width:20px;height:20px;transition:transform .2s}.exambtn:hover .arr{transform:translateX(4px)}
+.panel{border:1px solid var(--line);border-radius:16px;background:var(--soft);padding:14px 16px;display:grid;gap:12px;margin:4px 0 18px}
+.frow{display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px}
+.flabel{min-width:130px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--mut)}
+.flabel small{display:block;text-transform:none;letter-spacing:0;font-weight:400;font-size:12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.chip{--c:var(--acc);display:inline-flex;align-items:center;gap:8px;border-radius:99px;border:1.5px solid color-mix(in srgb,var(--c) 45%,var(--line));background:var(--bg);color:var(--ink);padding:7px 14px;font-weight:500;transition:background .2s,color .2s,transform .15s,border-color .2s}
+.chip:hover{transform:translateY(-1px);border-color:var(--c)}
+.chip .dot,.segc .dot{width:10px;height:10px;border-radius:50%;background:var(--c);flex:none;transition:background .2s}
+.chip[aria-pressed=true]{background:var(--c);border-color:var(--c);color:var(--bg)}
+.chip[aria-pressed=true] .dot{background:var(--bg)}
+.chip small{opacity:.75;margin-left:0}
+.segc{display:inline-flex;flex-wrap:wrap;gap:4px;padding:4px;border-radius:12px;background:var(--bg);border:1px solid var(--line)}
+.segc button{--c:var(--acc);display:inline-flex;align-items:center;gap:7px;border:0;background:transparent;border-radius:9px;padding:7px 14px;cursor:pointer;font-weight:500;transition:background .2s,color .2s}
+.segc button:hover{background:color-mix(in srgb,var(--c) 14%,transparent)}
+.segc button[aria-pressed=true]{background:var(--c);color:var(--bg)}
+.segc button[aria-pressed=true] .dot{background:var(--bg)}
+.segc small{opacity:.75}
+.switch{display:inline-flex;align-items:center;gap:8px;cursor:pointer;font-size:15px}
+.switch input{position:absolute;opacity:0;width:1px;height:1px}
+.switch span{width:38px;height:22px;border-radius:99px;background:var(--line);position:relative;transition:background .2s}
+.switch span::after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#fff;transition:transform .2s}
+.switch input:checked+span{background:var(--acc)}
+.switch input:checked+span::after{transform:translateX(16px)}
+.switch input:focus-visible+span{outline:2px solid var(--acc);outline-offset:2px}
+.primary{border-radius:10px;transition:transform .15s,filter .2s}
+.primary:hover:not(:disabled){transform:translateY(-1px);filter:brightness(1.08)}
+.card{--c:var(--acc);position:relative;overflow:hidden;border-radius:16px;box-shadow:0 10px 30px -18px color-mix(in srgb,var(--c) 70%,transparent)}
+.card::before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:var(--c)}
+.pbar{height:4px;background:var(--soft);margin:-1px 0 0}
+.pbar i{display:block;height:100%;background:color-mix(in srgb,var(--c) 60%,transparent);transition:width .4s ease}
+.tag.sec{background:color-mix(in srgb,var(--c) 16%,transparent);color:var(--c)}
+.tag.dif{border-color:transparent;font-weight:600;background:color-mix(in srgb,var(--d) 16%,transparent);color:var(--d)}
+.stats span{background:var(--soft);border-radius:99px;padding:2px 10px}
+.stats .s b{color:var(--star)}
+.opt .l{color:var(--c)}
+.opt:hover:not(:disabled){border-color:var(--c);transform:translateX(3px)}
+.opt.sel{border-color:var(--c);box-shadow:inset 0 0 0 1px var(--c);background:color-mix(in srgb,var(--c) 8%,var(--bg))}
+.opt.sel .bub{background:var(--c);border-color:var(--c)}
+.opt.sel.wrong{border-color:var(--bad);background:var(--badbg);box-shadow:inset 0 0 0 1px var(--bad)}.opt.sel.wrong .bub{background:var(--bad);border-color:var(--bad)}
+.opt.sel.right{border-color:var(--ok);background:var(--okbg);box-shadow:inset 0 0 0 1px var(--ok)}.opt.sel.right .bub{background:var(--ok);border-color:var(--ok)}
+.primary{color:var(--bg)}
+.play{background:var(--c);color:var(--bg)}
+.hint{border-left-color:var(--c)}.hint b{color:var(--c)}
+.seg i{color:var(--c)}
+.prog{background:var(--soft);border-radius:16px;padding:16px 18px}
+.row .t i{background:var(--c);transition:width .6s ease}
+.prog .note{grid-column:1/-1;font-size:13px;color:var(--mut);margin:0}
+@media(prefers-reduced-motion:no-preference){
+  .opt{transition:background .15s,border-color .15s,transform .15s}
+  .enter{animation:fadeUp .35s ease both}
+  .enter .opt{animation:fadeUp .35s ease both;animation-delay:calc(var(--i)*60ms + 80ms)}
+  .pop .opt.sel .bub{animation:pop .25s ease}
+  .judged .fb{animation:slideIn .35s ease both}
+  .judged .opt.wrong{animation:shake .4s ease}
+  .judged .opt.right{animation:glow .9s ease}
+  .judged .fb.ok h4{animation:pop .4s ease}
+  .exambtn{background-size:200% 200%;animation:shine 6s ease infinite}
+}
+@keyframes fadeUp{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes slideIn{from{opacity:0;transform:translateY(-6px)}to{opacity:1;transform:none}}
+@keyframes pop{0%{transform:scale(.6)}60%{transform:scale(1.2)}100%{transform:scale(1)}}
+@keyframes shake{0%,100%{transform:none}20%{transform:translateX(-7px)}40%{transform:translateX(6px)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
+@keyframes glow{0%{box-shadow:0 0 0 0 color-mix(in srgb,var(--ok) 60%,transparent)}100%{box-shadow:0 0 0 12px transparent}}
+@keyframes shine{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+@media(max-width:600px){.flabel{min-width:100%}.exambtn{width:100%}}
 </style>
 
 <div class="wrap">
-  <header>
+  <header class="hero">
     <div>
-      <h1>TOEFL ITP Drill</h1>
-      <p class="sub">Práctica por sección con explicación en español. Meta: 450 / 677. <a href="exam.html" style="color:var(--acc);font-weight:600">Modo examen →</a></p>
+      <span class="eyebrow">TOEFL ITP · Meta 450 / 677</span>
+      <h1>TOEFL ITP <span>Drill</span></h1>
+      <p class="sub">Practica por sección y dificultad, con pistas y explicaciones de un profesor en español.</p>
     </div>
-    <div class="goal">
-      <div><b>140</b>preguntas en el examen</div>
-      <div><b>115</b>minutos aprox.</div>
-      <div><b>450</b>tu meta</div>
-    </div>
+    <a class="exambtn" href="exam.html">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6M12 2v3"/></svg>
+      <span><b>Modo examen</b><small>Simulacro cronometrado: 15 min, 45 min o completo</small></span>
+      <svg class="arr" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>
   </header>
 
-  <div class="bar" id="bar"></div>
+  <div class="panel" id="bar"></div>
   <div class="card" id="card"></div>
   <section class="prog" id="prog"></section>
 
-  <details>
-    <summary>Atajos de teclado y cómo funciona el audio</summary>
-    <p><kbd>A</kbd>-<kbd>D</kbd> o <kbd>1</kbd>-<kbd>4</kbd> eligen opción, <kbd>Enter</kbd> revisa, <kbd>←</kbd> <kbd>→</kbd> navegan, <kbd>P</kbd> reproduce el audio.</p>
-    <p>El Listening usa la voz en inglés de tu navegador (funciona mejor en Chrome o Safari). En el examen real escuchas cada audio una sola vez y no ves la transcripción: intenta responder con un solo play.</p>
-    <p>Tu progreso y las preguntas marcadas con estrella se guardan en este navegador.</p>
-  </details>
 </div>
 
 <script src="bank-listening.js"></script>
@@ -473,7 +546,8 @@ let S={seen:0,ok:0,bad:0,streak:0,best:0,sec:{L:[0,0],S:[0,0],W:[0,0],R:[0,0]},s
 try{const s=JSON.parse(localStorage.getItem(KEY));if(s&&s.sec)S=s}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const DIFF={"Fácil":"Fácil","Media":"Normal","Difícil":"Difícil"};
-let secs=new Set(["L","S","W","R"]),diffs=new Set(Object.keys(DIFF)),starOnly=false,shuf=true,deck=[],pos=0,ans={},showTx=false,rate=0.9,playing=false,resetArm=false;
+const DCOL={"Fácil":"dE","Media":"dN","Difícil":"dH"};
+let lastId=null,fx="",secs=new Set(["L","S","W","R"]),diffs=new Set(Object.keys(DIFF)),starOnly=false,shuf=true,deck=[],pos=0,ans={},showTx=false,rate=0.9,playing=false,resetArm=false;
 
 const $=id=>document.getElementById(id);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
@@ -522,19 +596,23 @@ const ICON={play:'<svg viewBox="0 0 20 20"><path d="M6 4l10 6-10 6z" fill="curre
 // ---------- RENDER ----------
 function renderBar(){
   const cnt=k=>Q.filter(q=>q.sec===k).length;
-  $("bar").innerHTML=Object.keys(SEC).map(k=>`<button class="chip" data-sec="${k}" aria-pressed="${secs.has(k)}">${SEC[k]}<small>${cnt(k)}</small></button>`).join("")+
-  `<span class="lbl">Dificultad</span>`+Object.keys(DIFF).map(d=>`<button class="chip" data-diff="${d}" aria-pressed="${diffs.has(d)}">${DIFF[d]}<small>${Q.filter(q=>q.diff===d&&secs.has(q.sec)).length}</small></button>`).join("")+
-  `<span class="lbl"></span><button class="chip" id="staronly" aria-pressed="${starOnly}">Solo marcadas<small>${S.stars.length}</small></button>
-   <label class="chk"><input type="checkbox" id="shuf" ${shuf?"checked":""}> Mezclar</label>
-   <button class="primary" id="newdeck">Nuevo mazo</button>`;
+  const all=diffs.size===Object.keys(DIFF).length,nd=d=>Q.filter(q=>(d==="all"||q.diff===d)&&secs.has(q.sec)).length;
+  $("bar").innerHTML=`<div class="frow"><span class="flabel">1 · Secciones<small>Puedes elegir varias</small></span><div class="chips">${Object.keys(SEC).map(k=>`<button class="chip" style="--c:var(--c${k})" data-sec="${k}" aria-pressed="${secs.has(k)}"><i class="dot"></i>${SEC[k]}<small>${cnt(k)}</small></button>`).join("")}</div></div>
+  <div class="frow"><span class="flabel">2 · Dificultad<small>Elige una</small></span><div class="segc" role="group">
+    <button style="--c:var(--acc)" data-diff="all" aria-pressed="${all}">Todas<small>${nd("all")}</small></button>
+    ${Object.keys(DIFF).map(d=>`<button style="--c:var(--${DCOL[d]})" data-diff="${d}" aria-pressed="${!all&&diffs.has(d)}"><i class="dot"></i>${DIFF[d]}<small>${nd(d)}</small></button>`).join("")}</div></div>
+  <div class="frow"><span class="flabel">3 · Opciones</span><div class="chips">
+    <button class="chip" style="--c:var(--star)" id="staronly" aria-pressed="${starOnly}">★ Solo marcadas<small>${S.stars.length}</small></button>
+    <label class="switch"><input type="checkbox" id="shuf" ${shuf?"checked":""}><span></span>Mezclar</label>
+    <button class="primary" id="newdeck">Nuevo mazo</button></div></div>`;
 }
 function renderProg(){
   const rows=Object.keys(SEC).map(k=>{const[o,t]=S.sec[k];const p=t?Math.round(o/t*100):0;
-    return `<div class="row"><span>${SEC[k]}</span><b>${t?p+"%":"sin datos"} <small style="color:var(--mut);font-weight:400">${o}/${t}</small></b><div class="t"><i style="width:${p}%"></i></div></div>`}).join("");
-  $("prog").innerHTML=`<h2>Tu precisión por sección <button class="link" id="reset">${resetArm?"Confirmar: borrar todo el progreso":"Reiniciar progreso"}</button></h2>${rows}`;
+    return `<div class="row" style="--c:var(--c${k})"><span>${SEC[k]}</span><b>${t?p+"%":"sin datos"} <small style="color:var(--mut);font-weight:400">${o}/${t}</small></b><div class="t"><i style="width:${p}%"></i></div></div>`}).join("");
+  $("prog").innerHTML=`<h2>Tu precisión por sección <button class="link" id="reset">${resetArm?"Confirmar: borrar todo el progreso":"Reiniciar progreso"}</button></h2>${rows}<p class="note">Tu progreso y tus preguntas marcadas se guardan en este navegador.</p>`;
 }
 function stats(){
-  return `<div class="stats"><span>vistas <b>${S.seen}</b></span><span class="g">bien <b>${S.ok}</b></span><span class="r">mal <b>${S.bad}</b></span><span>racha <b>${S.streak}</b></span><span>mejor <b>${S.best}</b></span></div>`;
+  return `<div class="stats"><span>vistas <b>${S.seen}</b></span><span class="g">bien <b>${S.ok}</b></span><span class="r">mal <b>${S.bad}</b></span><span class="s">racha <b>${S.streak}</b></span><span>mejor <b>${S.best}</b></span></div>`;
 }
 function render(){
   renderBar();renderProg();
@@ -562,7 +640,7 @@ function render(){
     :`<div class="q">${q.lines?"Q: ":""}${esc(q.q)}</div>`;
   const opts=p.map((oi,d)=>{
     let c="opt";if(st.sel===d)c+=" sel";if(done&&d===right)c+=" right";if(done&&st.sel===d&&d!==right)c+=" wrong";
-    return `<button class="${c}" data-d="${d}" ${done?"disabled":""}><span class="l">${L4[d]}</span><span>${esc(optText(q,oi))}</span><span class="bub">${L4[d]}</span></button>`}).join("");
+    return `<button class="${c}" style="--i:${d}" data-d="${d}" ${done?"disabled":""}><span class="l">${L4[d]}</span><span>${esc(optText(q,oi))}</span><span class="bub">${L4[d]}</span></button>`}).join("");
   let fb="";
   if(done){
     const notes=p.map((oi,d)=>{const t=optText(q,oi),n=q.sec==="W"?q.n[oi]:q.o[oi][1];
@@ -576,31 +654,35 @@ function render(){
   const hint=(window.HINT||{})[q.id];
   const sthtml=(hint&&!done?`<div class="hint"><b>Pista del profesor:</b> ${fmt(hint)}</div>`:"")
     +(strat?`<details class="strat"><summary>Método para preguntas de ${esc(strat.t)}</summary><ol>${strat.s.map(x=>`<li>${fmt(x)}</li>`).join("")}</ol></details>`:"");
+  card.style.setProperty("--c",`var(--c${q.sec})`);
+  const enter=lastId!==q.id;lastId=q.id;
+  const anim=(enter?" enter":"")+(fx==="pop"?" pop":"")+(fx==="judge"?" judged":"");fx="";
   card.innerHTML=`<div class="top">
     <div class="nav"><button class="btn" id="back" ${pos?"":"disabled"}>← Atrás</button><button class="btn" id="repeat" ${done?"":"disabled"}>Repetir</button></div>
     <div class="count"><b>${pos+1}</b><span>/${deck.length}</span>${stats()}</div>
     <div class="nav"><button class="btn" id="star" aria-pressed="${star}" aria-label="Marcar">${star?"★":"☆"}</button><button class="btn" id="next">Siguiente →</button></div></div>
-    <div class="body"><div class="tags"><span class="tag sec">${SEC[q.sec]}</span><span class="tag">${q.part}</span><span class="tag">${DIFF[q.diff]}</span><span class="tag">${esc(q.topic)}</span></div>
+    <div class="pbar"><i style="width:${(pos+1)/deck.length*100}%"></i></div>
+    <div class="body${anim}"><div class="tags"><span class="tag sec">${SEC[q.sec]}</span><span class="tag">${q.part}</span><span class="tag dif" style="--d:var(--${DCOL[q.diff]})">${DIFF[q.diff]}</span><span class="tag">${esc(q.topic)}</span></div>
     <div class="split ${ctx?"has-p":""}">${ctx}<div>${audio}${qhtml}${sthtml}<div class="opts">${opts}</div>
     ${done?"":`<div class="foot"><button class="primary" id="check" ${st.sel==null?"disabled":""}>Revisar</button><span>${st.sel==null?"Elige una opción":"Opción "+L4[st.sel]}</span></div>`}${fb}</div></div></div>`;
   updPlay();
 }
 
 // ---------- ACTIONS ----------
-function choose(d){const {q}=deck[pos]||{};if(!q||ans[q.id]?.done)return;ans[q.id]={sel:d};render()}
+function choose(d){const {q}=deck[pos]||{};if(!q||ans[q.id]?.done)return;ans[q.id]={sel:d};fx="pop";render()}
 function check(){
   const it=deck[pos];if(!it)return;const {q,p}=it,st=ans[q.id];if(!st||st.sel==null||st.done)return;
   st.done=true;st.ok=p[st.sel]===q.a;
   S.seen++;S.sec[q.sec][1]++;
   if(st.ok){S.ok++;S.streak++;S.best=Math.max(S.best,S.streak);S.sec[q.sec][0]++}else{S.bad++;S.streak=0}
-  save();render();
+  save();fx="judge";render();
 }
 function go(n){const t=pos+n;if(t<0||t>deck.length)return;pos=t;showTx=false;stopAudio();render();window.scrollTo({top:$("card").offsetTop-12})}
 
 document.addEventListener("click",e=>{
   const t=e.target.closest("button,input");if(!t)return;
   if(t.dataset.sec){secs.has(t.dataset.sec)?secs.delete(t.dataset.sec):secs.add(t.dataset.sec);newDeck();return}
-  if(t.dataset.diff){diffs.has(t.dataset.diff)?diffs.delete(t.dataset.diff):diffs.add(t.dataset.diff);newDeck();return}
+  if(t.dataset.diff){diffs=t.dataset.diff==="all"?new Set(Object.keys(DIFF)):new Set([t.dataset.diff]);newDeck();return}
   if(t.dataset.d!=null){choose(+t.dataset.d);return}
   switch(t.id){
     case "staronly":starOnly=!starOnly;newDeck();break;
@@ -609,7 +691,7 @@ document.addEventListener("click",e=>{
     case "check":check();break;
     case "next":go(1);break;
     case "back":go(-1);break;
-    case "repeat":{const {q}=deck[pos];delete ans[q.id];showTx=false;render();break}
+    case "repeat":{const {q}=deck[pos];delete ans[q.id];showTx=false;lastId=null;render();break}
     case "star":{const id=deck[pos].q.id,i=S.stars.indexOf(id);i<0?S.stars.push(id):S.stars.splice(i,1);save();render();break}
     case "play":playing?(stopAudio(),updPlay()):speak(deck[pos].q);break;
     case "tx":showTx=!showTx;render();break;
@@ -617,16 +699,6 @@ document.addEventListener("click",e=>{
   }
 });
 document.addEventListener("change",e=>{if(e.target.id==="rate")rate=+e.target.value});
-document.addEventListener("keydown",e=>{
-  if(e.target.closest("select,input")||e.metaKey||e.ctrlKey||e.altKey)return;
-  const k=e.key.toLowerCase(),i="abcd".indexOf(k),n="1234".indexOf(k);
-  if(i>=0||n>=0){choose(i>=0?i:n);return}
-  if(k==="enter"){const st=deck[pos]&&ans[deck[pos].q.id];if(st&&st.done)go(1);else check();e.preventDefault()}
-  else if(k==="arrowright")go(1);
-  else if(k==="arrowleft")go(-1);
-  else if(k==="p"&&deck[pos]?.q.lines)playing?(stopAudio(),updPlay()):speak(deck[pos].q);
-});
-
 newDeck();
 }
 </script>
