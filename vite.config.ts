@@ -1,4 +1,4 @@
-// App nueva (v2): React + TypeScript en app/. Se compila a _site/v2/ junto al sitio actual.
+// App (React + TypeScript en app/). Se compila a _site/, que se publica en GitHub Pages; después tools/build-site.mjs agrega el audio.
 import {defineConfig} from "vite";
 import react from "@vitejs/plugin-react";
 import tailwindcss from "@tailwindcss/vite";
@@ -10,11 +10,11 @@ const repo = path.dirname(fileURLToPath(import.meta.url));
 
 export default defineConfig({
   root: "app",
-  base: "./", // rutas relativas: funciona en /toefl-itp/v2/ y en local
+  base: "./", // rutas relativas: funciona en /toefl-itp/ y en local
   plugins: [
     react(),
     tailwindcss(),
-    // en desarrollo sirve los clips de audio/ (en producción están en ../audio/, junto al sitio actual)
+    // en desarrollo sirve los clips de audio/ (en producción tools/build-site.mjs los copia a _site/audio/)
     {name: "audio-dev", configureServer(s) {
       s.middlewares.use("/audio", (req, res, next) => {
         const f = path.join(repo, "audio", path.basename((req.url || "").split("?")[0]));
@@ -25,5 +25,5 @@ export default defineConfig({
     }},
   ],
   // el banco del drill (~450 KB de JSON) va dentro del bundle principal
-  build: {outDir: path.join(repo, "_site/v2"), emptyOutDir: true, chunkSizeWarningLimit: 800},
+  build: {outDir: path.join(repo, "_site"), emptyOutDir: true, chunkSizeWarningLimit: 800},
 });

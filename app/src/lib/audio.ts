@@ -42,7 +42,7 @@ export async function play(lines: Line[], speed = 1): Promise<void> {
   if (!list) return tts(lines, speed, t);
   for (let i = 0; i < list.length; i++) {
     if (t !== token) return;
-    const a = current = new Audio(`../audio/${list[i]}.m4a`);
+    const a = current = new Audio(`./audio/${list[i]}.m4a`);
     a.playbackRate = speed;
     const ok = await new Promise<boolean>(res => { a.onended = () => res(true); a.onerror = () => res(false); a.play().catch(() => res(false)) });
     if (t !== token) return;
