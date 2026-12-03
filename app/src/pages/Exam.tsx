@@ -1,5 +1,5 @@
 // Modo examen: Listening (avanza solo, audio una vez) → Structure y Written Expression → Reading → resultado.
-import {useEffect, useState, type CSSProperties} from "react";
+import {useEffect, useRef, useState, type CSSProperties} from "react";
 import e1 from "../../../content/exams/e1.json";
 import e2 from "../../../content/exams/e2.json";
 import type {Exam} from "../../../content/schema";
@@ -10,7 +10,6 @@ import {L4, Rich, Sentence, PassageView, Option} from "../lib/ui";
 import {segments, SPEAKER} from "../lib/content";
 
 const EXAMS = [e1, e2] as unknown as Exam[];
-const MODE_COLOR: Record<ModeKey, string> = {m15: "light-dark(#0b8a63,#38d9a9)", m45: "light-dark(#d9480f,#ffa94d)", full: "light-dark(#6741d9,#b197fc)"};
 const DIR_A = "Part A. Directions: In Part A you will hear short conversations between two people. After each conversation, you will hear a question about the conversation. Choose the best answer.";
 const DIR_B = "Part B. Directions: In this part, you will hear longer conversations. After each conversation, you will hear several questions.";
 const DIR_C = "Part C. Directions: In this part, you will hear several talks. After each talk, you will hear some questions.";
@@ -37,6 +36,9 @@ export default function ExamPage() {
   const [result, setResult] = useState<ExamRecord & {c: Record<Sec, number>} | null>(null);
 
   const active = phase !== "home" && phase !== "version" && phase !== "results";
+  const view = useRef<HTMLElement>(null);
+  // cada fase es una vista nueva: el foco va a su título para que el teclado y el lector de pantalla empiecen ahí
+  useEffect(() => { view.current?.querySelector<HTMLElement>("h1")?.focus() }, [phase]);
   useEffect(() => {
     if (!active) return;
     const h = (e: BeforeUnloadEvent) => e.preventDefault();
@@ -101,28 +103,31 @@ export default function ExamPage() {
     addExam(rec); setResult({...rec, c}); setPhase("results");
   }
 
-  const wrap = (k: string | undefined, body: React.ReactNode) => <div style={color(k)} className="max-w-[1000px] mx-auto">{body}</div>;
+  const wrap = (k: string | undefined, body: React.ReactNode, w = "max-w-[42rem]") =>
+    <main ref={view} style={color(k)} className={`${w} mx-auto [&_h1]:outline-none`}>{body}</main>;
+  // las secciones del examen sí son una secuencia: 1, 2, 3
   const intro = (n: number, title: string, body: React.ReactNode, go: () => void, label: string, k: string) => wrap(k,
-    <div className="card p-6 border-t-4 border-t-(--c) grid gap-3">
-      <h2 className="text-2xl font-bold flex items-center gap-3"><span className="grid place-items-center size-9 rounded-full bg-(--c) text-bg text-lg">{n}</span>{title}</h2>
+    <div className="grid gap-3">
+      <p className="text-sm font-bold text-(--c)">Sección {n} de 3</p>
+      <h1 tabIndex={-1} className="text-d font-bold -mt-2 mb-2">{title}</h1>
       {body}
-      <div className="flex gap-2 mt-2"><button className="btn-pri" onClick={go}>{label}</button>{n === 1 && <button className="btn" onClick={() => setPhase("home")}>Salir</button>}</div>
+      <div className="flex flex-wrap gap-3 mt-4"><button className="btn-pri" onClick={go}>{label}</button>{n === 1 && <button className="btn" onClick={() => setPhase("home")}>Salir</button>}</div>
     </div>);
 
-  if (phase === "home") return <Home onStart={start} onFull={() => setPhase("version")} />;
+  if (phase === "home") return wrap(undefined, <Home onStart={start} onFull={() => setPhase("version")} />, "max-w-[60rem]");
 
   if (phase === "version") {
     const done = new Set(loadExams().map(r => r.ex));
     return wrap(undefined, <>
-      <div className="flex items-end justify-between gap-3 mb-5">
-        <div><h1 className="text-3xl font-bold">Elige la versión</h1><p className="text-mut">Cada versión tiene 140 preguntas distintas.</p></div>
+      <div className="flex flex-wrap items-end justify-between gap-3 mb-6">
+        <div><h1 tabIndex={-1} className="text-d font-bold">Elige la versión</h1><p className="text-mut">Cada versión tiene 140 preguntas distintas.</p></div>
         <button className="btn" onClick={() => setPhase("home")}>Volver</button>
       </div>
       <div className="grid gap-3 sm:grid-cols-2">
         {EXAMS.map(e => (
-          <button key={e.id} className="card p-5 text-left cursor-pointer hover:border-mut grid gap-1" onClick={() => start("full", e.id)}>
-            <b className="text-xl">{e.title}</b><span className="text-mut">{done.has(e.id) ? "Ya lo hiciste" : "Sin intentos"}</span>
-            <span className="text-acc font-semibold mt-2">Empezar</span>
+          <button key={e.id} className="rounded-xl border border-edge p-5 text-left cursor-pointer hover:bg-soft grid gap-1" onClick={() => start("full", e.id)}>
+            <b className="text-q">{e.title}</b><span className="text-mut">{done.has(e.id) ? "Ya lo hiciste" : "Sin intentos"}</span>
+            <span className="text-acc font-bold mt-2">Empezar {e.title}</span>
           </button>))}
       </div></>);
   }
@@ -135,18 +140,23 @@ export default function ExamPage() {
   </>, () => setPhase("L"), "Empezar Listening", "L");
 
   if (phase === "L") {
-    if (lv.narr || lv.gi == null) return wrap("L", <div className="card p-6"><Status on label="Instrucciones" /><p className="mt-3">{lv.narr}</p></div>);
+    if (lv.narr || lv.gi == null) return wrap("L", <>
+      <Top left="Listening Comprehension" right="Instrucciones" />
+      <Status on label="Escucha las instrucciones..." /><p className="mt-3 font-serif text-lg">{lv.narr}</p></>);
     const it: LBlock = X.L[lv.gi], qi = lv.qi ?? 0;
     const blocks = it.kind === "A" ? [{q: it.item, num: it.nums[0], idx: 0}] : it.g.qs.map((q, i) => ({q, num: it.nums[i], idx: i}));
     return wrap("L", <>
       <Top left={`Listening · Part ${it.kind === "A" ? "A" : it.part}`} right={`Pregunta ${blocks[Math.max(qi, 0)].num} de ${X.Lqs.length}`} />
-      <div className="card p-5 grid gap-4">
+      <div className="grid gap-6">
         <Status on={!!lv.status?.startsWith("Escucha")} label={lv.status || ""} />
-        {blocks.map(b => (
-          <div key={b.q.key} className={it.kind === "G" && b.idx !== qi ? "opacity-50" : ""}>
-            <div className="text-mut font-semibold mb-1">{b.num}.</div>
-            <Options opts={b.q.options} sel={ans.L[b.q.key]} onPick={d => setAns(a => ({...a, L: {...a.L, [b.q.key]: d}}))} />
-          </div>))}
+        {blocks.map(b => {
+          const now = it.kind === "A" || b.idx === qi;
+          return (
+            <div key={b.q.key} className={`border-l-[3px] pl-4 ${now ? "border-(--c)" : "border-transparent"}`}>
+              <div className="font-bold mb-1 tabular-nums">{b.num}.{now && it.kind === "G" && <span className="ml-2 text-sm text-(--c)">Pregunta actual</span>}</div>
+              <Options opts={b.q.options} sel={ans.L[b.q.key]} onPick={d => setAns(a => ({...a, L: {...a.L, [b.q.key]: d}}))} />
+            </div>);
+        })}
       </div></>);
   }
 
@@ -170,57 +180,66 @@ export default function ExamPage() {
     const pick = (d: number) => setAns(a => ({...a, [sec]: {...a[sec], [q.key]: d}}));
     return wrap(sec, <>
       <Top left={sec === "R" ? "Reading Comprehension" : "Structure and Written Expression"} right={`Pregunta ${cur + 1} de ${list.length} · contestadas ${answered}`}
-        timer={<b className={`tabular-nums text-lg ${left < 60000 ? "text-bad" : ""}`}>{clock(left)}</b>} />
-      <div className={sec === "R" ? "grid gap-6 lg:grid-cols-2 items-start" : ""}>
+        timer={<b role="timer" aria-label={`Tiempo restante ${clock(left)}`} className={`tabular-nums text-q ${left < 60000 ? "text-bad" : ""}`}>{clock(left)}</b>} />
+      <div className={sec === "R" ? "grid gap-8 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] items-start" : ""}>
         {"ps" in q && <PassageView title={q.ps.title} paragraphs={q.ps.paragraphs} />}
-        <div className="grid gap-4">
+        <div className="grid gap-4 max-w-[42rem]">
           {"sentence" in q ? <>
-            <p className="text-sm text-mut">Written Expression · Identifica la parte subrayada que es INCORRECTA.</p>
-            <p className="font-serif text-xl leading-[2.4]"><Sentence text={q.sentence} /></p>
+            <p className="text-sm text-mut">Written Expression: identifica la parte subrayada que es INCORRECTA.</p>
+            <p className="font-serif text-q leading-[2.4]"><Sentence text={q.sentence} /></p>
             <Options opts={segments(q.sentence)} sel={sel} onPick={pick} />
           </> : <>
-            {"sec" in q && <p className="text-sm text-mut">Structure · Elige la opción que completa la oración.</p>}
-            <p className="text-lg font-medium">{q.prompt}</p>
+            {"sec" in q && <p className="text-sm text-mut">Structure: elige la opción que completa la oración.</p>}
+            <p className="font-serif text-q font-medium">{q.prompt}</p>
             <Options opts={q.options} sel={sel} onPick={pick} />
           </>}
           <div className="flex flex-wrap gap-2">
             <button className="btn" disabled={!cur} onClick={() => setCur(cur - 1)}>Anterior</button>
             <button className="btn" disabled={cur >= list.length - 1} onClick={() => setCur(cur + 1)}>Siguiente</button>
-            <button className="btn" onClick={() => setFlags(f => ({...f, [q.key]: !f[q.key]}))}>{flags[q.key] ? "Quitar marca" : "Marcar para revisar"}</button>
+            <button className={`btn ${flags[q.key] ? "border-star text-star" : ""}`} aria-pressed={!!flags[q.key]} onClick={() => setFlags(f => ({...f, [q.key]: !f[q.key]}))}>
+              <span aria-hidden="true">⚑</span> Marcar para revisar</button>
           </div>
-          <div className="flex flex-wrap gap-1.5">
-            {list.map((x, i) => (
-              <button key={x.key} onClick={() => setCur(i)} aria-label={`Pregunta ${i + 1}`}
-                className={`size-9 rounded-md border text-sm tabular-nums cursor-pointer ${i === cur ? "border-ink border-2" : "border-line"} ${ans[sec][x.key] != null ? "bg-(--c)/15" : ""} ${flags[x.key] ? "ring-2 ring-star" : ""}`}>
-                {i + 1}</button>))}
-          </div>
-          <div className="flex items-center gap-3">
+          {/* hoja de respuestas de la sección: rellena = contestada, ⚑ = marcada, borde grueso = la que estás viendo */}
+          <nav aria-label="Preguntas de la sección" className="mt-2">
+            <div className="flex flex-wrap gap-1.5">
+              {list.map((x, i) => {
+                const a = ans[sec][x.key] != null, f = !!flags[x.key];
+                return (
+                  <button key={x.key} onClick={() => setCur(i)} aria-current={i === cur ? "step" : undefined}
+                    aria-label={`Pregunta ${i + 1}${a ? ", contestada" : ", sin contestar"}${f ? ", marcada" : ""}`}
+                    className={`relative size-9 rounded-[50%] border-[1.5px] text-sm font-bold tabular-nums cursor-pointer ${a ? "bg-ink border-ink text-bg" : "border-acc text-acc"} ${i === cur ? "outline-2 outline-offset-2 outline-ink" : ""}`}>
+                    {i + 1}{f && <span aria-hidden="true" className="absolute -top-2 -right-2 rounded-full bg-bg px-0.5 text-xs leading-4 text-star">⚑</span>}</button>);
+              })}
+            </div>
+            <p className="text-[0.8125rem] text-mut mt-2">Rellena: contestada. ⚑: marcada para revisar.</p>
+          </nav>
+          <div className="flex flex-wrap items-center gap-3 mt-2">
             <button className="btn-pri" onClick={() => endArm ? finish(sec) : setEndArm(true)}>{endArm ? "Confirmar: terminar sección" : "Terminar sección"}</button>
             {endArm && <span className="text-sm text-mut">Sin contestar: {list.length - answered}. No podrás volver.</span>}
           </div>
         </div>
-      </div></>);
+      </div></>, sec === "R" ? "max-w-none" : undefined);
   }
 
-  if (phase === "results" && result) return <Results X={X} ans={ans} r={result} onHome={() => setPhase("home")} />;
+  if (phase === "results" && result) return wrap(undefined, <Results X={X} ans={ans} r={result} onHome={() => setPhase("home")} />, "max-w-[48rem]");
   return null;
 }
 
 function Top({left, right, timer}: {left: string; right: string; timer?: React.ReactNode}) {
-  return <div className="flex flex-wrap items-center justify-between gap-3 mb-4 text-[15px]"><b className="text-(--c)">{left}</b><span className="text-mut">{right}</span>{timer}</div>;
+  return <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-1 mb-6 text-[0.9375rem]"><h1 tabIndex={-1} className="font-bold text-(--c)">{left}</h1><span className="text-mut">{right}</span>{timer}</div>;
 }
 function Status({on, label}: {on: boolean; label: string}) {
-  return <div className="flex items-center gap-2"><span className={`size-2.5 rounded-full ${on ? "bg-(--c) animate-pulse" : "bg-line"}`} /><span>{label}</span></div>;
+  return <div className="flex items-center gap-2"><span aria-hidden="true" className={`size-2.5 rounded-full ${on ? "bg-(--c) animate-pulse" : "bg-edge"}`} /><span>{label}</span></div>;
 }
 function Options({opts, sel, onPick}: {opts: string[]; sel?: number; onPick: (d: number) => void}) {
-  return <div className="grid gap-2">{opts.map((o, d) => (
+  return <div className="grid gap-1 -mx-3">{opts.map((o, d) => (
     <Option key={d} d={d} sel={sel === d} onPick={() => onPick(d)}>{o}</Option>))}</div>;
 }
 
 function ScoreTable({ns, got}: {ns: Record<Sec, number>; got?: Record<Sec, number>}) {
   return (
     <div className="overflow-x-auto my-3">
-      <table className="w-full text-[15px] text-left [&_td]:py-2 [&_td]:pr-4 [&_th]:pr-4 [&_th]:pb-2 [&_th]:font-semibold [&_th]:text-mut [&_tr]:border-b [&_tr]:border-line">
+      <table className="w-full text-[0.9375rem] text-left tabular-nums [&_td]:py-2 [&_td]:pr-4 [&_th]:pr-4 [&_th]:pb-2 [&_th]:font-bold [&_th]:text-mut [&_tr]:border-b [&_tr]:border-line">
         <thead><tr><th>Sección</th><th>Preguntas</th><th>Vale cada acierto</th><th>Aciertos para 450</th>{got && <><th>Tus aciertos</th><th>Puntaje sección</th><th>¿Alcanza?</th></>}</tr></thead>
         <tbody>{SECS.map(([k, name, max]) => {
           const n = ns[k], nd = need(n, max), c = got?.[k];
@@ -235,25 +254,25 @@ function ScoreTable({ns, got}: {ns: Record<Sec, number>; got?: Record<Sec, numbe
 function Home({onStart, onFull}: {onStart: (mk: ModeKey) => void; onFull: () => void}) {
   const hist = loadExams().slice(-5).reverse();
   return (
-    <div className="max-w-[1000px] mx-auto grid gap-5">
-      <div><h1 className="text-3xl font-bold">Modo examen</h1><p className="text-mut">Elige cuánto tiempo tienes. El examen avanza solo y no hay pistas hasta el final.</p></div>
+    <div className="grid gap-10">
+      <div><h1 tabIndex={-1} className="text-d font-bold">Modo examen</h1><p className="text-mut max-w-[42rem]">Elige cuánto tiempo tienes. El examen avanza solo y no hay pistas hasta el final.</p></div>
       <div className="grid gap-3 md:grid-cols-3">
         {(Object.keys(MODES) as ModeKey[]).map(k => {
           const m = MODES[k], c = {L: m.L.A + (m.L.B + m.L.C) * 4, SW: m.S + m.W, R: m.R.n * m.R.per};
           return (
-            <button key={k} style={{"--m": MODE_COLOR[k]} as CSSProperties} onClick={() => k === "full" ? onFull() : onStart(k)}
-              className="card p-5 text-left cursor-pointer grid gap-2 border-t-4 border-t-(--m) hover:border-mut">
-              {k === "full" && <span className="text-[13px] font-semibold text-(--m)">Recomendado</span>}
-              <span className="text-3xl font-bold text-(--m)">{m.time}</span><b>{m.name} · {m.tag}</b>
+            <button key={k} onClick={() => k === "full" ? onFull() : onStart(k)}
+              className={`rounded-xl border p-5 text-left cursor-pointer grid gap-2 content-start hover:bg-soft ${k === "full" ? "border-acc border-2" : "border-edge"}`}>
+              {k === "full" && <span className="text-[0.8125rem] font-bold text-acc">Recomendado</span>}
+              <span className="text-d font-bold tabular-nums">{m.time}</span><b>{m.name} · {m.tag}</b>
               <span className="grid gap-1 text-sm">{([["L", "Listening"], ["SW", "Gramática"], ["R", "Reading"]] as const).map(([s, n]) => (
-                <span key={s} className="grid grid-cols-[80px_1fr_24px] items-center gap-2"><span className="text-mut">{n}</span>
+                <span key={s} className="grid grid-cols-[5rem_1fr_1.5rem] items-center gap-2"><span className="text-mut">{n}</span>
                   <span className="h-1.5 rounded-full bg-soft overflow-hidden"><i className="block h-full" style={{width: c[s] / 50 * 100 + "%", background: `var(--color-sec-${s})`}} /></span><b className="tabular-nums">{c[s]}</b></span>))}</span>
-              <span className="text-(--m) font-semibold mt-1">Empezar</span>
+              <span className="text-acc font-bold mt-1">Empezar {m.name.toLowerCase()}</span>
             </button>);
         })}
       </div>
-      <div className="card p-6">
-        <h2 className="text-xl font-bold mb-2">Reglas (igual que el examen real)</h2>
+      <section className="max-w-[42rem]">
+        <h2 className="text-q font-bold mb-3">Reglas (igual que el examen real)</h2>
         <ul className="list-disc pl-5 grid gap-1.5">
           <li><b>Listening:</b> cada audio suena <b>una sola vez</b>, a velocidad normal. La pregunta solo se escucha, no se lee. Tienes unos 12 segundos para contestar y el examen avanza solo.</li>
           <li><b>Structure y Written Expression</b> comparten un solo cronómetro. <b>Reading</b> tiene el suyo.</li>
@@ -262,19 +281,19 @@ function Home({onStart, onFull}: {onStart: (mk: ModeKey) => void; onFull: () => 
           <li>Las preguntas del examen no están en la práctica. Haz primero el <b>Completo</b>: los modos de 15 y 45 minutos usan preguntas del mismo banco al azar.</li>
           <li>Usa audífonos y no recargues la página durante el examen.</li>
         </ul>
-      </div>
-      <div className="card p-6">
-        <h2 className="text-xl font-bold mb-2">¿Cuánto vale cada pregunta? (examen completo)</h2>
+      </section>
+      <section>
+        <h2 className="text-q font-bold mb-3">¿Cuánto vale cada pregunta? (examen completo)</h2>
         <p>Cada sección se convierte a una escala de 31 a 68 (Reading de 31 a 67), y el total es la suma de las tres × 10 ÷ 3. Para llegar a <b>450</b> necesitas en promedio <b>45 puntos por sección</b>.</p>
         <ScoreTable ns={{L: 50, SW: 40, R: 50}} />
-        <p className="text-sm text-mut">Aproximación lineal, no la tabla oficial de ETS (cambia en cada versión del examen). Puedes compensar: si te va mejor en una sección, necesitas menos aciertos en otra.</p>
-      </div>
+        <p className="text-sm text-mut max-w-[42rem]">Aproximación lineal, no la tabla oficial de ETS (cambia en cada versión del examen). Puedes compensar: si te va mejor en una sección, necesitas menos aciertos en otra.</p>
+      </section>
       {!!hist.length && (
-        <div className="card p-6">
-          <h2 className="text-xl font-bold mb-2">Tus últimos intentos</h2>
+        <section>
+          <h2 className="text-q font-bold mb-3">Tus últimos intentos</h2>
           {hist.map(r => (
-            <p key={r.d} className="text-[15px]">{new Date(r.d).toLocaleString("es")}, {MODES[r.mk as ModeKey]?.name}{r.ex ? ` (${EXAMS.find(e => e.id === r.ex)?.title})` : ""}: <b>{r.total ?? "-"}</b> <span className="text-mut">(L {r.L ?? "-"}, S {r.S}, R {r.R})</span></p>))}
-        </div>)}
+            <p key={r.d} className="text-[0.9375rem]">{new Date(r.d).toLocaleString("es")}, {MODES[r.mk as ModeKey]?.name}{r.ex ? ` (${EXAMS.find(e => e.id === r.ex)?.title})` : ""}: <b>{r.total ?? "-"}</b> <span className="text-mut">(L {r.L ?? "-"}, S {r.S}, R {r.R})</span></p>))}
+        </section>)}
     </div>);
 }
 
@@ -287,38 +306,38 @@ function Results({X, ans, r, onHome}: {X: Session; ans: Answers; r: ExamRecord &
     ...X.R.map((q, i) => ({sec: "R" as const, q, n: i + 1, label: "Reading", text: q.ps.title})),
   ];
   return (
-    <div className="max-w-[1000px] mx-auto grid gap-5">
-      <div className="flex items-end justify-between gap-3"><h1 className="text-3xl font-bold">Resultado · {MODES[X.mk].name}</h1><button className="btn" onClick={onHome}>Volver al inicio</button></div>
-      <div className="card p-6">
+    <div className="grid gap-10">
+      <div className="flex flex-wrap items-end justify-between gap-3"><h1 tabIndex={-1} className="text-d font-bold">Resultado · {MODES[X.mk].name}</h1><button className="btn" onClick={onHome}>Volver al inicio</button></div>
+      <section>
         <div className="text-6xl font-extrabold tabular-nums">{t}</div>
         <p className="text-mut">Puntaje total estimado (escala 310 - 677)</p>
         <p className="mt-2">{t >= 450 ? <b className="text-ok">Superaste la meta de 450. Repite el examen en otro momento para confirmar que no fue suerte.</b>
           : <>Te faltan <b>{450 - t}</b> puntos para 450. Revisa abajo las preguntas falladas: la explicación dice exactamente dónde estaba la respuesta.</>}</p>
         <div className="grid gap-3 sm:grid-cols-3 my-4">
           {([["L", r.L, "Listening (31-68)", X.Lqs.length], ["SW", r.S, "Structure y Written Expr. (31-68)", X.SW.length], ["R", r.R, "Reading (31-67)", X.R.length]] as const).map(([k, s, name, n]) => (
-            <div key={k} className="rounded-xl bg-soft p-4"><b className="text-3xl tabular-nums" style={{color: `var(--color-sec-${k})`}}>{s}</b><div className="text-sm text-mut">{name} · {r.c[k]}/{n}</div></div>))}
+            <div key={k} className="rounded-xl bg-soft p-4 tabular-nums"><b className="text-3xl tabular-nums" style={{color: `var(--color-sec-${k})`}}>{s}</b><div className="text-sm text-mut">{name} · {r.c[k]}/{n}</div></div>))}
         </div>
         <ScoreTable ns={{L: X.Lqs.length, SW: X.SW.length, R: X.R.length}} got={r.c} />
         <p>Tu sección más débil: <b>{weakest[0]}</b>. Practícala con dificultad Difícil.</p>
         <p className="text-sm text-mut mt-2">El puntaje es una estimación aproximada. ETS convierte los aciertos con tablas propias que cambian en cada versión del examen; usa este número para ver tu avance, no como resultado oficial.</p>
-      </div>
-      <div className="card p-6">
-        <h2 className="text-xl font-bold mb-2">Revisión con el profesor</h2>
-        <div className="flex gap-2 mb-3"><button className="btn" aria-pressed={onlyBad} onClick={() => setOnlyBad(true)}>Solo errores</button><button className="btn" aria-pressed={!onlyBad} onClick={() => setOnlyBad(false)}>Todas</button></div>
+      </section>
+      <section>
+        <h2 className="text-q font-bold mb-3">Revisión con el profesor</h2>
+        <div className="flex gap-2 mb-3"><button className="btn aria-pressed:bg-ink aria-pressed:text-bg aria-pressed:border-ink" aria-pressed={onlyBad} onClick={() => setOnlyBad(true)}>Solo errores</button><button className="btn aria-pressed:bg-ink aria-pressed:text-bg aria-pressed:border-ink" aria-pressed={!onlyBad} onClick={() => setOnlyBad(false)}>Todas</button></div>
         {items.map(({sec, q, n, label, lines, text}) => {
           const a = ans[sec][q.key], ok = a === q.ans;
           if (onlyBad && ok) return null;
           const opts = "sentence" in q ? segments(q.sentence) : q.options;
           return (
             <div key={q.key} className="border-t border-line py-4 grid gap-1.5">
-              <div className="text-sm text-mut">{label} {n} <span className={`tag ${ok ? "text-ok" : "text-bad"}`}>{ok ? "Correcta" : a == null ? "Sin contestar" : "Incorrecta"}</span></div>
-              <b>{"sentence" in q ? <Sentence text={q.sentence} plain /> : q.prompt}</b>
-              {lines && <div className="text-[15px] font-serif">{lines.map((l, i) => <div key={i}><b className="font-sans text-mut text-[13px] mr-1">{SPEAKER[l.speaker]}:</b>{l.text}</div>)}</div>}
+              <div className="text-sm text-mut">{label} {n} <b className={`ml-1 ${ok ? "text-ok" : "text-bad"}`}>{ok ? "✓ Correcta" : a == null ? "○ Sin contestar" : "✗ Incorrecta"}</b></div>
+              <p className="font-serif text-lg">{"sentence" in q ? <Sentence text={q.sentence} plain /> : q.prompt}</p>
+              {lines && <div className="text-[0.9375rem] font-serif">{lines.map((l, i) => <div key={i}><b className="font-sans text-mut text-[0.8125rem] mr-1">{SPEAKER[l.speaker]}:</b>{l.text}</div>)}</div>}
               {text && <div className="text-sm text-mut">Texto: {text}</div>}
               <div>Tu respuesta: <b>{a == null ? "—" : `${L4[a]}. ${opts[a]}`}</b> · Correcta: <b>{L4[q.ans]}. {opts[q.ans]}</b>{"fix" in q && ` → ${q.fix}`}</div>
-              <div className="rounded-lg bg-soft px-3 py-2"><b>Profesor:</b> <Rich text={q.why} /></div>
+              <div className={`border-l-[3px] pl-4 py-0.5 ${ok ? "border-ok" : "border-bad"}`}><b>Profesor:</b> <Rich text={q.why} /></div>
             </div>);
         })}
-      </div>
+      </section>
     </div>);
 }

@@ -39,8 +39,6 @@ body { @apply bg-bg text-ink font-sans m-0 leading-normal antialiased }
 @layer components {
   .btn { @apply inline-flex items-center gap-2 min-h-10 px-3.5 rounded-lg border border-edge bg-bg cursor-pointer hover:enabled:bg-soft disabled:opacity-40 disabled:cursor-default }
   .btn-pri { @apply inline-flex items-center justify-center min-h-11 px-5 rounded-lg border border-transparent bg-acc text-bg font-bold cursor-pointer disabled:opacity-40 disabled:cursor-default }
-  .card { @apply rounded-2xl border border-line bg-bg }
-  .tag { @apply text-[0.8125rem] rounded-full border border-line px-2.5 py-0.5 text-mut }
   .passage { @apply font-serif text-lg leading-[1.7] }
 
   /* Opción = fila de la hoja de respuestas: burbuja ovalada + texto del cuadernillo */
