@@ -1,5 +1,5 @@
 # CI/CD: en cada push y pull request corren las pruebas del contenido.
-# En push a main, si pasan, se arma _site/ (sitio actual + app nueva en /v2/) y se publica en GitHub Pages.
+# En push a main, si pasan, se arma _site/ (la app de app/ con su audio) y se publica en GitHub Pages.
 name: CI/CD
 on:
   push:

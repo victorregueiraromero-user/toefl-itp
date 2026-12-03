@@ -7,7 +7,7 @@
     "export": "node tools/export-content.mjs",
     "test": "vitest run",
     "typecheck": "tsc -p .",
-    "build": "node tools/build-site.mjs && vite build"
+    "build": "vite build && node tools/build-site.mjs"
   },
   "devDependencies": {
     "@tailwindcss/vite": "^4.3.5",

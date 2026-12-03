@@ -1,21 +1,26 @@
-// Arma la carpeta _site/ que se publica en GitHub Pages: los archivos del repo que usa la página,
-// sin herramientas, pruebas ni configuración. Después, `vite build` agrega la app nueva en _site/v2/.
-// Uso: node tools/build-site.mjs
+// Completa _site/ después de `vite build`: copia los clips de audio y deja redirecciones
+// para los enlaces de la versión anterior (exam.html y /v2/), que ya no se publica.
+// Uso: node tools/build-site.mjs (lo corre `npm run build`)
 import fs from "node:fs";
 import path from "node:path";
-import {execFileSync} from "node:child_process";
 import {fileURLToPath} from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "_site");
-const skip = f => /^(\.github\/|tools\/|app\/|\.gitignore$|package(-lock)?\.json$|README\.md$|tsconfig\.json$|vite(st)?\.config\.ts$)/.test(f) || /^content\/.*\.ts$/.test(f);
+if (!fs.existsSync(path.join(OUT, "index.html"))) throw new Error("falta _site/index.html: corre antes `vite build`");
 
-const files = execFileSync("git", ["ls-files"], {cwd: ROOT, encoding: "utf8"}).split("\n").filter(f => f && !skip(f));
-fs.rmSync(OUT, {recursive: true, force: true});
-for (const f of files) {
-  fs.mkdirSync(path.join(OUT, path.dirname(f)), {recursive: true});
-  fs.copyFileSync(path.join(ROOT, f), path.join(OUT, f));
-}
-for (const need of ["index.html", "exam.html", "audio/manifest.js"])
-  if (!fs.existsSync(path.join(OUT, need))) throw new Error("falta " + need);
-console.log(`_site/: ${files.length} archivos`);
+const clips = fs.readdirSync(path.join(ROOT, "audio")).filter(f => f.endsWith(".m4a"));
+fs.mkdirSync(path.join(OUT, "audio"), {recursive: true});
+for (const f of clips) fs.copyFileSync(path.join(ROOT, "audio", f), path.join(OUT, "audio", f));
+
+const redirect = (file, to) => {
+  fs.mkdirSync(path.dirname(path.join(OUT, file)), {recursive: true});
+  fs.writeFileSync(path.join(OUT, file), `<!doctype html>
+<html lang="es"><head><meta charset="utf-8"><title>TOEFL ITP</title>
+<meta http-equiv="refresh" content="0; url=${to}"><script>location.replace(${JSON.stringify(to)})</script></head>
+<body><p>La app se mudó. <a href="${to}">Abrir la app</a></p></body></html>
+`);
+};
+redirect("exam.html", "./#/examen");
+redirect("v2/index.html", "../");
+console.log(`_site/: app + ${clips.length} clips de audio + redirecciones`);
