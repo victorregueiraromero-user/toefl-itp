@@ -1,19 +1,21 @@
-import {StrictMode, lazy, Suspense} from "react";
+import {StrictMode, lazy, Suspense, useEffect} from "react";
 import {createRoot} from "react-dom/client";
-import {HashRouter, Routes, Route, NavLink} from "react-router";
+import {HashRouter, Routes, Route, NavLink, useLocation} from "react-router";
 import "./styles.css";
 import Drill from "./pages/Drill";
 
 const Exam = lazy(() => import("./pages/Exam")); // el examen se carga solo al abrirlo
 
-const tab = ({isActive}: {isActive: boolean}) => `px-3 py-1.5 rounded-lg ${isActive ? "bg-ink text-bg" : "text-mut hover:text-ink"}`;
+const tab = ({isActive}: {isActive: boolean}) => `py-1.5 border-b-2 ${isActive ? "border-ink text-ink font-bold" : "border-transparent text-mut hover:text-ink"}`;
 
 function App() {
+  const {pathname} = useLocation();
+  useEffect(() => { document.title = `TOEFL ITP · ${pathname === "/examen" ? "Modo examen" : "Práctica"}` }, [pathname]);
   return (
     <div className="max-w-[1240px] mx-auto px-4 pb-16">
-      <header className="flex flex-wrap items-center justify-between gap-3 py-4 mb-4 border-b border-line">
-        <b className="text-lg">TOEFL ITP · meta 450</b>
-        <nav className="flex gap-1 text-[15px]">
+      <header className="flex flex-wrap items-center justify-between gap-3 py-4 mb-6 border-b border-line">
+        <p><b className="text-lg">TOEFL ITP</b> <span className="text-sm text-mut">meta 450</span></p>
+        <nav className="flex gap-5 text-[0.9375rem]">
           <NavLink to="/" end className={tab}>Práctica</NavLink>
           <NavLink to="/examen" className={tab}>Modo examen</NavLink>
         </nav>
