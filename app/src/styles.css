@@ -1,46 +1,62 @@
 @import "tailwindcss";
 
-/* Mismos colores que la versión actual: claro y oscuro según el sistema */
+/* "Hoja de respuestas y lápiz rojo": papel frío, tinta azul de formulario, grafito y la corrección del profesor en rojo.
+   Claro y oscuro según el sistema. Todo color usado como texto llega a 4.5:1 sobre bg, soft y accbg (medido). */
 @theme static { /* static: emite todas las variables; los colores de sección se usan vía var() */
-  --font-sans: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-sans: "Atkinson Hyperlegible Next", system-ui, sans-serif;
   --font-serif: Newsreader, Georgia, serif;
-  --color-bg: light-dark(#ffffff, #121417);
-  --color-ink: light-dark(#15171c, #eceef2);
-  --color-mut: light-dark(#5b606d, #a0a6b3);
-  --color-line: light-dark(#dde1e8, #2d3139);
-  --color-soft: light-dark(#f3f5f9, #1a1d22);
-  --color-acc: light-dark(#1f47d1, #86a2ff);
-  --color-accbg: light-dark(#eaf0ff, #1a2240);
-  --color-ok: light-dark(#0d7440, #55d391);
-  --color-okbg: light-dark(#e7f5ed, #122519);
-  --color-bad: light-dark(#bf2f1b, #ff8270);
-  --color-badbg: light-dark(#fcebe7, #2b1714);
-  --color-star: light-dark(#c98a00, #f5c451);
-  --color-sec-L: light-dark(#2f63e0, #7ea3ff);
+  /* escala 1 / 1.125 / 1.333 / 1.777 */
+  --text-q: 1.3333rem; --text-q--line-height: 1.45;
+  --text-d: 1.7777rem; --text-d--line-height: 1.2;
+  --color-bg: light-dark(#fafbfc, #16181b);       /* papel */
+  --color-ink: light-dark(#2b2d31, #e8e9eb);      /* grafito */
+  --color-mut: light-dark(#585e6a, #a3a9b4);
+  --color-line: light-dark(#dfe5eb, #2e3238);     /* separadores, decorativo */
+  --color-edge: light-dark(#8a95a1, #6b737e);     /* borde de controles, 3:1 sobre el papel */
+  --color-soft: light-dark(#eef2f5, #1f2226);
+  --color-acc: light-dark(#3e6b8a, #8db4d1);      /* tinta del formulario */
+  --color-accbg: light-dark(#e8f0f6, #1b2633);
+  --color-ok: light-dark(#1f6f43, #6fd39a);       /* visto bueno */
+  --color-okbg: light-dark(#e6f3ea, #15261c);
+  --color-bad: light-dark(#b3261e, #ff8a80);      /* lápiz rojo del profesor */
+  --color-badbg: light-dark(#fbe9e7, #2e1a19);
+  --color-star: light-dark(#875c00, #f5c451);
+  --color-sec-L: light-dark(#2c5dd3, #7ea3ff);
   --color-sec-S: light-dark(#7a3fe0, #b796ff);
-  --color-sec-W: light-dark(#d1541a, #ff9d66);
-  --color-sec-R: light-dark(#0e8a77, #4fd3b8);
+  --color-sec-W: light-dark(#ab4515, #ff9d66);
+  --color-sec-R: light-dark(#0b7162, #4fd3b8);
   --color-sec-SW: light-dark(#7a3fe0, #b796ff);
-  --color-lv-easy: light-dark(#11804a, #56d494);
-  --color-lv-normal: light-dark(#b7791f, #f5c451);
+  --color-lv-easy: light-dark(#0f7443, #56d494);
+  --color-lv-normal: light-dark(#8b5c18, #f5c451);
   --color-lv-hard: light-dark(#c5321f, #ff7f6e);
   --color-lv-exam: light-dark(#6741d9, #b197fc);
 }
 
 :root { color-scheme: light dark }
-body { @apply bg-bg text-ink font-sans m-0 leading-relaxed }
+body { @apply bg-bg text-ink font-sans m-0 leading-normal antialiased }
 :focus-visible { outline: 2px solid var(--color-acc); outline-offset: 2px }
 
 @layer components {
-  .btn { @apply inline-flex items-center gap-2 min-h-10 px-3.5 rounded-lg border border-line bg-bg cursor-pointer hover:border-mut disabled:opacity-40 disabled:cursor-default }
-  .btn-pri { @apply inline-flex items-center justify-center min-h-11 px-5 rounded-lg bg-acc text-bg font-semibold cursor-pointer disabled:opacity-40 disabled:cursor-default }
+  .btn { @apply inline-flex items-center gap-2 min-h-10 px-3.5 rounded-lg border border-edge bg-bg cursor-pointer hover:enabled:bg-soft disabled:opacity-40 disabled:cursor-default }
+  .btn-pri { @apply inline-flex items-center justify-center min-h-11 px-5 rounded-lg border border-transparent bg-acc text-bg font-bold cursor-pointer disabled:opacity-40 disabled:cursor-default }
   .card { @apply rounded-2xl border border-line bg-bg }
-  .tag { @apply text-[13px] rounded-full border border-line px-2.5 py-0.5 text-mut }
-  .opt { @apply grid grid-cols-[28px_1fr] gap-3 items-center text-left w-full rounded-xl border border-line bg-bg px-4 py-3.5 text-[17px] cursor-pointer hover:enabled:border-mut }
-  .opt-sel { @apply border-ink bg-soft }
-  .opt-right { @apply border-ok bg-okbg }
-  .opt-wrong { @apply border-bad bg-badbg }
-  .passage { @apply font-serif text-[17px] leading-[1.7] }
+  .tag { @apply text-[0.8125rem] rounded-full border border-line px-2.5 py-0.5 text-mut }
+  .passage { @apply font-serif text-lg leading-[1.7] }
+
+  /* Opción = fila de la hoja de respuestas: burbuja ovalada + texto del cuadernillo */
+  .opt { @apply grid grid-cols-[auto_minmax(0,1fr)] gap-4 items-center text-left w-full rounded-xl border border-transparent px-3 py-2.5 font-serif text-lg cursor-pointer hover:enabled:bg-soft disabled:cursor-default }
+  .opt-sel { @apply bg-soft }
+  .bub { @apply relative grid place-items-center shrink-0 w-10 h-7 rounded-[50%] border-[1.5px] border-acc font-sans text-sm font-bold text-acc }
+  .bub-on { @apply bg-ink border-ink text-bg } /* rellena con lápiz */
+  .pen { @apply absolute pointer-events-none overflow-visible fill-none stroke-bad }
+  .pen path { stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round }
+}
+
+/* El profesor corrige: el trazo se dibuja una vez. Sin animación, la marca ya está completa. */
+@media (prefers-reduced-motion: no-preference) {
+  .pen path { stroke-dasharray: 1; animation: pen-draw 420ms cubic-bezier(0.2, 0, 0, 1) both }
+  .pen-late path { animation-delay: 180ms }
+  @keyframes pen-draw { from { stroke-dashoffset: 1 } to { stroke-dashoffset: 0 } }
 }
 
 @media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important } }

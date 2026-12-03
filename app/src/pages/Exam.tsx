@@ -6,7 +6,7 @@ import type {Exam} from "../../../content/schema";
 import {MODES, SECS, build, scale, perQ, need, total, type ModeKey, type Session, type LBlock, type SWQ, type RQ} from "../lib/exam";
 import {loadExams, addExam, type ExamRecord} from "../lib/store";
 import {play, stop, type Line} from "../lib/audio";
-import {L4, Rich, Sentence, PassageView} from "../lib/ui";
+import {L4, Rich, Sentence, PassageView, Option} from "../lib/ui";
 import {segments, SPEAKER} from "../lib/content";
 
 const EXAMS = [e1, e2] as unknown as Exam[];
@@ -214,7 +214,7 @@ function Status({on, label}: {on: boolean; label: string}) {
 }
 function Options({opts, sel, onPick}: {opts: string[]; sel?: number; onPick: (d: number) => void}) {
   return <div className="grid gap-2">{opts.map((o, d) => (
-    <button key={d} className={`opt ${sel === d ? "opt-sel" : ""}`} onClick={() => onPick(d)}><span className="font-extrabold text-acc">{L4[d]}</span><span>{o}</span></button>))}</div>;
+    <Option key={d} d={d} sel={sel === d} onPick={() => onPick(d)}>{o}</Option>))}</div>;
 }
 
 function ScoreTable({ns, got}: {ns: Record<Sec, number>; got?: Record<Sec, number>}) {
