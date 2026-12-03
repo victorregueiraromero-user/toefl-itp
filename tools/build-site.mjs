@@ -1,5 +1,5 @@
 // Arma la carpeta _site/ que se publica en GitHub Pages: los archivos del repo que usa la página,
-// sin herramientas, pruebas ni configuración. Cuando exista la app nueva, aquí se agrega su build en /v2/.
+// sin herramientas, pruebas ni configuración. Después, `vite build` agrega la app nueva en _site/v2/.
 // Uso: node tools/build-site.mjs
 import fs from "node:fs";
 import path from "node:path";
@@ -8,7 +8,7 @@ import {fileURLToPath} from "node:url";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT = path.join(ROOT, "_site");
-const skip = f => /^(\.github\/|tools\/|\.gitignore$|package(-lock)?\.json$|README\.md$)/.test(f) || /^content\/.*\.ts$/.test(f);
+const skip = f => /^(\.github\/|tools\/|app\/|\.gitignore$|package(-lock)?\.json$|README\.md$|tsconfig\.json$|vite(st)?\.config\.ts$)/.test(f) || /^content\/.*\.ts$/.test(f);
 
 const files = execFileSync("git", ["ls-files"], {cwd: ROOT, encoding: "utf8"}).split("\n").filter(f => f && !skip(f));
 fs.rmSync(OUT, {recursive: true, force: true});

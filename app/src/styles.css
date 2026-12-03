@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+/* Mismos colores que la versión actual: claro y oscuro según el sistema */
+@theme static { /* static: emite todas las variables; los colores de sección se usan vía var() */
+  --font-sans: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-serif: Newsreader, Georgia, serif;
+  --color-bg: light-dark(#ffffff, #121417);
+  --color-ink: light-dark(#15171c, #eceef2);
+  --color-mut: light-dark(#5b606d, #a0a6b3);
+  --color-line: light-dark(#dde1e8, #2d3139);
+  --color-soft: light-dark(#f3f5f9, #1a1d22);
+  --color-acc: light-dark(#1f47d1, #86a2ff);
+  --color-accbg: light-dark(#eaf0ff, #1a2240);
+  --color-ok: light-dark(#0d7440, #55d391);
+  --color-okbg: light-dark(#e7f5ed, #122519);
+  --color-bad: light-dark(#bf2f1b, #ff8270);
+  --color-badbg: light-dark(#fcebe7, #2b1714);
+  --color-star: light-dark(#c98a00, #f5c451);
+  --color-sec-L: light-dark(#2f63e0, #7ea3ff);
+  --color-sec-S: light-dark(#7a3fe0, #b796ff);
+  --color-sec-W: light-dark(#d1541a, #ff9d66);
+  --color-sec-R: light-dark(#0e8a77, #4fd3b8);
+  --color-sec-SW: light-dark(#7a3fe0, #b796ff);
+  --color-lv-easy: light-dark(#11804a, #56d494);
+  --color-lv-normal: light-dark(#b7791f, #f5c451);
+  --color-lv-hard: light-dark(#c5321f, #ff7f6e);
+  --color-lv-exam: light-dark(#6741d9, #b197fc);
+}
+
+:root { color-scheme: light dark }
+body { @apply bg-bg text-ink font-sans m-0 leading-relaxed }
+:focus-visible { outline: 2px solid var(--color-acc); outline-offset: 2px }
+
+@layer components {
+  .btn { @apply inline-flex items-center gap-2 min-h-10 px-3.5 rounded-lg border border-line bg-bg cursor-pointer hover:border-mut disabled:opacity-40 disabled:cursor-default }
+  .btn-pri { @apply inline-flex items-center justify-center min-h-11 px-5 rounded-lg bg-acc text-bg font-semibold cursor-pointer disabled:opacity-40 disabled:cursor-default }
+  .card { @apply rounded-2xl border border-line bg-bg }
+  .tag { @apply text-[13px] rounded-full border border-line px-2.5 py-0.5 text-mut }
+  .opt { @apply grid grid-cols-[28px_1fr] gap-3 items-center text-left w-full rounded-xl border border-line bg-bg px-4 py-3.5 text-[17px] cursor-pointer hover:enabled:border-mut }
+  .opt-sel { @apply border-ink bg-soft }
+  .opt-right { @apply border-ok bg-okbg }
+  .opt-wrong { @apply border-bad bg-badbg }
+  .passage { @apply font-serif text-[17px] leading-[1.7] }
+}
+
+@media (prefers-reduced-motion: reduce) { * { animation: none !important; transition: none !important } }

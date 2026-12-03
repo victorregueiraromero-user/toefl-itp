@@ -51,3 +51,15 @@ Práctica del TOEFL ITP por sección (Listening, Structure, Written Expression, 
 
 `.github/workflows/ci.yml` corre las pruebas en cada push y pull request. En push a `main`, si pasan, arma el sitio con `npm run build` (carpeta `_site/`) y lo publica en GitHub Pages. Si una prueba falla, no se publica nada y la página sigue con la última versión buena.
 
+
+## Versión nueva (v2)
+
+En `app/` está la versión nueva con Vite + React + TypeScript + Tailwind. Usa el mismo contenido (`content/`), el mismo audio y guarda el progreso en las mismas claves, así que la práctica y el historial de exámenes se comparten con la versión actual. Se publica en https://victorregueiraromero-user.github.io/toefl-itp/v2/ y convive con la versión actual hasta reemplazarla.
+
+| Comando | Qué hace |
+|---|---|
+| `npm install` | Instala las dependencias (una vez) |
+| `npm run dev` | Abre la app nueva en local con recarga automática |
+| `npm test` | Pruebas del contenido y del motor del examen |
+| `npm run typecheck` | Revisa los tipos de TypeScript |
+| `npm run build` | Arma `_site/` con el sitio actual y la app nueva en `_site/v2/` |
