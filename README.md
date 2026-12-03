@@ -47,3 +47,7 @@ Práctica del TOEFL ITP por sección (Listening, Structure, Written Expression, 
 - cada línea del Listening tenga su audio;
 - el JSON esté al día con los `.js`.
 
+## Publicación automática (CI/CD)
+
+`.github/workflows/ci.yml` corre las pruebas en cada push y pull request. En push a `main`, si pasan, arma el sitio con `npm run build` (carpeta `_site/`) y lo publica en GitHub Pages. Si una prueba falla, no se publica nada y la página sigue con la última versión buena.
+

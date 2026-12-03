@@ -4,7 +4,8 @@
   "type": "module",
   "scripts": {
     "export": "node tools/export-content.mjs",
-    "test": "vitest run"
+    "test": "vitest run",
+    "build": "node tools/build-site.mjs"
   },
   "devDependencies": {
     "vitest": "^5.1.2",
