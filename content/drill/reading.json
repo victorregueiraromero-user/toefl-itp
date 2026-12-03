@@ -1,0 +1,3211 @@
+[
+  {
+    "id": "R1",
+    "section": "reading",
+    "level": "easy",
+    "part": "Reading",
+    "topic": "Idea principal",
+    "passage": "monarch",
+    "prompt": "What is the passage mainly about?",
+    "options": [
+      {
+        "text": "Where monarch butterflies spend the winter",
+        "note": "Es solo el p1."
+      },
+      {
+        "text": "The long migration of monarch butterflies",
+        "note": ""
+      },
+      {
+        "text": "How long different kinds of monarchs live",
+        "note": "Es solo el p2."
+      },
+      {
+        "text": "How monarchs use the sun to find their way",
+        "note": "Es solo el p3."
+      }
+    ],
+    "answer": 1,
+    "why": "Todos los párrafos hablan del **viaje**: a dónde van, quién viaja, cómo se orientan y cómo regresan.",
+    "trap": "Las opciones de idea principal incorrectas suelen ser detalles reales del texto, pero muy pequeños.",
+    "hint": "Lee solo la primera oración de cada párrafo. ¿Qué tema aparece en los cuatro? Descarta opciones que solo salen en un párrafo.",
+    "teach": [
+      "Pregunta de idea principal: no busques un dato, busca el tema que aparece en TODOS los párrafos.",
+      "Lee solo la primera oración de cada párrafo: p1 el viaje al sur, p2 las mariposas que migran viven más, p3 cómo se orientan, p4 el regreso al norte. Todo es sobre la **migración**.",
+      "Las otras tres opciones son ciertas, pero cada una cabe en un solo párrafo: el invierno en México (p1), cuánto viven (p2) y el sol (p3).",
+      "Regla: si una opción solo cabe en un párrafo, es un detalle, no la idea principal."
+    ]
+  },
+  {
+    "id": "R2",
+    "section": "reading",
+    "level": "easy",
+    "part": "Reading",
+    "topic": "Detalle",
+    "passage": "monarch",
+    "paragraph": 2,
+    "prompt": "According to paragraph 2, how long can a migrating monarch live?",
+    "options": [
+      {
+        "text": "Two to six weeks",
+        "note": "Esa es la vida de una mariposa de verano."
+      },
+      {
+        "text": "Until it lays its eggs",
+        "note": "Tentador: no ponen huevos enseguida, pero eso no dice cuánto viven."
+      },
+      {
+        "text": "Up to eight months",
+        "note": ""
+      },
+      {
+        "text": "Long enough to make the whole round trip",
+        "note": "Lo contrario: el regreso toma varias generaciones."
+      }
+    ],
+    "answer": 2,
+    "why": "'the monarchs that migrate can live up to **eight months**'.",
+    "trap": "El texto da dos cifras parecidas; el examen pone la del otro grupo como trampa.",
+    "hint": "Ve al párrafo 2. Hay **dos** grupos de mariposas con duraciones distintas. ¿Cuál de los dos es el que migra?",
+    "teach": [
+      "La pregunta te dice dónde buscar: 'paragraph 2'. Palabras clave: 'migrating' y 'live'.",
+      "En p2 hay DOS duraciones: 'A summer monarch lives only two to six weeks' y 'the monarchs that migrate can live up to eight months'.",
+      "La pregunta es sobre las que **migran** (migrate = migrating): eight months.",
+      "Error común: 'Two to six weeks' es un dato real del texto, pero de las mariposas de verano. 'Long enough to make the whole round trip' contradice p4: el regreso toma varias generaciones."
+    ]
+  },
+  {
+    "id": "R3",
+    "section": "reading",
+    "level": "normal",
+    "part": "Reading",
+    "topic": "Vocabulario",
+    "passage": "monarch",
+    "paragraph": 3,
+    "prompt": "The word 'remarkable' in paragraph 3 is closest in meaning to",
+    "options": [
+      {
+        "text": "amazing",
+        "note": ""
+      },
+      {
+        "text": "difficult",
+        "note": "Encaja (el viaje es difícil), pero no es el significado."
+      },
+      {
+        "text": "mysterious",
+        "note": "Encaja porque los científicos aún lo estudian, pero no es el significado."
+      },
+      {
+        "text": "natural",
+        "note": "Lo contrario: el texto lo presenta como algo sorprendente."
+      }
+    ],
+    "answer": 0,
+    "why": "Es **sorprendente** que encuentren el camino si ninguna mariposa ha hecho el viaje antes. remarkable = amazing, impressive.",
+    "trap": "Sustituye cada opción en la oración y lee: la correcta conserva el sentido.",
+    "hint": "Lee la oración completa con 'because'. Una mariposa encuentra un camino que nunca ha recorrido: ¿eso es normal o sorprendente?",
+    "teach": [
+      "No necesitas saber la palabra. Lee la oración completa: 'This is remarkable because no single butterfly has ever made the trip before.'",
+      "Piensa: una mariposa encuentra un camino que nunca ha hecho. Eso **sorprende**.",
+      "'difficult' y 'mysterious' encajan con el tema (el viaje es difícil y los científicos aún lo estudian), pero no significan 'remarkable'. Pregúntate qué significa la palabra, no qué es verdad del viaje.",
+      "Truco: 'remark' = comentar. Algo 'remarkable' es digno de comentarse, extraordinario."
+    ]
+  },
+  {
+    "id": "R4",
+    "section": "reading",
+    "level": "normal",
+    "part": "Reading",
+    "topic": "Referencia",
+    "passage": "monarch",
+    "paragraph": 3,
+    "prompt": "The word 'its' in paragraph 3 refers to",
+    "options": [
+      {
+        "text": "the butterflies",
+        "note": "'its' es singular y 'butterflies' es plural."
+      },
+      {
+        "text": "the sun",
+        "note": ""
+      },
+      {
+        "text": "the sky",
+        "note": "No puede ser la posición del cielo dentro del cielo."
+      },
+      {
+        "text": "the correct direction",
+        "note": "Aparece después del pronombre."
+      }
+    ],
+    "answer": 1,
+    "why": "'One important tool is **the sun**. The butterflies use **its** position in the sky'. La posición en el cielo es la del sol.",
+    "trap": "Busca el sustantivo singular anterior más lógico y sustitúyelo en la frase.",
+    "hint": "'its' es singular. Lee la oración ANTERIOR a 'its': ¿qué cosa singular tiene una posición en el cielo?",
+    "teach": [
+      "Busca hacia atrás desde 'its': 'The butterflies use **its** position in the sky'. La oración anterior dice: 'One important tool is **the sun**.'",
+      "Número: 'its' es singular, así que 'butterflies' (plural) no puede ser.",
+      "Sustituye: 'the sun's position in the sky' tiene sentido. 'the sky's position in the sky' no.",
+      "Regla: el referente suele ser el sustantivo principal de la oración anterior."
+    ]
+  },
+  {
+    "id": "R5",
+    "section": "reading",
+    "level": "hard",
+    "part": "Reading",
+    "topic": "Inferencia",
+    "passage": "monarch",
+    "paragraph": 4,
+    "prompt": "It can be inferred from paragraph 4 that",
+    "options": [
+      {
+        "text": "the same butterflies that went to Mexico arrive back in Canada",
+        "note": "El texto dice que toma varias generaciones."
+      },
+      {
+        "text": "monarchs prefer spring to autumn",
+        "note": "No se compara ninguna preferencia."
+      },
+      {
+        "text": "caterpillars eat fir leaves",
+        "note": "Dice que solo comen milkweed."
+      },
+      {
+        "text": "without milkweed, monarchs could not complete the return trip",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "Las orugas solo comen **milkweed** y la nueva generación es la que continúa el viaje. Sin milkweed no hay nueva generación.",
+    "trap": "Inferencia = conclusión lógica de lo que dice el texto, no información nueva.",
+    "hint": "Busca en el párrafo 4 qué es lo único que comen las orugas, y quién continúa el viaje. Junta esos dos datos.",
+    "teach": [
+      "Inferencia: la respuesta no está escrita, pero se deduce de dos datos del p4.",
+      "Dato 1: se detienen para poner huevos en milkweed, 'the only plant their caterpillars can eat'. Dato 2: 'The new generation continues the journey'.",
+      "Si las orugas solo comen milkweed y la nueva generación es la que sigue el viaje, sin milkweed no hay nueva generación y el viaje no se completa.",
+      "Error común: 'the same butterflies arrive back' contradice el texto, que dice 'several generations'. Una inferencia nunca contradice el texto."
+    ]
+  },
+  {
+    "id": "R6",
+    "section": "reading",
+    "level": "normal",
+    "part": "Reading",
+    "topic": "EXCEPT",
+    "passage": "monarch",
+    "prompt": "All of the following are true about monarchs EXCEPT:",
+    "options": [
+      {
+        "text": "They rest in fir trees in Mexico.",
+        "note": "Verdadero: p1."
+      },
+      {
+        "text": "They use the sun and an internal clock to navigate.",
+        "note": "Verdadero: p3."
+      },
+      {
+        "text": "Summer monarchs live longer than migrating monarchs.",
+        "note": ""
+      },
+      {
+        "text": "No single butterfly makes the whole return trip.",
+        "note": "Verdadero: p4, toma varias generaciones."
+      }
+    ],
+    "answer": 2,
+    "why": "Es al revés: las de verano viven **2 a 6 semanas** y las migratorias **hasta 8 meses**.",
+    "trap": "En preguntas EXCEPT / NOT buscas la opción falsa. Ve marcando las verdaderas.",
+    "hint": "Buscas la opción FALSA. Verifica cada una; pon atención especial a las comparaciones de tiempo de vida del párrafo 2.",
+    "teach": [
+      "EXCEPT: buscas la opción FALSA. Toma cada opción y verifícala en el texto.",
+      "Fir trees in Mexico: p1, verdadera. Sun and internal clock: p3, verdadera. No single butterfly makes the whole return trip: p4 (varias generaciones), verdadera.",
+      "'Summer monarchs live longer': p2 dice lo contrario (2 a 6 semanas contra 8 meses). Es la falsa, por lo tanto es la respuesta.",
+      "Truco: en EXCEPT, cuando encuentres una opción que el texto contradice, ya terminaste."
+    ]
+  },
+  {
+    "id": "R7",
+    "section": "reading",
+    "level": "easy",
+    "part": "Reading",
+    "topic": "Propósito",
+    "passage": "sleep",
+    "prompt": "What is the author's main purpose?",
+    "options": [
+      {
+        "text": "To explain why sleep is important",
+        "note": ""
+      },
+      {
+        "text": "To describe what happens in the brain at night",
+        "note": "Es parte del texto (p2), no el propósito de todo."
+      },
+      {
+        "text": "To warn people about using phones at night",
+        "note": "Solo aparece al final (p4)."
+      },
+      {
+        "text": "To show that teenagers need more sleep than adults",
+        "note": "Se menciona en p4, pero no es el propósito."
+      }
+    ],
+    "answer": 0,
+    "why": "El texto explica qué hace el sueño por la memoria y por el cuerpo: **por qué es importante**.",
+    "trap": "Purpose: explain, describe, compare, argue. Elige el verbo que encaja con todo el texto.",
+    "hint": "Resume qué hace cada párrafo. ¿El autor vende, compara o **explica**? ¿Qué tienen en común los cuatro párrafos?",
+    "teach": [
+      "Propósito del texto completo: mira qué hace cada párrafo. p1 el cerebro está activo, p2 sueño y memoria, p3 sueño y cuerpo, p4 cuánto dormir.",
+      "Todos los párrafos dan razones de por qué dormir es útil: el propósito es **explicar** su importancia.",
+      "Lo que pasa en el cerebro de noche (p2) y el uso del teléfono (p4) son partes del texto, no su propósito. Los adolescentes se mencionan en p4 solo como dato.",
+      "Regla: en textos del ITP el propósito casi siempre es informar o explicar, casi nunca vender o convencer."
+    ]
+  },
+  {
+    "id": "R8",
+    "section": "reading",
+    "level": "easy",
+    "part": "Reading",
+    "topic": "Detalle",
+    "passage": "sleep",
+    "paragraph": 2,
+    "prompt": "According to paragraph 2, what does the brain do during sleep?",
+    "options": [
+      {
+        "text": "It rests completely until the morning.",
+        "note": "Lo contrario: el p1 dice que se mantiene muy activo."
+      },
+      {
+        "text": "It receives a large amount of new information.",
+        "note": "Eso pasa durante el DÍA."
+      },
+      {
+        "text": "It removes all the information from the day.",
+        "note": "Guarda lo útil; no dice que borre todo."
+      },
+      {
+        "text": "It keeps useful information and stores it.",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'It keeps what is useful and moves it into long-term memory.'",
+    "trap": "Una opción que contradice otro párrafo (rests completely) o que describe el día en vez de la noche es trampa frecuente.",
+    "hint": "Busca 'While we sleep' en el párrafo 2. Cuidado: el párrafo también habla de lo que pasa 'During the day'.",
+    "teach": [
+      "Palabras clave: 'brain' y 'during sleep' en p2. Busca 'While we sleep'.",
+      "El texto dice: 'the brain sorts this information. It keeps what is useful and moves it into long-term memory.'",
+      "Paráfrasis: 'keeps what is useful' = keeps useful information; 'moves it into long-term memory' = stores it.",
+      "Error común: 'It receives new information' sí aparece, pero el texto dice que eso pasa 'During the day', no durante el sueño."
+    ]
+  },
+  {
+    "id": "R9",
+    "section": "reading",
+    "level": "normal",
+    "part": "Reading",
+    "topic": "Vocabulario",
+    "passage": "sleep",
+    "paragraph": 2,
+    "prompt": "The word 'sorts' in paragraph 2 is closest in meaning to",
+    "options": [
+      {
+        "text": "organizes",
+        "note": ""
+      },
+      {
+        "text": "receives",
+        "note": "Eso pasa durante el día."
+      },
+      {
+        "text": "remembers",
+        "note": "Tentador, pero 'sort' es clasificar; recordar es el resultado."
+      },
+      {
+        "text": "reduces",
+        "note": "Encaja en la oración, pero no es el significado."
+      }
+    ],
+    "answer": 0,
+    "why": "El cerebro **clasifica** la información: decide qué guardar. sort = organize.",
+    "trap": "La oración siguiente casi siempre aclara el significado de la palabra.",
+    "hint": "Lee lo que el cerebro hace justo después de 'sorts': conserva lo útil y lo mueve. ¿Qué verbo resume eso?",
+    "teach": [
+      "Mira lo que sigue después de 'sorts': 'It keeps what is useful and moves it into long-term memory.'",
+      "Separar lo útil de lo que no sirve y guardarlo es **organizar**.",
+      "Sustituye: 'the brain organizes this information' tiene sentido. 'remembers' es tentador, pero recordar es el RESULTADO de organizar; 'receives' es lo que pasa de día.",
+      "Regla de vocabulario: la oración siguiente casi siempre explica la palabra."
+    ]
+  },
+  {
+    "id": "R10",
+    "section": "reading",
+    "level": "normal",
+    "part": "Reading",
+    "topic": "Inferencia",
+    "passage": "sleep",
+    "paragraph": 2,
+    "prompt": "Which student would probably remember the most on a test?",
+    "options": [
+      {
+        "text": "One who studied all day and then stayed up all night reviewing",
+        "note": "El texto dice que quienes se desvelan recuerdan menos."
+      },
+      {
+        "text": "One who studied and then slept well",
+        "note": ""
+      },
+      {
+        "text": "One who slept ten hours but studied very little",
+        "note": "Dormir guarda lo estudiado; si casi no estudió, hay poco que guardar."
+      },
+      {
+        "text": "One who studied late at night using a bright phone screen",
+        "note": "La luz de la pantalla dificulta dormir."
+      }
+    ],
+    "answer": 1,
+    "why": "El párrafo 2 dice que los que **duermen bien después de estudiar** recuerdan más.",
+    "trap": "Aplica la regla del texto a un caso nuevo.",
+    "hint": "El párrafo 2 da una regla con DOS condiciones. ¿Qué estudiante cumple ambas?",
+    "teach": [
+      "Inferencia aplicada: el texto da una regla y tú la aplicas a una persona nueva.",
+      "Regla del p2: 'students who sleep well after studying often remember more'. Necesitas las dos cosas: estudiar Y dormir bien.",
+      "Solo 'studied and then slept well' cumple las dos. El que se desveló repasando no durmió; el que durmió diez horas casi no estudió; el del teléfono durmió mal.",
+      "Bonus: p4 dice que la luz de la pantalla dificulta dormir, otra razón para descartar al estudiante del teléfono."
+    ]
+  },
+  {
+    "id": "R11",
+    "section": "reading",
+    "level": "normal",
+    "part": "Reading",
+    "topic": "Referencia",
+    "passage": "sleep",
+    "paragraph": 3,
+    "prompt": "The word 'their' in paragraph 3 refers to",
+    "options": [
+      {
+        "text": "muscles",
+        "note": "El sistema inmune es de las personas, no de los músculos."
+      },
+      {
+        "text": "hormones",
+        "note": "Se mencionan antes, pero no tienen sistema inmune."
+      },
+      {
+        "text": "people who do not get enough sleep",
+        "note": ""
+      },
+      {
+        "text": "the body",
+        "note": "Tentador, pero es singular y 'their' necesita un plural."
+      }
+    ],
+    "answer": 2,
+    "why": "'People who do not get enough sleep are more likely to get sick, because **their** immune system becomes weaker.'",
+    "trap": "El referente suele estar en la misma oración, antes del pronombre.",
+    "hint": "'their' es plural y tiene un sistema inmunológico. Busca en la misma oración quién se enferma.",
+    "teach": [
+      "'their immune system' está en la oración: 'People who do not get enough sleep are more likely to get sick, because **their** immune system becomes weaker.'",
+      "Busca un plural que tenga sistema inmunológico: las personas, no los músculos ni las hormonas.",
+      "Sustituye: 'the immune system of people who do not get enough sleep' tiene sentido.",
+      "Error común: 'the body' es tentador, pero es singular y 'their' necesita un plural. Músculos y hormonas son plurales, pero no tienen sistema inmune."
+    ]
+  },
+  {
+    "id": "R12",
+    "section": "reading",
+    "level": "easy",
+    "part": "Reading",
+    "topic": "Ubicación",
+    "passage": "sleep",
+    "prompt": "Where does the author mention a habit that makes it difficult to fall asleep?",
+    "options": [
+      {
+        "text": "Paragraph 1",
+        "note": "Habla de cuánto dormimos."
+      },
+      {
+        "text": "Paragraph 2",
+        "note": "Habla de memoria."
+      },
+      {
+        "text": "Paragraph 3",
+        "note": "Habla del cuerpo."
+      },
+      {
+        "text": "Paragraph 4",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "Párrafo 4: usar el **teléfono** de noche; la luz de la pantalla dificulta dormir.",
+    "trap": "Lee la primera oración de cada párrafo para ubicar temas rápido.",
+    "hint": "Busca la idea 'harder to fall asleep' (no la frase exacta). ¿En qué párrafo se habla de un hábito nocturno?",
+    "teach": [
+      "Pregunta de ubicación: busca la idea, no la palabra exacta. 'Habit that makes it difficult to fall asleep' = una costumbre que impide dormir.",
+      "p4: 'many people use their phones late at night. The light from screens can make it **harder to fall asleep**.'",
+      "'harder to fall asleep' = 'difficult to fall asleep'. Es el p4.",
+      "Truco: estas preguntas son rápidas si ya hiciste un mapa mental de qué trata cada párrafo."
+    ]
+  },
+  {
+    "id": "R13",
+    "section": "reading",
+    "level": "easy",
+    "part": "Reading",
+    "topic": "Idea principal",
+    "passage": "axolotl",
+    "prompt": "What does the passage mainly discuss?",
+    "options": [
+      {
+        "text": "How the axolotl grows back lost body parts",
+        "note": "Solo el p3."
+      },
+      {
+        "text": "Why the axolotl never completes metamorphosis",
+        "note": "Solo el p2."
+      },
+      {
+        "text": "The special features of the axolotl and the dangers it faces",
+        "note": ""
+      },
+      {
+        "text": "Efforts to save the axolotl in Xochimilco",
+        "note": "Solo la última oración."
+      }
+    ],
+    "answer": 2,
+    "why": "El texto describe dónde vive, su neotenia, su regeneración y sus amenazas: **características especiales y peligros**.",
+    "trap": "La idea principal debe cubrir todos los párrafos.",
+    "hint": "Resume los cuatro párrafos. El texto tiene dos partes: cómo es el animal y qué le pasa. ¿Qué opción incluye ambas?",
+    "teach": [
+      "Resume cada párrafo en pocas palabras: p1 dónde vive, p2 no hace metamorfosis, p3 regenera, p4 está en peligro.",
+      "La correcta junta dos cosas: sus **características especiales** (p1 a p3) y **los peligros** (p4).",
+      "La regeneración (p3), la metamorfosis (p2) y los esfuerzos por salvarlo (última oración) son ciertos, pero cada uno es solo una parte del texto.",
+      "Regla: cuando el texto tiene dos partes, la idea principal mejor suele mencionar las dos."
+    ]
+  },
+  {
+    "id": "R14",
+    "section": "reading",
+    "level": "easy",
+    "part": "Reading",
+    "topic": "Detalle",
+    "passage": "axolotl",
+    "paragraph": 1,
+    "prompt": "According to paragraph 1, where do axolotls live naturally today?",
+    "options": [
+      {
+        "text": "In Xochimilco",
+        "note": ""
+      },
+      {
+        "text": "In Lake Chalco",
+        "note": "Vivía ahí antes, pero ese lago se secó."
+      },
+      {
+        "text": "In both Xochimilco and Lake Chalco",
+        "note": "Lake Chalco ya no existe."
+      },
+      {
+        "text": "In several lakes around Mexico City",
+        "note": "Demasiado general: dice 'only one place'."
+      }
+    ],
+    "answer": 0,
+    "why": "'Found naturally in **only one place**: the lake and canal system of Xochimilco.'",
+    "trap": "Cuidado con lugares mencionados en pasado (Chalco).",
+    "hint": "Fíjate en la palabra 'today' de la pregunta. En el párrafo 1 hay un lugar del pasado y otro del presente.",
+    "teach": [
+      "Palabras clave: 'naturally' y 'today'. p1: 'found naturally in only one place in the world: ... Xochimilco'.",
+      "La palabra 'today' es la clave: Chalco aparece pero 'In the past'. Ese lago 'was drained many years ago'.",
+      "Error común: Lake Chalco es un lugar real del texto, pero en otro tiempo. El examen mezcla pasado y presente para atraparte.",
+      "Regla: cuando la pregunta dice 'today' o 'now', subraya en el texto las marcas de tiempo (in the past, ago, now)."
+    ]
+  },
+  {
+    "id": "R15",
+    "section": "reading",
+    "level": "normal",
+    "part": "Reading",
+    "topic": "Vocabulario",
+    "passage": "axolotl",
+    "paragraph": 1,
+    "prompt": "The word 'drained' in paragraph 1 is closest in meaning to",
+    "options": [
+      {
+        "text": "polluted",
+        "note": "Tentador por el p4, pero el lago se secó."
+      },
+      {
+        "text": "protected",
+        "note": "No encaja con que el ajolote ya no viva ahí."
+      },
+      {
+        "text": "divided",
+        "note": "Encaja en la oración, pero no es el significado."
+      },
+      {
+        "text": "emptied of water",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "Si el lago fue **drained**, se le quitó el agua y por eso el ajolote ya no vive ahí.",
+    "trap": "Usa la lógica: si ya no vive ahí, algo malo le pasó al lago.",
+    "hint": "Después de 'but' viene algo que explica por qué el ajolote ya no vive en Chalco. ¿Qué le pasó al lago?",
+    "teach": [
+      "Lee la oración: 'it also lived in nearby Lake Chalco, but that lake was **drained** many years ago.'",
+      "'but' indica contraste: antes vivía ahí, PERO algo pasó con el lago. Ese algo tiene que explicar por qué ya no vive ahí.",
+      "'emptied of water' (vaciado) lo explica: sin agua no hay ajolotes. 'polluted' es tentador por el p4, pero eso le pasa a Xochimilco, no a Chalco.",
+      "Regla: usa la lógica de la oración. El significado tiene que encajar con el conector (but, so, because)."
+    ]
+  },
+  {
+    "id": "R16",
+    "section": "reading",
+    "level": "normal",
+    "part": "Reading",
+    "topic": "Detalle",
+    "passage": "axolotl",
+    "paragraph": 2,
+    "prompt": "According to paragraph 2, how is the axolotl different from most salamanders?",
+    "options": [
+      {
+        "text": "It develops lungs and moves onto land as an adult.",
+        "note": "Eso hacen las OTRAS salamandras."
+      },
+      {
+        "text": "It keeps its gills and stays in the water as an adult.",
+        "note": ""
+      },
+      {
+        "text": "It begins life in the water with gills.",
+        "note": "Verdad, pero también lo hacen las demás: no es una diferencia."
+      },
+      {
+        "text": "It completes metamorphosis faster than other salamanders.",
+        "note": "Lo contrario: casi nunca la completa."
+      }
+    ],
+    "answer": 1,
+    "why": "'Even as an adult, it keeps the feathery gills... and spends its whole life in the water.'",
+    "trap": "however = señal de contraste: ahí está la diferencia.",
+    "hint": "En el párrafo 2 busca la palabra **however**. Después de ella está la diferencia.",
+    "teach": [
+      "Busca el contraste en p2: 'Most salamanders...' y luego 'The axolotl, **however**...'. Después de however está la diferencia.",
+      "Texto: 'it keeps the feathery gills... and spends its whole life in the water.'",
+      "Paráfrasis: 'keeps its gills and stays in the water as an adult' = mismo significado.",
+      "Error común: 'lives on land as an adult' describe a LAS OTRAS salamandras. El examen te da lo que hace el grupo opuesto."
+    ]
+  },
+  {
+    "id": "R17",
+    "section": "reading",
+    "level": "easy",
+    "part": "Reading",
+    "topic": "Referencia",
+    "passage": "axolotl",
+    "paragraph": 3,
+    "prompt": "The word 'it' in 'If it loses a leg' in paragraph 3 refers to",
+    "options": [
+      {
+        "text": "the axolotl",
+        "note": ""
+      },
+      {
+        "text": "a leg",
+        "note": "Aparece después del pronombre."
+      },
+      {
+        "text": "its ability",
+        "note": "Una habilidad no puede perder una pierna."
+      },
+      {
+        "text": "the heart",
+        "note": "Aparece después del pronombre."
+      }
+    ],
+    "answer": 0,
+    "why": "Todo el párrafo habla del **ajolote**: si pierde una pata, le crece otra.",
+    "trap": "Sustituye la opción en la frase y verifica que tenga sentido.",
+    "hint": "¿Quién puede perder una pierna? Lee la oración anterior y busca un ser vivo singular.",
+    "teach": [
+      "Busca hacia atrás desde 'If it loses a leg'. La oración anterior: 'The axolotl is also famous for its amazing ability to regenerate.'",
+      "¿Quién puede perder una pierna? Un animal, no una habilidad ni un corazón.",
+      "Sustituye: 'If the axolotl loses a leg' tiene sentido. 'If the ability loses a leg' no.",
+      "Regla: además de la gramática, revisa la lógica. El referente tiene que poder hacer la acción del verbo."
+    ]
+  },
+  {
+    "id": "R18",
+    "section": "reading",
+    "level": "normal",
+    "part": "Reading",
+    "topic": "Detalle",
+    "passage": "axolotl",
+    "paragraph": 3,
+    "prompt": "Why do researchers study axolotls?",
+    "options": [
+      {
+        "text": "To learn why axolotls never leave the water",
+        "note": "Es un dato del p2, pero no es el motivo del estudio."
+      },
+      {
+        "text": "To find ways to protect the species in Xochimilco",
+        "note": "Eso es del p4 (agricultores y científicos)."
+      },
+      {
+        "text": "To understand more about how the human body might heal",
+        "note": ""
+      },
+      {
+        "text": "To discover how they grow new gills",
+        "note": "El texto habla de patas, corazón y médula, no de branquias."
+      }
+    ],
+    "answer": 2,
+    "why": "'Hoping to learn more about **how the human body might heal itself**.'",
+    "trap": "For this reason = conecta la causa con el propósito.",
+    "hint": "Busca la palabra 'researchers' en el párrafo 3 y lee lo que sigue a 'hoping to'.",
+    "teach": [
+      "Palabra clave: 'researchers'. p3: 'For this reason, researchers around the world study axolotls, hoping to learn more about how the human body might heal itself.'",
+      "'hoping to learn' = el propósito. 'how the human body might heal itself' = cómo podría sanar el cuerpo humano.",
+      "Paráfrasis: 'heal itself' = heal. La correcta lo dice casi igual.",
+      "Error común: proteger la especie es del p4 (agricultores y científicos), no la razón por la que se estudia. Y el texto habla de patas, corazón y médula, no de branquias."
+    ]
+  },
+  {
+    "id": "R19",
+    "section": "reading",
+    "level": "normal",
+    "part": "Reading",
+    "topic": "EXCEPT",
+    "passage": "axolotl",
+    "paragraph": 4,
+    "prompt": "All of the following are mentioned as threats to wild axolotls EXCEPT",
+    "options": [
+      {
+        "text": "polluted water",
+        "note": "Sí se menciona."
+      },
+      {
+        "text": "fish that eat young axolotls",
+        "note": "Sí se menciona."
+      },
+      {
+        "text": "the growth of the city",
+        "note": "Sí se menciona: la ciudad creció y contaminó el agua."
+      },
+      {
+        "text": "the draining of the canals",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "El párrafo 4 menciona contaminación, el crecimiento de la ciudad y los peces introducidos. **No dice que se estén secando los canales**: eso le pasó a Lake Chalco, en el p1.",
+    "trap": "EXCEPT: tacha las que sí aparecen.",
+    "hint": "Buscas la amenaza que NO aparece. Tacha cada amenaza que encuentres en el párrafo 4.",
+    "teach": [
+      "EXCEPT: tacha cada amenaza que SÍ aparece en p4.",
+      "'have become polluted' = polluted water, tachada. 'fish that were introduced' = introduced fish, tachada. 'as the city has grown' = growth of the city, tachada.",
+      "Secar los canales no aparece en p4: lo que se secó fue Lake Chalco, en p1. 'the draining of the canals' es la respuesta.",
+      "Truco: la opción EXCEPT suele mezclar un dato real de otro párrafo. Verifica en el párrafo que pide la pregunta."
+    ]
+  },
+  {
+    "id": "R20",
+    "section": "reading",
+    "level": "hard",
+    "part": "Reading",
+    "topic": "Inferencia",
+    "passage": "axolotl",
+    "paragraph": 1,
+    "prompt": "What can be inferred about Lake Chalco?",
+    "options": [
+      {
+        "text": "It is cleaner than Xochimilco.",
+        "note": "No se compara."
+      },
+      {
+        "text": "Axolotls no longer live there.",
+        "note": ""
+      },
+      {
+        "text": "It is larger than Xochimilco.",
+        "note": "No se compara."
+      },
+      {
+        "text": "Scientists are refilling it.",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 1,
+    "why": "Si el lago fue drenado y el ajolote solo vive hoy en Xochimilco, **ya no vive en Chalco**.",
+    "trap": "Inferencia = combina dos datos del texto.",
+    "hint": "Junta dos datos del párrafo 1: en cuántos lugares vive hoy, y qué le pasó a Lake Chalco.",
+    "teach": [
+      "Inferencia sobre Chalco: junta dos datos del p1.",
+      "Dato 1: el ajolote se encuentra 'in only one place in the world: ... Xochimilco'. Dato 2: Chalco 'was drained many years ago'.",
+      "Si hoy solo vive en Xochimilco y Chalco se secó, entonces ya no vive en Chalco.",
+      "Error común: 'cleaner', 'larger' o 'refilling' no tienen ninguna base en el texto. Si la opción necesita información que no está, es incorrecta."
+    ]
+  },
+  {
+    "id": "R21",
+    "section": "reading",
+    "level": "easy",
+    "part": "Reading",
+    "topic": "Idea principal",
+    "passage": "paper",
+    "prompt": "What is the main topic of the passage?",
+    "options": [
+      {
+        "text": "The invention of paper and how it spread",
+        "note": ""
+      },
+      {
+        "text": "The materials people wrote on before paper",
+        "note": "Solo el p1."
+      },
+      {
+        "text": "How Cai Lun improved the process of making paper",
+        "note": "Solo el p2."
+      },
+      {
+        "text": "How cheap paper made printed books possible",
+        "note": "Solo la última oración."
+      }
+    ],
+    "answer": 0,
+    "why": "El texto sigue el **origen del papel y su viaje** de China a Europa.",
+    "trap": "Las opciones con un solo nombre o lugar suelen ser detalles.",
+    "hint": "Haz un mapa: ¿de qué trata cada párrafo? Desconfía de opciones con un solo nombre propio.",
+    "teach": [
+      "Mapa del texto: p1 materiales antes del papel, p2 Cai Lun lo mejora, p3 se expande a Asia y al mundo árabe, p4 llega a Europa.",
+      "Dos ideas cubren todo: **cómo se creó** el papel y **cómo se expandió**.",
+      "Cai Lun solo aparece en p2. Egipto solo en p1. La imprenta solo en p4. Son detalles.",
+      "Regla: un nombre propio solo (una persona, un lugar) casi nunca es la idea principal."
+    ]
+  },
+  {
+    "id": "R22",
+    "section": "reading",
+    "level": "easy",
+    "part": "Reading",
+    "topic": "Detalle",
+    "passage": "paper",
+    "paragraph": 1,
+    "prompt": "According to paragraph 1, what did the ancient Egyptians write on?",
+    "options": [
+      {
+        "text": "Bamboo",
+        "note": "Eso usaban en China."
+      },
+      {
+        "text": "Parchment",
+        "note": "Eso usaban en Europa."
+      },
+      {
+        "text": "Papyrus",
+        "note": ""
+      },
+      {
+        "text": "Paper made from tree bark",
+        "note": "Eso fue Cai Lun, en China."
+      }
+    ],
+    "answer": 2,
+    "why": "'The ancient Egyptians used **papyrus**.'",
+    "trap": "Párrafos con listas: relaciona cada material con su lugar.",
+    "hint": "El párrafo 1 es una lista: cada lugar con su material. Conecta 'Egyptians' con su material, no con el del vecino.",
+    "teach": [
+      "La pregunta dice 'paragraph 1' y la palabra clave es 'Egyptians'. Búscala: 'The ancient Egyptians used **papyrus**'.",
+      "'used' = 'wrote on' en este contexto: es una paráfrasis.",
+      "Ojo con la estructura del p1: es una lista de lugares, cada uno con su material. Egipto = papyrus, Europa = parchment, China = bamboo y silk.",
+      "Error común: las otras tres opciones también están en el párrafo, pero corresponden a OTRO lugar. En párrafos con listas, conecta cada dato con su dueño antes de elegir."
+    ]
+  },
+  {
+    "id": "R23",
+    "section": "reading",
+    "level": "normal",
+    "part": "Reading",
+    "topic": "Vocabulario",
+    "passage": "paper",
+    "paragraph": 1,
+    "prompt": "The word 'valuable' in paragraph 1 is closest in meaning to",
+    "options": [
+      {
+        "text": "rare",
+        "note": "Encaja, pero significa escaso, no valioso."
+      },
+      {
+        "text": "precious",
+        "note": ""
+      },
+      {
+        "text": "common",
+        "note": "Lo contrario: hoy es común."
+      },
+      {
+        "text": "fragile",
+        "note": "Encaja en la oración, pero no es el significado."
+      }
+    ],
+    "answer": 1,
+    "why": "Hoy es común, pero antes era **valioso**: valuable = precious.",
+    "trap": "El contraste (so common... how valuable) da la pista.",
+    "hint": "La oración contrasta cómo es el papel HOY (so common) con cómo era ANTES. ¿Lo contrario de común?",
+    "teach": [
+      "Lee la oración: 'paper is so common that it is easy to forget how **valuable** it once was.'",
+      "Hay un contraste entre 'so common' (hoy) y cómo era 'once' (antes). Si hoy es común, antes era lo contrario: algo de mucho valor.",
+      "'precious' = de mucho valor. Encaja.",
+      "Error común: 'common' está en la misma oración, pero es justo lo opuesto. La palabra que se repite del texto suele ser la trampa."
+    ]
+  },
+  {
+    "id": "R24",
+    "section": "reading",
+    "level": "easy",
+    "part": "Reading",
+    "topic": "Detalle",
+    "passage": "paper",
+    "paragraph": 2,
+    "prompt": "According to paragraph 2, what was the problem with silk?",
+    "options": [
+      {
+        "text": "It was heavy.",
+        "note": "Ese era el problema del bambú."
+      },
+      {
+        "text": "It took a long time to prepare.",
+        "note": "Ese era el problema del pergamino."
+      },
+      {
+        "text": "It was difficult to find outside China.",
+        "note": "No se dice."
+      },
+      {
+        "text": "It was very expensive.",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'Silk was **very expensive**.'",
+    "trap": "Mismo truco: cada problema corresponde a un material.",
+    "hint": "El párrafo 2 empieza con una lista de problemas. Conecta 'silk' con SU problema.",
+    "teach": [
+      "p2 tiene otra lista: 'Bamboo was heavy, silk was very expensive, and parchment took a long time to prepare.'",
+      "Conecta cada material con su problema. Silk = very expensive.",
+      "Error común: 'heavy' y 'took a long time' son problemas reales pero de bamboo y parchment.",
+      "Mismo truco que la pregunta de papyrus: en listas, el examen te pone los datos de los vecinos."
+    ]
+  },
+  {
+    "id": "R25",
+    "section": "reading",
+    "level": "normal",
+    "part": "Reading",
+    "topic": "NOT",
+    "passage": "paper",
+    "paragraph": 2,
+    "prompt": "Which of the following did Cai Lun NOT use to make paper?",
+    "options": [
+      {
+        "text": "Animal skins",
+        "note": ""
+      },
+      {
+        "text": "Tree bark",
+        "note": "Sí lo usó."
+      },
+      {
+        "text": "Old cloth",
+        "note": "Sí lo usó."
+      },
+      {
+        "text": "Fishing nets",
+        "note": "Sí lo usó."
+      }
+    ],
+    "answer": 0,
+    "why": "Usó corteza, tela vieja y redes. Las **pieles de animales** eran para el pergamino.",
+    "trap": "NOT: busca la opción que pertenece a otra parte del texto.",
+    "hint": "Busca la receta de Cai Lun en el párrafo 2 y tacha cada ingrediente. ¿Qué opción viene de otro párrafo?",
+    "teach": [
+      "NOT: buscas lo que Cai Lun NO usó. Ve a su receta en p2: 'He mixed tree bark, old cloth, and fishing nets with water'.",
+      "Tacha: tree bark, old cloth, fishing nets. Las tres están.",
+      "'Animal skins' aparece en p1, pero como material del parchment, no del papel de Cai Lun.",
+      "Regla: en NOT/EXCEPT, la opción correcta muchas veces es algo del texto pero de OTRA parte."
+    ]
+  },
+  {
+    "id": "R26",
+    "section": "reading",
+    "level": "normal",
+    "part": "Reading",
+    "topic": "Vocabulario",
+    "passage": "paper",
+    "paragraph": 3,
+    "prompt": "The word 'spread' in paragraph 3 is closest in meaning to",
+    "options": [
+      {
+        "text": "became popular",
+        "note": "Tentador, pero 'spread to Korea and Japan' indica movimiento a nuevos lugares."
+      },
+      {
+        "text": "was improved",
+        "note": "Encaja, pero no es el significado."
+      },
+      {
+        "text": "moved to new places",
+        "note": ""
+      },
+      {
+        "text": "was sold",
+        "note": "Encaja, pero no es el significado."
+      }
+    ],
+    "answer": 2,
+    "why": "Se **extendió** a Corea, Japón y el mundo árabe: spread = moved to new places.",
+    "trap": "Lee lo que sigue: 'to Korea and Japan' confirma el sentido.",
+    "hint": "Lee lo que sigue a 'spread': una lista de lugares nuevos. ¿El papel se quedó quieto o se movió?",
+    "teach": [
+      "Lee la oración: 'Papermaking slowly **spread** to Korea and Japan, and in the eighth century it reached the Arab world.'",
+      "Lo que sigue a 'spread' es una lista de lugares nuevos: Korea, Japan, el mundo árabe. Va de un lugar a otro.",
+      "'moved to new places' encaja. 'became popular' es tentador, pero 'to + lugar' indica movimiento, no popularidad.",
+      "Regla: la preposición 'to + lugar' te dice que es movimiento."
+    ]
+  },
+  {
+    "id": "R27",
+    "section": "reading",
+    "level": "normal",
+    "part": "Reading",
+    "topic": "Organización",
+    "passage": "paper",
+    "prompt": "How is the information in the passage mainly organized?",
+    "options": [
+      {
+        "text": "As a comparison of different writing materials",
+        "note": "Solo el p1 compara materiales."
+      },
+      {
+        "text": "In chronological order",
+        "note": ""
+      },
+      {
+        "text": "As a list of problems and their solutions",
+        "note": "El p2 tiene problemas y una solución, pero no todo el texto."
+      },
+      {
+        "text": "From the most important invention to the least",
+        "note": "No hay orden de importancia."
+      }
+    ],
+    "answer": 1,
+    "why": "Avanza en el tiempo: antes del papel, año 105, siglo VIII, siglo XII, siglo XV: **orden cronológico**.",
+    "trap": "Muchas fechas y siglos = cronológico.",
+    "hint": "Subraya mentalmente todas las fechas y siglos del texto. ¿En qué orden aparecen?",
+    "teach": [
+      "Para organización, fíjate en las marcas de tiempo: 'ancient', 'around the year 105', 'for centuries', 'eighth century', 'twelfth century', 'fifteenth century'.",
+      "Van en orden de más antiguo a más reciente: **chronological order**.",
+      "Hay una comparación de materiales en p1 y problemas con una solución en p2, pero solo en esos párrafos. Lo que organiza TODO el texto es el tiempo.",
+      "Regla: muchas fechas o siglos en orden = cronológico."
+    ]
+  },
+  {
+    "id": "R28",
+    "section": "reading",
+    "level": "hard",
+    "part": "Reading",
+    "topic": "Inferencia",
+    "passage": "paper",
+    "paragraph": 4,
+    "prompt": "It can be inferred from paragraph 4 that",
+    "options": [
+      {
+        "text": "the printing press was invented in Spain",
+        "note": "No lo dice."
+      },
+      {
+        "text": "paper was first made in Europe",
+        "note": "Llegó desde el mundo árabe."
+      },
+      {
+        "text": "books were cheaper before the printing press",
+        "note": "Es lo contrario."
+      },
+      {
+        "text": "the printing press was more useful because paper was cheap",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'Cheap paper made it possible to print thousands of books': sin papel barato, la imprenta habría tenido **menos impacto**.",
+    "trap": "Inferencia: la conclusión lógica de una relación causa-efecto.",
+    "hint": "Busca 'made it possible' en el párrafo 4. ¿Qué cosa ayudó a la otra?",
+    "teach": [
+      "Inferencia en p4: 'when the printing press appeared..., **cheap paper made it possible** to print thousands of books'.",
+      "La imprenta pudo imprimir miles de libros GRACIAS al papel barato. Sin papel barato, la imprenta sería menos útil.",
+      "'invented in Spain' es falso: el texto dice que en España se producía papel, no que se inventó la imprenta. 'first made in Europe' contradice que vino de China.",
+      "Regla: la inferencia correcta sale de una relación causa-efecto que el texto sí muestra (made it possible)."
+    ]
+  },
+  {
+    "id": "R29",
+    "section": "reading",
+    "level": "easy",
+    "part": "Reading",
+    "topic": "Idea principal",
+    "passage": "glaciers",
+    "prompt": "What is the passage mainly about?",
+    "options": [
+      {
+        "text": "How glaciers change the shape of valleys",
+        "note": "Solo el p3."
+      },
+      {
+        "text": "How glaciers form, move, and affect the Earth",
+        "note": ""
+      },
+      {
+        "text": "Why many glaciers are shrinking today",
+        "note": "Solo la última oración."
+      },
+      {
+        "text": "How snow slowly turns into ice",
+        "note": "Solo el p1."
+      }
+    ],
+    "answer": 1,
+    "why": "Párrafo 1: cómo se forman. 2: cómo se mueven. 3 y 4: su efecto en la tierra y el agua.",
+    "trap": "Resume cada párrafo en 3 palabras y busca la opción que los une.",
+    "hint": "Cada párrafo responde una pregunta distinta sobre los glaciares. ¿Qué opción las incluye todas?",
+    "teach": [
+      "Mapa: p1 cómo se forman, p2 cómo se mueven, p3 cómo cambian la tierra, p4 agua dulce y peligro.",
+      "La opción correcta tiene tres verbos que cubren el texto: **form, move, affect**.",
+      "Los valles (p3), los glaciares que se reducen (p4) y la nieve que se vuelve hielo (p1) son ciertos, pero cada uno es solo una parte.",
+      "Truco: cuando la opción correcta es una lista (form, move, and affect), suele resumir varios párrafos."
+    ]
+  },
+  {
+    "id": "R30",
+    "section": "reading",
+    "level": "easy",
+    "part": "Reading",
+    "topic": "Detalle",
+    "passage": "glaciers",
+    "paragraph": 1,
+    "prompt": "According to paragraph 1, glaciers form in places where",
+    "options": [
+      {
+        "text": "more snow falls in winter than melts in summer",
+        "note": ""
+      },
+      {
+        "text": "the snow melts slowly in summer",
+        "note": "Incompleta: lo importante es que cae más de la que se derrite."
+      },
+      {
+        "text": "the winters are long and very cold",
+        "note": "Lógico, pero el texto no lo dice."
+      },
+      {
+        "text": "heavy snow falls every winter",
+        "note": "Incompleta: no basta con que nieve mucho."
+      }
+    ],
+    "answer": 0,
+    "why": "'Glaciers form in places where **more snow falls in winter than melts in summer**.'",
+    "trap": "Detalle literal: busca la paráfrasis exacta.",
+    "hint": "Busca 'form in places where' en el párrafo 1. La respuesta está casi literal.",
+    "teach": [
+      "Palabras clave: 'glaciers form in places where'. p1: 'Glaciers form in places where more snow falls in winter than melts in summer.'",
+      "La respuesta repite casi igual: 'more snow falls than melts'.",
+      "Error común: 'heavy snow falls every winter' y 'the snow melts slowly' son incompletas: lo que importa es la comparación entre lo que cae y lo que se derrite.",
+      "Regla: en detalles literales, la correcta es una paráfrasis o casi una copia. Las incorrectas agregan algo que no dice el texto."
+    ]
+  },
+  {
+    "id": "R31",
+    "section": "reading",
+    "level": "normal",
+    "part": "Reading",
+    "topic": "Vocabulario",
+    "passage": "glaciers",
+    "paragraph": 1,
+    "prompt": "The phrase 'piles up' in paragraph 1 is closest in meaning to",
+    "options": [
+      {
+        "text": "freezes",
+        "note": "Tentador, pero 'pile up' es acumularse."
+      },
+      {
+        "text": "falls",
+        "note": "Encaja, pero no es el significado."
+      },
+      {
+        "text": "accumulates",
+        "note": ""
+      },
+      {
+        "text": "presses down",
+        "note": "Eso hace el peso, en la oración siguiente."
+      }
+    ],
+    "answer": 2,
+    "why": "Año tras año la nieve se **acumula**.",
+    "trap": "Phrasal verbs aparecen mucho en preguntas de vocabulario.",
+    "hint": "'Year after year' + nieve nueva encima de nieve vieja. ¿La nieve aumenta o disminuye?",
+    "teach": [
+      "Lee el contexto: 'Year after year, the snow **piles up**. The weight of the new snow presses down on the older snow.'",
+      "'Year after year' + 'new snow' sobre 'older snow' = la nieve se va juntando, una capa sobre otra.",
+      "'accumulates' = se acumula. Encaja.",
+      "Error común: 'presses down' está en la oración siguiente, pero describe el peso, no la acumulación. 'freezes' tampoco es lo mismo que acumularse."
+    ]
+  },
+  {
+    "id": "R32",
+    "section": "reading",
+    "level": "easy",
+    "part": "Reading",
+    "topic": "Detalle",
+    "passage": "glaciers",
+    "paragraph": 2,
+    "prompt": "According to paragraph 2, what makes glaciers move?",
+    "options": [
+      {
+        "text": "The weight of new snow",
+        "note": "Eso convierte la nieve en hielo (p1), no la mueve."
+      },
+      {
+        "text": "Melting water under the ice",
+        "note": "No se menciona."
+      },
+      {
+        "text": "Rocks under the ice",
+        "note": "Las rocas las empuja el glaciar (p3)."
+      },
+      {
+        "text": "Gravity",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'**Gravity** pulls it downhill.'",
+    "trap": "Pregunta directa: busca la palabra clave (move) en el párrafo.",
+    "hint": "Busca en el párrafo 2 qué 'pulls it downhill'.",
+    "teach": [
+      "Palabras clave: 'make glaciers move'. p2: 'When the ice becomes thick and heavy enough, **gravity** pulls it downhill.'",
+      "'pulls it downhill' = lo hace moverse. La causa es la gravedad.",
+      "El peso de la nieve nueva (p1) convierte la nieve en hielo, pero no mueve el glaciar. Las rocas las empuja el glaciar (p3).",
+      "Regla: preguntas de 'what makes...' buscan el sujeto que causa la acción en el texto."
+    ]
+  },
+  {
+    "id": "R33",
+    "section": "reading",
+    "level": "normal",
+    "part": "Reading",
+    "topic": "Vocabulario",
+    "passage": "glaciers",
+    "paragraph": 3,
+    "prompt": "The word 'scraping' in paragraph 3 is closest in meaning to",
+    "options": [
+      {
+        "text": "rubbing hard against",
+        "note": ""
+      },
+      {
+        "text": "breaking into pieces",
+        "note": "Tentador, pero scrape = raspar, frotar con fuerza."
+      },
+      {
+        "text": "pushing forward",
+        "note": "Eso lo dice 'push' en la misma oración."
+      },
+      {
+        "text": "moving slowly over",
+        "note": "Encaja con glaciares, pero no es el significado."
+      }
+    ],
+    "answer": 0,
+    "why": "La comparación con **sandpaper** (lija) indica que raspa con fuerza.",
+    "trap": "Las comparaciones (like...) explican palabras difíciles.",
+    "hint": "La palabra va seguida de una comparación con 'like'. ¿Qué hace una lija (sandpaper)?",
+    "teach": [
+      "Lee la oración: 'They pick up rocks and push them forward, **scraping** the ground like giant sandpaper.'",
+      "La comparación es la pista: 'like giant sandpaper' = como una lija gigante. La lija frota fuerte una superficie.",
+      "'rubbing hard against' = frotar fuerte contra algo. Encaja.",
+      "Regla: cuando el texto usa 'like...' después de una palabra difícil, la comparación te da el significado."
+    ]
+  },
+  {
+    "id": "R34",
+    "section": "reading",
+    "level": "hard",
+    "part": "Reading",
+    "topic": "Propósito del autor",
+    "passage": "glaciers",
+    "paragraph": 3,
+    "prompt": "Why does the author mention 'the fjords of Norway' in paragraph 3?",
+    "options": [
+      {
+        "text": "To describe a popular tourist place",
+        "note": "No es el propósito."
+      },
+      {
+        "text": "To give an example of land shaped by glaciers",
+        "note": ""
+      },
+      {
+        "text": "To show where most glaciers are today",
+        "note": "No lo dice."
+      },
+      {
+        "text": "To compare Norway with other countries",
+        "note": "No compara."
+      }
+    ],
+    "answer": 1,
+    "why": "'Many famous landscapes, **such as** the fjords of Norway, were shaped by ice.' Es un **ejemplo**.",
+    "trap": "such as / for example = el autor da un ejemplo.",
+    "hint": "Mira la palabra justo antes de 'the fjords': **such as**. ¿Qué significa en un texto?",
+    "teach": [
+      "'Why does the author mention X?' Lee la oración ANTES de X: 'glaciers can turn narrow V-shaped river valleys into wide U-shaped valleys.'",
+      "Luego: 'Many famous landscapes, **such as** the fjords of Norway, were shaped by ice.' 'such as' = ejemplo.",
+      "Los fiordos son un ejemplo de tierra formada por glaciares.",
+      "Error común: 'tourist place' suena lógico (los fiordos son turísticos), pero el texto no habla de turismo."
+    ]
+  },
+  {
+    "id": "R35",
+    "section": "reading",
+    "level": "hard",
+    "part": "Reading",
+    "topic": "Referencia",
+    "passage": "glaciers",
+    "paragraph": 4,
+    "prompt": "The word 'which' in the last sentence of paragraph 4 refers to",
+    "options": [
+      {
+        "text": "global temperatures",
+        "note": "No preocupa en sí; preocupa lo que causan."
+      },
+      {
+        "text": "future water supplies",
+        "note": "Aparece después."
+      },
+      {
+        "text": "the fact that many glaciers are shrinking",
+        "note": ""
+      },
+      {
+        "text": "the dry months",
+        "note": "No tiene sentido."
+      }
+    ],
+    "answer": 2,
+    "why": "Lo que preocupa a los científicos es que **los glaciares se están reduciendo**.",
+    "trap": "', which' puede referirse a toda la idea anterior, no solo a una palabra.",
+    "hint": "', which' después de una oración completa puede referirse a **toda la situación**. ¿Qué preocupa a los científicos?",
+    "teach": [
+      "'which' después de coma puede referirse a TODA la idea anterior, no solo a una palabra.",
+      "Oración: 'many glaciers are shrinking, **which** worries scientists'. ¿Qué preocupa a los científicos? Que los glaciares se reduzcan.",
+      "'global temperatures' no preocupa por sí solo; es la causa. 'water supplies' viene después de 'which'.",
+      "Regla: cuando 'which' sigue a una coma y a una oración completa, prueba si se refiere a toda la situación."
+    ]
+  },
+  {
+    "id": "R36",
+    "section": "reading",
+    "level": "hard",
+    "part": "Reading",
+    "topic": "Inferencia",
+    "passage": "glaciers",
+    "paragraph": 4,
+    "prompt": "It can be inferred from paragraph 4 that if glaciers continue to shrink",
+    "options": [
+      {
+        "text": "the fjords will disappear",
+        "note": "No lo dice."
+      },
+      {
+        "text": "it will snow more",
+        "note": "No lo dice."
+      },
+      {
+        "text": "glaciers will move faster",
+        "note": "No lo dice."
+      },
+      {
+        "text": "some regions may have less water in dry months",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "La gente depende del hielo derretido en los meses secos. Si hay menos glaciares, **habrá menos agua**.",
+    "trap": "Inferencia: une lo que la gente necesita con lo que se está perdiendo.",
+    "hint": "Junta dos datos del párrafo 4: para qué depende la gente del hielo, y qué le está pasando a los glaciares.",
+    "teach": [
+      "Inferencia: une dos datos del p4.",
+      "Dato 1: 'people depend on melting glacier ice for drinking water and farming during the dry months'. Dato 2: 'many glaciers are shrinking'.",
+      "Si la gente depende del hielo y el hielo disminuye, entonces habrá menos agua en meses secos.",
+      "Error común: 'it will snow more' o 'move faster' no tienen base. 'fjords will disappear' es una exageración: ya están formados."
+    ]
+  },
+  {
+    "id": "R37",
+    "section": "reading",
+    "level": "easy",
+    "part": "Reading",
+    "topic": "Propósito",
+    "passage": "caffeine",
+    "prompt": "What is the main purpose of the passage?",
+    "options": [
+      {
+        "text": "To explain how caffeine makes people feel awake",
+        "note": ""
+      },
+      {
+        "text": "To warn people about the dangers of caffeine",
+        "note": "Solo el p4."
+      },
+      {
+        "text": "To explain why people feel tired during the day",
+        "note": "Es parte de la explicación (p2), no el propósito."
+      },
+      {
+        "text": "To describe how adenosine affects brain cells",
+        "note": "Es un paso de la explicación, no el propósito."
+      }
+    ],
+    "answer": 0,
+    "why": "'To understand how it works...' El texto **explica** el mecanismo de la cafeína.",
+    "trap": "El primer párrafo suele anunciar el propósito.",
+    "hint": "Lee el primer párrafo: el autor dice qué vamos a entender. ¿Informa o intenta convencer?",
+    "teach": [
+      "Propósito: p1 presenta la pregunta ('To understand how it works'), p2 por qué nos cansamos, p3 cómo la cafeína bloquea eso, p4 efectos.",
+      "El primer párrafo lo dice casi directo: 'To understand how it works...'. El texto **explica cómo funciona**.",
+      "Advertir sobre los peligros (p4) y explicar por qué nos da sueño (p2) son partes de la explicación, no el propósito de todo el texto.",
+      "Regla: el propósito suele estar anunciado en el primer párrafo."
+    ]
+  },
+  {
+    "id": "R38",
+    "section": "reading",
+    "level": "normal",
+    "part": "Reading",
+    "topic": "Detalle",
+    "passage": "caffeine",
+    "paragraph": 2,
+    "prompt": "According to paragraph 2, what is adenosine?",
+    "options": [
+      {
+        "text": "A substance that blocks receptors on brain cells",
+        "note": "Eso hace la cafeína."
+      },
+      {
+        "text": "A substance that makes brain cells more active",
+        "note": "Lo contrario: los hace más lentos."
+      },
+      {
+        "text": "A chemical that builds up and makes us feel sleepy",
+        "note": ""
+      },
+      {
+        "text": "A chemical that caffeine destroys",
+        "note": "La cafeína no lo destruye: 'The adenosine is still there'."
+      }
+    ],
+    "answer": 2,
+    "why": "Cuando se une a los receptores, 'it slows down their activity, and **we begin to feel sleepy**'.",
+    "trap": "Las definiciones suelen estar justo después del término.",
+    "hint": "Busca 'called adenosine' y lee la oración que describe su efecto. Cuidado con confundirla con la cafeína.",
+    "teach": [
+      "Las definiciones suelen ir justo después del término. p2: 'produce a chemical called **adenosine**.' Y luego: 'it slows down their activity, and we begin to feel sleepy.'",
+      "Adenosina = un químico que nos da sueño.",
+      "Error común: 'makes the brain more active' es lo que hace la CAFEÍNA, no la adenosina. El examen intercambia los dos químicos.",
+      "Regla: cuando hay dos sustancias o personajes, haz una tabla mental de qué hace cada uno."
+    ]
+  },
+  {
+    "id": "R39",
+    "section": "reading",
+    "level": "normal",
+    "part": "Reading",
+    "topic": "Vocabulario",
+    "passage": "caffeine",
+    "paragraph": 2,
+    "prompt": "The phrase 'builds up' in paragraph 2 is closest in meaning to",
+    "options": [
+      {
+        "text": "attaches",
+        "note": "Ocurre después, en la siguiente oración."
+      },
+      {
+        "text": "increases gradually",
+        "note": ""
+      },
+      {
+        "text": "spreads",
+        "note": "Encaja, pero no es el significado."
+      },
+      {
+        "text": "changes",
+        "note": "Demasiado general."
+      }
+    ],
+    "answer": 1,
+    "why": "'As the day goes on, adenosine **builds up**': aumenta poco a poco.",
+    "trap": "'As the day goes on' indica un proceso gradual.",
+    "hint": "'As the day goes on' indica un proceso lento. ¿La adenosina aumenta rápido, lento, o desaparece?",
+    "teach": [
+      "Lee el contexto: 'As the day goes on, adenosine **builds up** in the brain.'",
+      "'As the day goes on' = mientras avanza el día, poco a poco. La adenosina se acumula con el tiempo.",
+      "'increases gradually' = aumenta poco a poco. Encaja con 'as the day goes on'.",
+      "Error común: 'attaches' ocurre en la oración siguiente. 'spreads' encaja en la oración, pero no expresa aumento."
+    ]
+  },
+  {
+    "id": "R40",
+    "section": "reading",
+    "level": "normal",
+    "part": "Reading",
+    "topic": "Causa",
+    "passage": "caffeine",
+    "paragraph": 3,
+    "prompt": "According to paragraph 3, why can caffeine block adenosine receptors?",
+    "options": [
+      {
+        "text": "It destroys the adenosine in the brain.",
+        "note": "No: 'The adenosine is still there'."
+      },
+      {
+        "text": "It reaches the brain faster than adenosine.",
+        "note": "No se dice."
+      },
+      {
+        "text": "It produces more receptors on brain cells.",
+        "note": "No se dice."
+      },
+      {
+        "text": "It has a shape similar to adenosine.",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'Caffeine has a **shape similar** to adenosine. Because of this, it can fit into the same receptors.'",
+    "trap": "Because of this = la oración anterior es la causa.",
+    "hint": "Busca el conector 'Because of this' en el párrafo 3. La causa está en la oración anterior.",
+    "teach": [
+      "Pregunta 'why': busca un conector de causa en p3. 'Caffeine has a shape similar to adenosine. **Because of this**, it can fit into the same receptors and block them.'",
+      "'Because of this' significa que la oración anterior es la causa: la forma similar.",
+      "'destroys adenosine' es falso: el texto dice 'The adenosine is still there'.",
+      "Regla: 'Because of this', 'For this reason', 'As a result' apuntan a la oración anterior."
+    ]
+  },
+  {
+    "id": "R41",
+    "section": "reading",
+    "level": "easy",
+    "part": "Reading",
+    "topic": "Referencia",
+    "passage": "caffeine",
+    "paragraph": 3,
+    "prompt": "The word 'it' in 'it can fit into the same receptors' in paragraph 3 refers to",
+    "options": [
+      {
+        "text": "caffeine",
+        "note": ""
+      },
+      {
+        "text": "adenosine",
+        "note": "Tentador: es el sustantivo más cercano, pero el que entra y bloquea es la cafeína."
+      },
+      {
+        "text": "the shape",
+        "note": "Una forma no puede entrar en un receptor por sí sola."
+      },
+      {
+        "text": "the brain",
+        "note": "No tiene sentido en la oración."
+      }
+    ],
+    "answer": 0,
+    "why": "El sujeto de la oración anterior es **Caffeine**.",
+    "trap": "El referente suele ser el sujeto de la oración anterior.",
+    "hint": "Lee la oración anterior. ¿Cuál es su sujeto? Usa la lógica: ¿qué sustancia bloquea los receptores?",
+    "teach": [
+      "Busca hacia atrás desde 'it can fit': la oración anterior empieza con 'Caffeine has a shape similar to adenosine.'",
+      "El sujeto de esa oración es 'Caffeine'. Lo que bloquea los receptores es la cafeína.",
+      "Error común: 'adenosine' también es singular y aparece cerca, pero la adenosina no se bloquea a sí misma. Usa la lógica.",
+      "Regla: el referente suele ser el SUJETO de la oración anterior, no el último sustantivo."
+    ]
+  },
+  {
+    "id": "R42",
+    "section": "reading",
+    "level": "normal",
+    "part": "Reading",
+    "topic": "EXCEPT",
+    "passage": "caffeine",
+    "paragraph": 4,
+    "prompt": "According to paragraph 4, too much caffeine can cause all of the following EXCEPT",
+    "options": [
+      {
+        "text": "headaches",
+        "note": "Mencionado."
+      },
+      {
+        "text": "a fast heartbeat",
+        "note": "Mencionado."
+      },
+      {
+        "text": "memory loss",
+        "note": ""
+      },
+      {
+        "text": "difficulty sleeping",
+        "note": "Mencionado."
+      }
+    ],
+    "answer": 2,
+    "why": "El párrafo menciona dolor de cabeza, corazón acelerado y dificultad para dormir. **No menciona memoria**.",
+    "trap": "EXCEPT: la opción que no aparece en el texto.",
+    "hint": "Buscas el problema que NO aparece. El párrafo 4 tiene una lista con 'such as'.",
+    "teach": [
+      "EXCEPT en p4: 'too much of it can cause problems such as headaches, a fast heartbeat, and difficulty sleeping.'",
+      "Tacha: headaches, fast heartbeat, difficulty sleeping. Las tres están en la lista.",
+      "'memory loss' no aparece en ningún lugar del texto.",
+      "Truco: 'such as' anuncia la lista completa que buscas."
+    ]
+  },
+  {
+    "id": "R43",
+    "section": "reading",
+    "level": "normal",
+    "part": "Reading",
+    "topic": "Vocabulario",
+    "passage": "caffeine",
+    "paragraph": 4,
+    "prompt": "The phrase 'wears off' in paragraph 4 is closest in meaning to",
+    "options": [
+      {
+        "text": "becomes stronger",
+        "note": "Lo contrario."
+      },
+      {
+        "text": "gradually disappears",
+        "note": ""
+      },
+      {
+        "text": "begins",
+        "note": "El inicio del efecto está en el p3, no aquí."
+      },
+      {
+        "text": "spreads through the body",
+        "note": "Encaja, pero no es el significado."
+      }
+    ],
+    "answer": 1,
+    "why": "Cuando el efecto del café **se pasa**, la persona se siente cansada.",
+    "trap": "wear off = desaparecer poco a poco (un efecto, un dolor).",
+    "hint": "Lee la oración anterior: 'when the caffeine finally leaves the body'. ¿El efecto aumenta o se va?",
+    "teach": [
+      "Lee la oración: 'some people suddenly feel very tired when the effect of their coffee **wears off**.'",
+      "Antes dice 'when the caffeine finally leaves the body'. El efecto se va.",
+      "'gradually disappears' encaja. 'becomes stronger' es lo contrario: si se hiciera más fuerte, no se sentirían cansados.",
+      "Phrasal verb útil: wear off = desaparecer poco a poco (un efecto, un dolor, una anestesia)."
+    ]
+  },
+  {
+    "id": "R44",
+    "section": "reading",
+    "level": "hard",
+    "part": "Reading",
+    "topic": "Inferencia",
+    "passage": "caffeine",
+    "paragraph": 3,
+    "prompt": "Based on the passage, a person who drinks strong coffee at 9 p.m. will most likely",
+    "options": [
+      {
+        "text": "fall asleep quickly",
+        "note": "Es lo contrario."
+      },
+      {
+        "text": "have less adenosine in the brain",
+        "note": "La adenosina sigue ahí; solo está bloqueada."
+      },
+      {
+        "text": "feel tired immediately",
+        "note": "El efecto de alerta empieza en menos de una hora."
+      },
+      {
+        "text": "have trouble falling asleep",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "El efecto dura varias horas y uno de los problemas es la **dificultad para dormir**.",
+    "trap": "Aplica la información del texto a una situación nueva.",
+    "hint": "Combina cuánto dura el efecto (párrafo 3) con un problema de la cafeína (párrafo 4).",
+    "teach": [
+      "Aplica el texto a una situación nueva: café fuerte a las 9 p.m.",
+      "p3: el efecto 'begins within an hour... and can last for several hours'. p4: demasiada cafeína causa 'difficulty sleeping'.",
+      "Si a las 9 p.m. toma café, el efecto dura hasta tarde: le costará dormir.",
+      "Error común: 'less adenosine' es falso: el texto dice que la adenosina sigue ahí, solo está bloqueada."
+    ]
+  },
+  {
+    "id": "R45",
+    "section": "reading",
+    "level": "easy",
+    "part": "Reading",
+    "topic": "Idea principal",
+    "passage": "glow",
+    "prompt": "What is the passage mainly about?",
+    "options": [
+      {
+        "text": "How fireflies use light to attract mates",
+        "note": "Solo un ejemplo del p3."
+      },
+      {
+        "text": "What bioluminescence is and how living things use it",
+        "note": ""
+      },
+      {
+        "text": "Why bioluminescence produces almost no heat",
+        "note": "Solo un detalle del p2."
+      },
+      {
+        "text": "The animals that live in the deep ocean",
+        "note": "Aparecen como ejemplos, no como tema."
+      }
+    ],
+    "answer": 1,
+    "why": "Define la bioluminiscencia, explica la reacción, sus usos y dónde ocurre.",
+    "trap": "Las comparaciones (light bulb) son detalles, no la idea principal.",
+    "hint": "Resume los párrafos: qué es, cómo funciona, para qué sirve, dónde ocurre. Descarta comparaciones y ejemplos.",
+    "teach": [
+      "Mapa: p1 qué es la bioluminiscencia, p2 cómo funciona, p3 para qué la usan, p4 dónde viven.",
+      "La correcta cubre todo: **qué es** y **cómo la usan** los seres vivos.",
+      "Las luciérnagas son solo un ejemplo (p3) y la luz sin calor es un detalle (p2). Los animales del fondo del mar aparecen como ejemplos.",
+      "Regla: las comparaciones (como el foco) nunca son la idea principal."
+    ]
+  },
+  {
+    "id": "R46",
+    "section": "reading",
+    "level": "easy",
+    "part": "Reading",
+    "topic": "Detalle",
+    "passage": "glow",
+    "paragraph": 2,
+    "prompt": "According to paragraph 2, luciferin reacts with",
+    "options": [
+      {
+        "text": "oxygen",
+        "note": ""
+      },
+      {
+        "text": "luciferase",
+        "note": "Tentador: la luciferasa ayuda, pero no es con lo que reacciona."
+      },
+      {
+        "text": "sunlight",
+        "note": "No se menciona."
+      },
+      {
+        "text": "energy",
+        "note": "Es el resultado de la reacción."
+      }
+    ],
+    "answer": 0,
+    "why": "'Luciferin reacts with **oxygen**, with the help of an enzyme called luciferase.'",
+    "trap": "Distingue con qué reacciona (oxygen) y qué ayuda (luciferase).",
+    "hint": "Busca exactamente 'reacts with' en el párrafo 2.",
+    "teach": [
+      "p2: 'A substance called luciferin reacts with **oxygen**, with the help of an enzyme called luciferase.'",
+      "'reacts with' está literal en el texto y va seguido de oxygen.",
+      "Error común: la luciferasa aparece en la misma oración, pero solo AYUDA a la reacción. 'energy' es el resultado de la reacción, no un ingrediente.",
+      "Regla: en preguntas de detalle técnico, busca el verbo exacto de la pregunta (reacts with) en el párrafo."
+    ]
+  },
+  {
+    "id": "R47",
+    "section": "reading",
+    "level": "normal",
+    "part": "Reading",
+    "topic": "Causa",
+    "passage": "glow",
+    "paragraph": 2,
+    "prompt": "Why is bioluminescence sometimes called 'cold light'?",
+    "options": [
+      {
+        "text": "It happens mostly in the cold deep ocean.",
+        "note": "Lógico, pero no es la razón que da el texto."
+      },
+      {
+        "text": "It is produced by a chemical reaction.",
+        "note": "Verdad, pero no explica 'cold'."
+      },
+      {
+        "text": "It produces almost no heat.",
+        "note": ""
+      },
+      {
+        "text": "It is weaker than the light of a light bulb.",
+        "note": "El texto compara el calor, no la fuerza."
+      }
+    ],
+    "answer": 2,
+    "why": "'This light produces **almost no heat**. For this reason, it is sometimes called cold light.'",
+    "trap": "For this reason = la oración anterior es la causa.",
+    "hint": "Busca 'cold light' y mira la oración antes: empieza con 'For this reason'.",
+    "teach": [
+      "Busca el término entre comillas: 'it is sometimes called **cold light**'. Antes dice: '**For this reason**'.",
+      "'For this reason' apunta a la oración anterior: 'this light produces almost no heat'.",
+      "Error común: 'the cold deep ocean' interpreta 'cold' de forma literal. 'produced by a chemical reaction' es verdad, pero no explica por qué es fría.",
+      "Error común: 'cold places' o 'winter' son interpretaciones literales de 'cold'. El texto da la razón exacta: no produce calor."
+    ]
+  },
+  {
+    "id": "R48",
+    "section": "reading",
+    "level": "normal",
+    "part": "Reading",
+    "topic": "Vocabulario",
+    "passage": "glow",
+    "paragraph": 3,
+    "prompt": "The word 'lure' in paragraph 3 is closest in meaning to",
+    "options": [
+      {
+        "text": "light",
+        "note": "Tentador: el lure brilla, pero no es su significado."
+      },
+      {
+        "text": "trap",
+        "note": "Cercana, pero lure es lo que atrae, no lo que atrapa."
+      },
+      {
+        "text": "mouth",
+        "note": "Cuelga frente a la boca; no es la boca."
+      },
+      {
+        "text": "something used to attract",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "Los animales pequeños nadan hacia la luz creyendo que es comida: el **lure** los atrae.",
+    "trap": "El efecto descrito después define la palabra.",
+    "hint": "Lee lo que pasa después del 'lure': los animales pequeños nadan hacia la luz. ¿Para qué sirve?",
+    "teach": [
+      "Lee lo que sigue a 'lure': 'Small animals swim toward the light, thinking it is food, and are quickly eaten.'",
+      "El 'lure' hace que otros animales se acerquen: es algo para **atraer**.",
+      "'something used to attract' encaja. 'trap' es cercana, pero el lure atrae; lo que atrapa es la boca del pez. 'light' describe cómo es el lure, no qué es.",
+      "Regla: el efecto que se describe después de la palabra te dice qué significa."
+    ]
+  },
+  {
+    "id": "R49",
+    "section": "reading",
+    "level": "easy",
+    "part": "Reading",
+    "topic": "Detalle",
+    "passage": "glow",
+    "paragraph": 3,
+    "prompt": "According to paragraph 3, why do fireflies flash?",
+    "options": [
+      {
+        "text": "To find food",
+        "note": "Eso hace el pez abisal."
+      },
+      {
+        "text": "To attract mates",
+        "note": ""
+      },
+      {
+        "text": "To escape from predators",
+        "note": "Eso hacen otros animales."
+      },
+      {
+        "text": "To confuse other insects",
+        "note": "No se dice de las luciérnagas."
+      }
+    ],
+    "answer": 1,
+    "why": "'Fireflies flash in special patterns **to attract mates**.'",
+    "trap": "Párrafos con varios ejemplos: relaciona animal con propósito.",
+    "hint": "El párrafo 3 tiene una lista de animales con propósitos distintos. Conecta 'fireflies' con el suyo.",
+    "teach": [
+      "p3 tiene una lista de animales, cada uno con su propósito. 'Fireflies flash in special patterns **to attract mates**.'",
+      "'to' + verbo = propósito. Luciérnagas = atraer pareja.",
+      "Error común: 'find food' es el propósito del anglerfish, y 'escape from predators' es de 'Other animals'. Datos de los vecinos.",
+      "Regla: en párrafos con ejemplos, conecta cada animal con su propósito."
+    ]
+  },
+  {
+    "id": "R50",
+    "section": "reading",
+    "level": "normal",
+    "part": "Reading",
+    "topic": "Referencia",
+    "passage": "glow",
+    "paragraph": 3,
+    "prompt": "The word 'their' in 'in front of their mouths' in paragraph 3 refers to",
+    "options": [
+      {
+        "text": "deep-sea fish",
+        "note": ""
+      },
+      {
+        "text": "small animals",
+        "note": "Aparece después del pronombre."
+      },
+      {
+        "text": "mates",
+        "note": "Es de la oración anterior, sobre luciérnagas."
+      },
+      {
+        "text": "fireflies",
+        "note": "Están en la oración anterior, pero no tienen 'lure'."
+      }
+    ],
+    "answer": 0,
+    "why": "Los peces abisales (como el anglerfish) tienen un señuelo frente a **su** boca.",
+    "trap": "El referente plural más cercano y lógico antes del pronombre.",
+    "hint": "¿Quién tiene la luz colgando frente a la boca? Busca el sujeto de esa misma oración.",
+    "teach": [
+      "'their mouths': ¿de quién son las bocas con la luz enfrente? Oración: 'Some deep-sea fish, like the anglerfish, have a glowing lure that hangs in front of **their** mouths.'",
+      "El sujeto de la oración es 'Some deep-sea fish' (plural). Ellos tienen el lure frente a su boca.",
+      "Error común: 'small animals' es plural, pero aparece DESPUÉS y son los que se acercan, no los que tienen el lure.",
+      "Regla: el referente está en la misma oración o antes, nunca después."
+    ]
+  },
+  {
+    "id": "R51",
+    "section": "reading",
+    "level": "easy",
+    "part": "Reading",
+    "topic": "Detalle",
+    "passage": "glow",
+    "paragraph": 4,
+    "prompt": "According to paragraph 4, where do most bioluminescent organisms live?",
+    "options": [
+      {
+        "text": "On land, like fireflies",
+        "note": "Las luciérnagas son el ejemplo más conocido, no la mayoría."
+      },
+      {
+        "text": "In shallow water near the coast",
+        "note": "No se dice."
+      },
+      {
+        "text": "In the ocean",
+        "note": ""
+      },
+      {
+        "text": "Only in the deep sea",
+        "note": "Exagera: dice 'in the ocean'; el mar profundo es un ejemplo."
+      }
+    ],
+    "answer": 2,
+    "why": "'The great **majority** of bioluminescent organisms **live in the ocean**.'",
+    "trap": "Although... = contraste: la respuesta sigue a la coma.",
+    "hint": "'Although X, Y': la idea importante va después de la coma. Busca 'the great majority'.",
+    "teach": [
+      "p4: 'Although fireflies are the best-known example on land, **the great majority** of bioluminescent organisms live in the ocean.'",
+      "'the great majority' = most. La respuesta va después de la coma: in the ocean.",
+      "Error común: las luciérnagas viven en tierra, pero son el ejemplo más conocido, no la mayoría. 'Only in the deep sea' exagera: el mar profundo es un ejemplo dentro del océano.",
+      "Regla: con 'Although X, Y', la idea importante es Y."
+    ]
+  },
+  {
+    "id": "R52",
+    "section": "reading",
+    "level": "hard",
+    "part": "Reading",
+    "topic": "Inferencia",
+    "passage": "glow",
+    "paragraph": 4,
+    "prompt": "It can be inferred from paragraph 4 that bioluminescence is especially important in the deep sea because",
+    "options": [
+      {
+        "text": "the water is warm",
+        "note": "No lo dice."
+      },
+      {
+        "text": "there are no predators",
+        "note": "Sí hay depredadores (párrafo 3)."
+      },
+      {
+        "text": "fireflies live there",
+        "note": "Viven en tierra."
+      },
+      {
+        "text": "there is no sunlight",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'Where sunlight never reaches, light made by living things may be **the only light**.'",
+    "trap": "Inferencia: combina 'no hay sol' con 'la luz viva es la única'.",
+    "hint": "Lee la cláusula que empieza con 'where' en el párrafo 4. ¿Qué no llega al mar profundo?",
+    "teach": [
+      "Inferencia en p4: 'In the deep sea, where **sunlight never reaches**, light made by living things may be the only light there is.'",
+      "Sin luz del Sol, la luz de los seres vivos es la única luz: por eso es tan importante ahí.",
+      "Error común: 'fireflies live there' es falso, las luciérnagas viven en tierra. 'no predators' contradice el p3.",
+      "Regla: la respuesta de inferencia suele estar en una cláusula como 'where...' que explica la situación."
+    ]
+  },
+  {
+    "id": "R53",
+    "section": "reading",
+    "level": "hard",
+    "part": "Reading",
+    "topic": "Idea principal",
+    "passage": "pony",
+    "prompt": "What does the passage mainly discuss?",
+    "options": [
+      {
+        "text": "The dangers of riding horses in the West",
+        "note": "Solo es el párrafo 3."
+      },
+      {
+        "text": "The invention of the telegraph",
+        "note": "Solo explica el final del servicio."
+      },
+      {
+        "text": "The purpose, operation, and end of the Pony Express",
+        "note": ""
+      },
+      {
+        "text": "The life of a famous rider",
+        "note": "No menciona ningún jinete en particular."
+      }
+    ],
+    "answer": 2,
+    "why": "P1: por qué se creó. P2: cómo funcionaba. P3: los riesgos. P4: por qué terminó.",
+    "trap": "La idea principal cubre todo el texto, no solo un párrafo.",
+    "hint": "El texto cuenta una historia completa. ¿Qué opción cubre el inicio, el funcionamiento y el final?",
+    "teach": [
+      "Mapa: p1 por qué se creó, p2 cómo funcionaba, p3 era peligroso pero confiable, p4 por qué terminó.",
+      "La correcta cubre las tres etapas: **purpose, operation, and end**.",
+      "El telégrafo solo aparece al final, como causa del cierre. No se habla de un jinete famoso.",
+      "Regla: si el texto cuenta una historia de principio a fin, la idea principal también cubre principio y fin."
+    ]
+  },
+  {
+    "id": "R54",
+    "section": "reading",
+    "level": "hard",
+    "part": "Reading",
+    "topic": "Detalle",
+    "passage": "pony",
+    "paragraph": 1,
+    "prompt": "According to paragraph 1, why was the Pony Express created?",
+    "options": [
+      {
+        "text": "To deliver mail faster than stagecoaches",
+        "note": ""
+      },
+      {
+        "text": "To replace the railroad",
+        "note": "El tren aún no llegaba al oeste."
+      },
+      {
+        "text": "To carry passengers to California",
+        "note": "Llevaba correo, no pasajeros."
+      },
+      {
+        "text": "To build the telegraph",
+        "note": "El telégrafo fue lo que lo reemplazó."
+      }
+    ],
+    "answer": 0,
+    "why": "Por diligencia tardaba más de tres semanas; prometieron **unos diez días**.",
+    "trap": "Busca la comparación: antes vs. la promesa.",
+    "hint": "El párrafo 1 compara un antes (más de tres semanas) con una promesa (diez días). ¿Qué se quería mejorar?",
+    "teach": [
+      "p1 da el problema y la solución: una carta en diligencia (stagecoach) tardaba 'more than three weeks'; el Pony Express prometió 'about ten days'.",
+      "Propósito: entregar el correo **más rápido** que las diligencias.",
+      "Error común: 'replace the railroad' es falso: el texto dice que el tren ni siquiera llegaba a la costa oeste.",
+      "Regla: cuando el texto compara un antes (3 semanas) con una promesa (10 días), el propósito es esa mejora."
+    ]
+  },
+  {
+    "id": "R55",
+    "section": "reading",
+    "level": "hard",
+    "part": "Reading",
+    "topic": "Vocabulario",
+    "passage": "pony",
+    "paragraph": 2,
+    "prompt": "The word 'relay' in paragraph 2 is closest in meaning to",
+    "options": [
+      {
+        "text": "race between riders",
+        "note": "No competían."
+      },
+      {
+        "text": "break for rest",
+        "note": "Es lo contrario: continuaba día y noche."
+      },
+      {
+        "text": "delivery to a single city",
+        "note": "No es el significado."
+      },
+      {
+        "text": "system of passing something from one person to the next",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "Un jinete entregaba la bolsa al siguiente: eso es un **relevo**.",
+    "trap": "La oración describe el proceso que la palabra nombra.",
+    "hint": "Lee la oración: un jinete le pasa la bolsa a otro y así continúa. ¿Qué describe eso?",
+    "teach": [
+      "Lee el contexto: 'a rider handed the mail pouch to a new rider, and the **relay** continued day and night.'",
+      "Un jinete le pasa la bolsa a otro, y así sigue: es un sistema de pasar algo de una persona a la siguiente.",
+      "'race between riders' es una trampa: en deportes 'relay race' es una carrera de relevos, pero aquí no compiten.",
+      "Regla: la oración describe el proceso que la palabra nombra."
+    ]
+  },
+  {
+    "id": "R56",
+    "section": "reading",
+    "level": "hard",
+    "part": "Reading",
+    "topic": "Detalle",
+    "passage": "pony",
+    "paragraph": 2,
+    "prompt": "What happened at each station?",
+    "options": [
+      {
+        "text": "Riders slept for the night.",
+        "note": "Seguía día y noche."
+      },
+      {
+        "text": "Riders changed to a fresh horse.",
+        "note": ""
+      },
+      {
+        "text": "Letters were sorted and delivered.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "The company sold tickets.",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 1,
+    "why": "'Galloped... to the next [station], where they quickly jumped onto **a fresh horse**.'",
+    "trap": "where = el detalle sobre el lugar viene después.",
+    "hint": "Busca 'station' en el párrafo 2 y lee lo que sigue a 'where'.",
+    "teach": [
+      "Palabra clave: 'station'. p2: 'from one station to the next, where they quickly jumped onto a **fresh horse**.'",
+      "'where' se refiere a la estación: ahí cambiaban de caballo.",
+      "Paráfrasis: 'jumped onto a fresh horse' = changed to a fresh horse.",
+      "Error común: 'slept for the night' contradice 'the relay continued day and night'."
+    ]
+  },
+  {
+    "id": "R57",
+    "section": "reading",
+    "level": "hard",
+    "part": "Reading",
+    "topic": "Vocabulario",
+    "passage": "pony",
+    "paragraph": 3,
+    "prompt": "The word 'Nevertheless' in paragraph 3 is closest in meaning to",
+    "options": [
+      {
+        "text": "Therefore",
+        "note": "Indica consecuencia, no contraste."
+      },
+      {
+        "text": "For example",
+        "note": "Indica ejemplo."
+      },
+      {
+        "text": "However",
+        "note": ""
+      },
+      {
+        "text": "Finally",
+        "note": "Indica orden."
+      }
+    ],
+    "answer": 2,
+    "why": "El trabajo era peligroso; **sin embargo**, el servicio era confiable. Es un contraste.",
+    "trap": "Conectores: nevertheless = however = even so.",
+    "hint": "Peligroso / confiable. ¿Esas dos ideas se contrastan o una causa la otra?",
+    "teach": [
+      "Mira la relación entre las dos ideas: 'The work was dangerous. **Nevertheless**, the service was remarkably reliable.'",
+      "Peligroso pero confiable: es un contraste. Nevertheless = sin embargo = However.",
+      "'Therefore' sería consecuencia, y ser peligroso no causa confiabilidad.",
+      "Memoriza el grupo de contraste: however, nevertheless, even so, yet, still."
+    ]
+  },
+  {
+    "id": "R58",
+    "section": "reading",
+    "level": "hard",
+    "part": "Reading",
+    "topic": "Actitud del autor",
+    "passage": "pony",
+    "paragraph": 3,
+    "prompt": "The author's attitude toward the reliability of the Pony Express can best be described as",
+    "options": [
+      {
+        "text": "impressed",
+        "note": ""
+      },
+      {
+        "text": "doubtful",
+        "note": "Usa 'remarkably reliable', que es positivo."
+      },
+      {
+        "text": "angry",
+        "note": "No hay tono negativo."
+      },
+      {
+        "text": "uninterested",
+        "note": "Destaca el dato a propósito."
+      }
+    ],
+    "answer": 0,
+    "why": "'**Remarkably** reliable' muestra que al autor le **impresiona** su confiabilidad.",
+    "trap": "Los adverbios (remarkably, surprisingly, unfortunately) revelan la actitud.",
+    "hint": "Busca un adverbio con opinión junto a 'reliable'. ¿Qué siente el autor?",
+    "teach": [
+      "Busca adverbios con opinión: 'the service was **remarkably** reliable; ... only one mail pouch is said to have been lost.'",
+      "'remarkably' muestra admiración: el autor está impresionado.",
+      "No hay duda, enojo ni desinterés en el texto.",
+      "Regla: los adverbios en -ly (remarkably, surprisingly, unfortunately) revelan la actitud del autor."
+    ]
+  },
+  {
+    "id": "R59",
+    "section": "reading",
+    "level": "hard",
+    "part": "Reading",
+    "topic": "Inferencia",
+    "passage": "pony",
+    "paragraph": 4,
+    "prompt": "It can be inferred from paragraph 4 that the Pony Express closed mainly because",
+    "options": [
+      {
+        "text": "too many riders were injured",
+        "note": "No lo menciona como causa."
+      },
+      {
+        "text": "the railroad reached California in 1861",
+        "note": "El texto habla del telégrafo."
+      },
+      {
+        "text": "it lost too many mail pouches",
+        "note": "Solo se perdió una."
+      },
+      {
+        "text": "the telegraph made its service unnecessary",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "El telégrafo se completó y **dos días después** anunció su cierre: la relación temporal muestra la causa.",
+    "trap": "Dos hechos muy cercanos en el tiempo suelen tener relación causa-efecto.",
+    "hint": "Mira las fechas del párrafo 4. ¿Qué pasó **dos días antes** de que cerrara?",
+    "teach": [
+      "p4 da la secuencia: 'In October 1861, the transcontinental telegraph line was completed... **Two days later**, the Pony Express announced that it would close.'",
+      "Dos hechos tan cercanos en el tiempo indican causa y efecto: el telégrafo enviaba mensajes en segundos, así que el Pony Express ya no era necesario.",
+      "Error común: 'lost too many mail pouches' contradice p3 (solo se perdió una).",
+      "Regla: 'X happened. Days later, Y happened' en el ITP casi siempre es causa-efecto."
+    ]
+  },
+  {
+    "id": "R60",
+    "section": "reading",
+    "level": "hard",
+    "part": "Reading",
+    "topic": "Paráfrasis",
+    "passage": "pony",
+    "paragraph": 4,
+    "prompt": "Which of the following best expresses the essential information in the last sentence of the passage?",
+    "options": [
+      {
+        "text": "The Pony Express operated for many years in the American West.",
+        "note": "Operó solo unos 18 meses."
+      },
+      {
+        "text": "Although it lasted a short time, the Pony Express is still very famous.",
+        "note": ""
+      },
+      {
+        "text": "The Pony Express was famous only during its eighteen months.",
+        "note": "Dice que sigue siendo famoso."
+      },
+      {
+        "text": "The American West has many symbols besides the Pony Express.",
+        "note": "Cambia el enfoque."
+      }
+    ],
+    "answer": 1,
+    "why": "'Only about eighteen months, **yet** it remains... famous' = duró poco, **pero** sigue siendo famoso.",
+    "trap": "yet = but. La paráfrasis correcta conserva ambas ideas y su relación.",
+    "hint": "La oración tiene dos ideas unidas por 'yet' (= but). La correcta debe conservar las dos y el contraste.",
+    "teach": [
+      "Oración original: 'It had operated for only about eighteen months, **yet** it remains one of the most famous symbols.'",
+      "Dos ideas con contraste: duró poco, PERO sigue siendo famoso. 'yet' = but.",
+      "La correcta usa 'Although' para mantener ese mismo contraste: 'Although it lasted a short time, ... is still very famous.'",
+      "Error común: 'operated for many years' cambia el dato. 'famous only during its eighteen months' cambia el sentido de 'remains'."
+    ]
+  },
+  {
+    "id": "R61",
+    "section": "reading",
+    "level": "hard",
+    "part": "Reading",
+    "topic": "Idea principal",
+    "passage": "wegener",
+    "prompt": "What is the passage mainly about?",
+    "options": [
+      {
+        "text": "Wegener's theory, the evidence for it, and how it was eventually accepted",
+        "note": ""
+      },
+      {
+        "text": "The life of Alfred Wegener in Greenland",
+        "note": "Solo se menciona su muerte."
+      },
+      {
+        "text": "Fossils found in Brazil and Africa",
+        "note": "Es evidencia, un detalle."
+      },
+      {
+        "text": "How mountains are formed",
+        "note": "No es el tema."
+      }
+    ],
+    "answer": 0,
+    "why": "Teoría (P1), evidencia (P2), rechazo (P3) y aceptación (P4).",
+    "trap": "La idea principal resume la historia completa de una idea.",
+    "hint": "Haz el mapa: la idea, la evidencia, el rechazo y la aceptación final. ¿Qué opción cubre todo?",
+    "teach": [
+      "Mapa: p1 la idea de Wegener, p2 la evidencia, p3 el rechazo, p4 cómo se aceptó después.",
+      "La correcta cubre: **theory, evidence, eventually accepted**.",
+      "Groenlandia, los fósiles de Brasil y las montañas son detalles de un párrafo.",
+      "Regla: una historia de una idea científica se resume como 'la idea + la evidencia + qué pasó con ella'."
+    ]
+  },
+  {
+    "id": "R62",
+    "section": "reading",
+    "level": "hard",
+    "part": "Reading",
+    "topic": "Vocabulario",
+    "passage": "wegener",
+    "paragraph": 1,
+    "prompt": "The word 'bold' in paragraph 1 is closest in meaning to",
+    "options": [
+      {
+        "text": "simple",
+        "note": "No transmite lo novedoso."
+      },
+      {
+        "text": "popular",
+        "note": "Fue rechazada."
+      },
+      {
+        "text": "daring",
+        "note": ""
+      },
+      {
+        "text": "ancient",
+        "note": "No tiene relación."
+      }
+    ],
+    "answer": 2,
+    "why": "Una idea que contradecía lo aceptado: **audaz**. bold = daring.",
+    "trap": "El contexto (la reacción de los expertos) confirma el sentido.",
+    "hint": "Proponer que los continentes se mueven cuando parecen fijos. ¿Es una idea tímida o arriesgada? El párrafo 3 te lo confirma.",
+    "teach": [
+      "Contexto: 'Wegener proposed a **bold** idea... the continents, which appear fixed in place, had once been joined together.'",
+      "Proponer que los continentes se mueven, cuando parecen fijos, es una idea arriesgada. p3 confirma: los expertos la rechazaron.",
+      "'daring' = atrevido, arriesgado. Encaja.",
+      "Error común: 'popular' es lo contrario: la idea fue rechazada."
+    ]
+  },
+  {
+    "id": "R63",
+    "section": "reading",
+    "level": "hard",
+    "part": "Reading",
+    "topic": "EXCEPT",
+    "passage": "wegener",
+    "paragraph": 2,
+    "prompt": "Wegener used all of the following as evidence EXCEPT",
+    "options": [
+      {
+        "text": "the shapes of coastlines",
+        "note": "Mencionado: 'like pieces of a puzzle'."
+      },
+      {
+        "text": "fossils found on separate continents",
+        "note": "Mencionado: Mesosaurus."
+      },
+      {
+        "text": "similar rock layers",
+        "note": "Mencionado."
+      },
+      {
+        "text": "measurements of continents moving today",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "El texto menciona costas, fósiles y rocas. **No menciona mediciones actuales**.",
+    "trap": "EXCEPT: First, Second, Third te dan la lista completa.",
+    "hint": "El párrafo 2 enumera con First, Second, Third. Esa es la lista completa: tacha.",
+    "teach": [
+      "EXCEPT con lista ordenada: p2 usa 'First', 'Second', 'Third'. Esa es la lista completa.",
+      "First = coastlines, Second = fossils, Third = rock layers. Tacha las tres.",
+      "'measurements of continents moving today' no está en la lista.",
+      "Truco: cuando el texto numera (First, Second, Third), ya tienes la lista completa para el EXCEPT."
+    ]
+  },
+  {
+    "id": "R64",
+    "section": "reading",
+    "level": "hard",
+    "part": "Reading",
+    "topic": "Propósito del autor",
+    "passage": "wegener",
+    "paragraph": 2,
+    "prompt": "Why does the author mention Mesosaurus?",
+    "options": [
+      {
+        "text": "To show that reptiles could swim across oceans",
+        "note": "Dice lo contrario."
+      },
+      {
+        "text": "To give an example of fossil evidence supporting Wegener's theory",
+        "note": ""
+      },
+      {
+        "text": "To explain why Wegener was rejected",
+        "note": "Esto es evidencia a favor."
+      },
+      {
+        "text": "To describe life in Brazil",
+        "note": "No es el propósito."
+      }
+    ],
+    "answer": 1,
+    "why": "'**For example**': ilustra la evidencia fósil. No pudo cruzar el Atlántico, así que los continentes estaban unidos.",
+    "trap": "for example = el autor da un ejemplo de la idea anterior.",
+    "hint": "Mira la frase antes de Mesosaurus y la expresión 'for example'. ¿De qué idea es ejemplo?",
+    "teach": [
+      "Lee la oración antes de Mesosaurus: 'Second, fossils of the same ancient plants and animals had been found on continents that are now separated.'",
+      "Luego: 'Mesosaurus, **for example**...'. 'for example' = es un ejemplo de la idea anterior: la evidencia de fósiles.",
+      "Error común: 'reptiles could swim across oceans' dice lo contrario: el texto dice que 'could not possibly have swum across'.",
+      "Regla: 'for example' después de una idea general = el autor da un ejemplo de ESA idea."
+    ]
+  },
+  {
+    "id": "R65",
+    "section": "reading",
+    "level": "hard",
+    "part": "Reading",
+    "topic": "Detalle",
+    "passage": "wegener",
+    "paragraph": 3,
+    "prompt": "According to paragraph 3, what was the main reason geologists rejected Wegener's theory?",
+    "options": [
+      {
+        "text": "He could not explain what moved the continents.",
+        "note": ""
+      },
+      {
+        "text": "His fossils were fake.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "He was not a scientist.",
+        "note": "Era científico."
+      },
+      {
+        "text": "The coastlines did not match.",
+        "note": "Sí coincidían."
+      }
+    ],
+    "answer": 0,
+    "why": "'The main objection was that he **could not explain what force** was strong enough.'",
+    "trap": "'The main objection' marca la respuesta exacta.",
+    "hint": "Busca una frase en el párrafo 3 que signifique 'main reason'.",
+    "teach": [
+      "Palabras clave: 'main reason' y 'rejected'. p3: '**The main objection** was that he could not explain what force was strong enough to move entire continents.'",
+      "'main objection' = main reason. La respuesta casi se copia: no podía explicar qué movía los continentes.",
+      "'fossils were fake' o 'not a scientist' no tienen base; el texto lo llama 'German scientist'.",
+      "Regla: busca en el texto la misma idea de la pregunta con otras palabras (main reason = main objection)."
+    ]
+  },
+  {
+    "id": "R66",
+    "section": "reading",
+    "level": "hard",
+    "part": "Reading",
+    "topic": "Vocabulario",
+    "passage": "wegener",
+    "paragraph": 3,
+    "prompt": "The word 'ridiculed' in paragraph 3 is closest in meaning to",
+    "options": [
+      {
+        "text": "supported",
+        "note": "Es lo contrario."
+      },
+      {
+        "text": "tested",
+        "note": "No transmite la burla."
+      },
+      {
+        "text": "made fun of",
+        "note": ""
+      },
+      {
+        "text": "ignored",
+        "note": "No es lo mismo."
+      }
+    ],
+    "answer": 2,
+    "why": "'Some **even** ridiculed it': algo peor que rechazar, **burlarse**.",
+    "trap": "even = intensifica: la palabra es más fuerte que la anterior (rejected).",
+    "hint": "Mira 'even' antes de la palabra. ¿Lo que hicieron fue más suave o más fuerte que 'rejected'?",
+    "teach": [
+      "Contexto: 'most geologists rejected Wegener's ideas... some **even** ridiculed it.'",
+      "'even' intensifica: algunos hicieron algo MÁS fuerte que rechazar. Burlarse es más fuerte que rechazar.",
+      "'made fun of' encaja. 'supported' es lo contrario.",
+      "Regla: 'even' anuncia una palabra más fuerte que la anterior."
+    ]
+  },
+  {
+    "id": "R67",
+    "section": "reading",
+    "level": "hard",
+    "part": "Reading",
+    "topic": "Referencia",
+    "passage": "wegener",
+    "paragraph": 4,
+    "prompt": "The word 'which' in the last sentence of the passage refers to",
+    "options": [
+      {
+        "text": "continental drift",
+        "note": "Pasó a formar parte de algo más grande."
+      },
+      {
+        "text": "plate tectonics",
+        "note": ""
+      },
+      {
+        "text": "the ocean floor",
+        "note": "No tiene sentido."
+      },
+      {
+        "text": "modern geology",
+        "note": "Es de lo que es la base."
+      }
+    ],
+    "answer": 1,
+    "why": "'A broader theory known as **plate tectonics**, which is now the foundation...'",
+    "trap": "', which' se refiere normalmente al sustantivo justo antes de la coma.",
+    "hint": "', which' se refiere normalmente al sustantivo justo antes de la coma.",
+    "teach": [
+      "Última oración: '...a broader theory known as **plate tectonics**, which is now the foundation of modern geology.'",
+      "', which' se refiere al sustantivo justo antes de la coma: plate tectonics.",
+      "Sustituye: 'plate tectonics is now the foundation of modern geology'. Tiene sentido.",
+      "Error común: 'modern geology' viene después de 'which', así que no puede ser el referente."
+    ]
+  },
+  {
+    "id": "R68",
+    "section": "reading",
+    "level": "hard",
+    "part": "Reading",
+    "topic": "Inferencia",
+    "passage": "wegener",
+    "paragraph": 4,
+    "prompt": "It can be inferred from the passage that Wegener",
+    "options": [
+      {
+        "text": "discovered seafloor spreading",
+        "note": "Fue descubierto en los años 50 y 60."
+      },
+      {
+        "text": "changed his theory before he died",
+        "note": "No lo dice."
+      },
+      {
+        "text": "explained the force that moves continents",
+        "note": "Esa era su gran falla."
+      },
+      {
+        "text": "never saw his theory become widely accepted",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "Murió en 1930, 'long before his ideas were accepted' en los 50 y 60.",
+    "trap": "Fechas + 'long before' = inferencia sobre lo que alguien vivió o no.",
+    "hint": "Compara dos fechas: cuándo murió Wegener y cuándo llegó la evidencia que faltaba.",
+    "teach": [
+      "Junta fechas: Wegener murió en 1930, 'long before his ideas were accepted'. La evidencia llegó en los 1950s y 1960s.",
+      "Si murió antes de que se aceptara, nunca vio su teoría aceptada.",
+      "Error común: 'discovered seafloor spreading' es falso, eso fue en los 50 y 60. 'explained the force' contradice p3.",
+      "Regla: fechas + 'long before' = inferencia sobre lo que alguien vivió o no alcanzó a ver."
+    ]
+  },
+  {
+    "id": "XR1",
+    "section": "reading",
+    "level": "exam",
+    "part": "Reading",
+    "topic": "Idea principal",
+    "passage": "dustbowl",
+    "prompt": "What does the passage mainly discuss?",
+    "options": [
+      {
+        "text": "The way farmers plowed up the native grasslands of the plains",
+        "note": "Es la causa (p2), no todo el texto."
+      },
+      {
+        "text": "The causes, effects, and eventual control of an environmental disaster",
+        "note": ""
+      },
+      {
+        "text": "Federal programs that paid farmers to adopt new methods",
+        "note": "Solo es la respuesta del gobierno (p4)."
+      },
+      {
+        "text": "The migration of families from the plains to the West",
+        "note": "Es una consecuencia del p3."
+      }
+    ],
+    "answer": 1,
+    "why": "El texto explica **qué fue, por qué pasó y cómo se resolvió** el Dust Bowl.",
+    "trap": "La idea principal cubre todos los párrafos; los distractores toman uno solo.",
+    "hint": "Resume cada párrafo en 3 palabras. ¿Qué opción cubre los cuatro?"
+  },
+  {
+    "id": "XR2",
+    "section": "reading",
+    "level": "exam",
+    "part": "Reading",
+    "topic": "Vocabulario",
+    "passage": "dustbowl",
+    "paragraph": 1,
+    "prompt": "The word \"trigger\" in paragraph 1 is closest in meaning to",
+    "options": [
+      {
+        "text": "result",
+        "note": "Es lo contrario: el trigger va ANTES del desastre."
+      },
+      {
+        "text": "sign",
+        "note": "La sequía no anunció el desastre: lo provocó."
+      },
+      {
+        "text": "cause",
+        "note": ""
+      },
+      {
+        "text": "aspect",
+        "note": "Encaja en la oración, pero no expresa que la sequía lo provocara."
+      }
+    ],
+    "answer": 2,
+    "why": "'Drought was the immediate trigger' = la sequía fue la **causa inmediata**; las raíces eran más antiguas.",
+    "trap": "Sustituye cada opción en la oración y lee el contraste (Although...).",
+    "hint": "La oración contrasta la causa inmediata con causas más antiguas."
+  },
+  {
+    "id": "XR3",
+    "section": "reading",
+    "level": "exam",
+    "part": "Reading",
+    "topic": "Vocabulario (frase)",
+    "passage": "dustbowl",
+    "paragraph": 1,
+    "prompt": "The phrase \"had its roots in\" in paragraph 1 is closest in meaning to",
+    "options": [
+      {
+        "text": "originated in",
+        "note": ""
+      },
+      {
+        "text": "was made worse by",
+        "note": "Tentador, pero 'roots' = origen, no algo que lo empeoró."
+      },
+      {
+        "text": "was predicted by",
+        "note": "Nadie predijo el desastre con esas decisiones."
+      },
+      {
+        "text": "was hidden by",
+        "note": "Que pasara desapercibido es otra idea (p2)."
+      }
+    ],
+    "answer": 0,
+    "why": "'Have its roots in' = **tener su origen en**.",
+    "trap": "Las metáforas (roots = raíces) suelen significar origen.",
+    "hint": "Raíces = el origen de algo."
+  },
+  {
+    "id": "XR4",
+    "section": "reading",
+    "level": "exam",
+    "part": "Reading",
+    "topic": "Detalle",
+    "passage": "dustbowl",
+    "paragraph": 2,
+    "prompt": "According to paragraph 2, why did farmers plow up the native grassland?",
+    "options": [
+      {
+        "text": "Unusually wet years had made the soil too moist for grass.",
+        "note": "Los años lluviosos atrajeron colonos; no dañaron el pasto."
+      },
+      {
+        "text": "Inexpensive land had attracted large numbers of settlers.",
+        "note": "Es verdad (p2), pero explica por qué llegaron, no por qué araron."
+      },
+      {
+        "text": "The prairie grasses no longer held moisture during dry periods.",
+        "note": "Lo contrario: el pasto retenía la humedad."
+      },
+      {
+        "text": "High wheat prices made planting wheat attractive.",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'Encouraged by high wheat prices' → **precios altos del trigo**.",
+    "trap": "Busca la palabra clave (plowed) y lee la oración completa.",
+    "hint": "Encuentra 'plowed' en el párrafo 2 y lee qué los animó."
+  },
+  {
+    "id": "XR5",
+    "section": "reading",
+    "level": "exam",
+    "part": "Reading",
+    "topic": "Referencia",
+    "passage": "dustbowl",
+    "paragraph": 2,
+    "prompt": "The phrase \"this vulnerability\" in paragraph 2 refers to",
+    "options": [
+      {
+        "text": "the farmers' dependence on high wheat prices",
+        "note": "Se menciona antes, pero no es la debilidad del suelo."
+      },
+      {
+        "text": "the lack of anything to hold the topsoil in place",
+        "note": ""
+      },
+      {
+        "text": "the region's tendency toward long droughts",
+        "note": "Mientras llovía no había sequía."
+      },
+      {
+        "text": "the removal of the prairie grasses",
+        "note": "Tentador: es la CAUSA de la vulnerabilidad, no la vulnerabilidad."
+      }
+    ],
+    "answer": 1,
+    "why": "La oración anterior: 'little remained to anchor the topsoil' → **el suelo sin sujeción**.",
+    "trap": "Las referencias apuntan casi siempre a la oración inmediatamente anterior.",
+    "hint": "Lee la oración justo antes de 'this vulnerability'."
+  },
+  {
+    "id": "XR6",
+    "section": "reading",
+    "level": "exam",
+    "part": "Reading",
+    "topic": "Inferencia",
+    "passage": "dustbowl",
+    "paragraph": 2,
+    "prompt": "It can be inferred from paragraph 2 that the years before 1931 were",
+    "options": [
+      {
+        "text": "wetter than was typical for the region",
+        "note": ""
+      },
+      {
+        "text": "a period when wheat prices began to fall",
+        "note": "Los precios eran altos."
+      },
+      {
+        "text": "a time when the grasslands were still unplowed",
+        "note": "Ya se araban millones de acres."
+      },
+      {
+        "text": "when dust storms first began to appear",
+        "note": "Las tormentas empezaron en 1931, cuando fallaron las lluvias."
+      }
+    ],
+    "answer": 0,
+    "why": "'Unusually wet years' y 'As long as the rains continued' → **más lluviosos de lo normal**.",
+    "trap": "Inferencia = algo que el texto implica claramente, no una suposición tuya.",
+    "hint": "Busca 'unusually wet' y 'the rains continued'."
+  },
+  {
+    "id": "XR7",
+    "section": "reading",
+    "level": "exam",
+    "part": "Reading",
+    "topic": "Vocabulario",
+    "passage": "dustbowl",
+    "paragraph": 3,
+    "prompt": "The word \"futile\" in paragraph 3 is closest in meaning to",
+    "options": [
+      {
+        "text": "desperate",
+        "note": "Trampa: encaja con la situación, pero futile = inútil."
+      },
+      {
+        "text": "determined",
+        "note": "Describe el esfuerzo, no el resultado."
+      },
+      {
+        "text": "temporary",
+        "note": "Plausible, pero no dice que fracasara."
+      },
+      {
+        "text": "unsuccessful",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "El polvo entraba igual: el intento fue **inútil**.",
+    "trap": "El distractor más peligroso es el que encaja con el tema pero no con la palabra.",
+    "hint": "¿Lograron mantener el polvo afuera?"
+  },
+  {
+    "id": "XR8",
+    "section": "reading",
+    "level": "exam",
+    "part": "Reading",
+    "topic": "Propósito",
+    "passage": "dustbowl",
+    "paragraph": 1,
+    "prompt": "Why does the author mention Chicago and New York in paragraph 1?",
+    "options": [
+      {
+        "text": "To contrast conditions in cities with those on the farms",
+        "note": "No hay contraste: es un ejemplo de distancia."
+      },
+      {
+        "text": "To identify where families moved after leaving their farms",
+        "note": "Se fueron al oeste, no al este."
+      },
+      {
+        "text": "To illustrate how far the dust storms reached",
+        "note": ""
+      },
+      {
+        "text": "To show that the drought affected the entire country",
+        "note": "Habla del polvo, no de la sequía."
+      }
+    ],
+    "answer": 2,
+    "why": "'As distant as Chicago and New York' = ejemplo de **qué tan lejos llegó el polvo**.",
+    "trap": "Pregunta de propósito: '¿para qué lo menciona?', no '¿qué dice?'.",
+    "hint": "¿Qué idea apoya mencionar ciudades tan lejanas?"
+  },
+  {
+    "id": "XR9",
+    "section": "reading",
+    "level": "exam",
+    "part": "Reading",
+    "topic": "EXCEPT",
+    "passage": "dustbowl",
+    "paragraph": 4,
+    "prompt": "Paragraph 4 mentions all of the following as measures used to restore the land EXCEPT",
+    "options": [
+      {
+        "text": "plowing along the natural contours of the land",
+        "note": "Sí se menciona."
+      },
+      {
+        "text": "leaving fields unplowed so the grass could grow back",
+        "note": ""
+      },
+      {
+        "text": "rotating crops",
+        "note": "Sí se menciona."
+      },
+      {
+        "text": "planting long rows of trees",
+        "note": "Sí se menciona."
+      }
+    ],
+    "answer": 1,
+    "why": "Dejar campos sin arar **no aparece**, aunque suena lógico. Las otras tres sí.",
+    "trap": "EXCEPT: tacha las que encuentres; la que queda es la respuesta.",
+    "hint": "Busca cada opción en el párrafo 4 y tacha las que aparecen."
+  },
+  {
+    "id": "XR10",
+    "section": "reading",
+    "level": "exam",
+    "part": "Reading",
+    "topic": "Organización",
+    "passage": "dustbowl",
+    "prompt": "Which of the following best describes the organization of the passage?",
+    "options": [
+      {
+        "text": "A disaster is described, its causes are explained, and the response to it is discussed.",
+        "note": ""
+      },
+      {
+        "text": "The causes of a disaster are listed in order of their importance.",
+        "note": "Solo el p2 trata causas, y no las ordena."
+      },
+      {
+        "text": "A disaster is described, and several explanations for it are compared.",
+        "note": "No compara explicaciones: da una."
+      },
+      {
+        "text": "The effects of a disaster on different states are compared.",
+        "note": "Los estados se mencionan, pero no se comparan."
+      }
+    ],
+    "answer": 0,
+    "why": "P1 problema, P2 causas, P3 consecuencias, P4 respuesta: **problema → causas → solución**.",
+    "trap": "Para organización, resume la función de cada párrafo.",
+    "hint": "¿Qué hace cada párrafo? Problema, causa, solución..."
+  },
+  {
+    "id": "XR11",
+    "section": "reading",
+    "level": "exam",
+    "part": "Reading",
+    "topic": "Idea principal",
+    "passage": "birdnav",
+    "prompt": "What is the passage mainly about?",
+    "options": [
+      {
+        "text": "The ways birds use the Sun and the stars to navigate",
+        "note": "Incompleta: deja fuera el magnetismo."
+      },
+      {
+        "text": "Experiments that changed the direction of caged birds",
+        "note": "Los experimentos son la evidencia, no el tema."
+      },
+      {
+        "text": "The reasons some birds migrate at night",
+        "note": "Detalle del p3."
+      },
+      {
+        "text": "The various mechanisms that help birds navigate during migration",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "Todo el texto trata de **cómo se orientan las aves** (Sol, estrellas, magnetismo).",
+    "trap": "Una opción demasiado específica (un párrafo) no es idea principal.",
+    "hint": "El último párrafo menciona 'several sources'. ¿Cuál es el tema de todo?"
+  },
+  {
+    "id": "XR12",
+    "section": "reading",
+    "level": "exam",
+    "part": "Reading",
+    "topic": "Vocabulario",
+    "passage": "birdnav",
+    "paragraph": 1,
+    "prompt": "The word \"feats\" in paragraph 1 is closest in meaning to",
+    "options": [
+      {
+        "text": "accomplishments",
+        "note": ""
+      },
+      {
+        "text": "journeys",
+        "note": "Trampa: encaja con migración, pero feats = logros."
+      },
+      {
+        "text": "skills",
+        "note": "Cercana, pero feat es el logro, no la habilidad."
+      },
+      {
+        "text": "patterns",
+        "note": "Encaja en la oración, pero no es el significado."
+      }
+    ],
+    "answer": 0,
+    "why": "'Feats of navigation' = **logros** de navegación.",
+    "trap": "Cuidado con la opción que encaja con el tema pero no con la palabra.",
+    "hint": "Feat = algo difícil que alguien logra."
+  },
+  {
+    "id": "XR13",
+    "section": "reading",
+    "level": "exam",
+    "part": "Reading",
+    "topic": "Vocabulario",
+    "passage": "birdnav",
+    "paragraph": 2,
+    "prompt": "The word \"restless\" in paragraph 2 is closest in meaning to",
+    "options": [
+      {
+        "text": "alert",
+        "note": "Encaja, pero alert = atento, no inquieto."
+      },
+      {
+        "text": "unable to stay still",
+        "note": ""
+      },
+      {
+        "text": "confused",
+        "note": "No se dice que estuvieran desorientados."
+      },
+      {
+        "text": "noisy",
+        "note": "Encaja con aves enjauladas, pero no es el significado."
+      }
+    ],
+    "answer": 1,
+    "why": "Restless = **inquieto**, no puede quedarse quieto (ganas de migrar).",
+    "trap": "Prefijos y sufijos ayudan: rest + less = sin descanso.",
+    "hint": "Divide la palabra: rest + less."
+  },
+  {
+    "id": "XR14",
+    "section": "reading",
+    "level": "exam",
+    "part": "Reading",
+    "topic": "Detalle",
+    "passage": "birdnav",
+    "paragraph": 2,
+    "prompt": "According to paragraph 2, what happened when mirrors were used?",
+    "options": [
+      {
+        "text": "The birds became confused and stopped orienting themselves.",
+        "note": "Siguieron orientándose, pero hacia otro lado."
+      },
+      {
+        "text": "The birds oriented themselves using the stars instead.",
+        "note": "Eso es otro experimento (p3)."
+      },
+      {
+        "text": "The birds changed the direction they faced.",
+        "note": ""
+      },
+      {
+        "text": "The birds kept facing their original migratory direction.",
+        "note": "Lo contrario: 'shifted their orientation accordingly'."
+      }
+    ],
+    "answer": 2,
+    "why": "'The birds shifted their orientation accordingly' = **cambiaron su dirección**.",
+    "trap": "Paráfrasis: shifted orientation = changed direction.",
+    "hint": "Busca 'mirrors' y lee la oración completa."
+  },
+  {
+    "id": "XR15",
+    "section": "reading",
+    "level": "exam",
+    "part": "Reading",
+    "topic": "Inferencia",
+    "passage": "birdnav",
+    "paragraph": 2,
+    "prompt": "It can be inferred from paragraph 2 that a bird using the Sun to navigate",
+    "options": [
+      {
+        "text": "must adjust for the time of day",
+        "note": ""
+      },
+      {
+        "text": "can navigate only around noon",
+        "note": "No se dice."
+      },
+      {
+        "text": "cannot also use the Earth's magnetic field",
+        "note": "Contradice p4: combinan fuentes."
+      },
+      {
+        "text": "needs to see the Sun itself, not a reflection",
+        "note": "Lo contrario: las aves siguieron el reflejo del espejo."
+      }
+    ],
+    "answer": 0,
+    "why": "El Sol se mueve, así que el ave necesita **sentido del tiempo**.",
+    "trap": "Las inferencias se apoyan en una frase concreta (internal sense of time).",
+    "hint": "Lee la última oración del párrafo 2."
+  },
+  {
+    "id": "XR16",
+    "section": "reading",
+    "level": "exam",
+    "part": "Reading",
+    "topic": "Referencia",
+    "passage": "birdnav",
+    "paragraph": 3,
+    "prompt": "The phrase \"that star\" in paragraph 3 refers to",
+    "options": [
+      {
+        "text": "the North Star",
+        "note": "Trampa: es la estrella real; aquí la referencia es otra."
+      },
+      {
+        "text": "the brightest star in the planetarium",
+        "note": "No se menciona el brillo."
+      },
+      {
+        "text": "a star near the North Star",
+        "note": "Los buntings normales usan esas estrellas; no es esta."
+      },
+      {
+        "text": "the star around which the artificial sky rotated",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'Rotated around a different star... used that star' → **la estrella del cielo artificial**.",
+    "trap": "La referencia está en la misma oración, justo antes.",
+    "hint": "Lee la oración completa: ¿alrededor de qué estrella giraba ese cielo?"
+  },
+  {
+    "id": "XR17",
+    "section": "reading",
+    "level": "exam",
+    "part": "Reading",
+    "topic": "Detalle / conclusión",
+    "passage": "birdnav",
+    "paragraph": 3,
+    "prompt": "What does the experiment with indigo buntings suggest?",
+    "options": [
+      {
+        "text": "Buntings inherit the ability to recognize the North Star.",
+        "note": "Lo contrario: 'not inherited but learned'."
+      },
+      {
+        "text": "Young birds learn which part of the sky to use as a reference.",
+        "note": ""
+      },
+      {
+        "text": "Buntings raised in a planetarium cannot migrate normally.",
+        "note": "No se dice."
+      },
+      {
+        "text": "The star compass becomes less reliable as birds grow older.",
+        "note": "No se dice; solo que se aprende de joven."
+      }
+    ],
+    "answer": 1,
+    "why": "'Not inherited but learned' → **se aprende** de jóvenes.",
+    "trap": "Busca expresiones de conclusión: suggests, shows, indicates.",
+    "hint": "Busca 'This finding suggests'."
+  },
+  {
+    "id": "XR18",
+    "section": "reading",
+    "level": "exam",
+    "part": "Reading",
+    "topic": "Vocabulario",
+    "passage": "birdnav",
+    "paragraph": 4,
+    "prompt": "The word \"overcast\" in paragraph 4 is closest in meaning to",
+    "options": [
+      {
+        "text": "cold",
+        "note": "No es el significado."
+      },
+      {
+        "text": "stormy",
+        "note": "Tentador: puede haber tormenta, pero overcast solo significa nublado."
+      },
+      {
+        "text": "cloudy",
+        "note": ""
+      },
+      {
+        "text": "moonless",
+        "note": "Trampa: explicaría la oscuridad, pero overcast = nublado."
+      }
+    ],
+    "answer": 2,
+    "why": "Overcast = **nublado**: no se ven Sol ni estrellas.",
+    "trap": "El contexto ayuda: 'neither the Sun nor the stars are visible'.",
+    "hint": "Lee lo que sigue: ¿por qué no se verían el Sol ni las estrellas?"
+  },
+  {
+    "id": "XR19",
+    "section": "reading",
+    "level": "exam",
+    "part": "Reading",
+    "topic": "Propósito",
+    "passage": "birdnav",
+    "paragraph": 4,
+    "prompt": "Why does the author mention overcast nights in paragraph 4?",
+    "options": [
+      {
+        "text": "To support the idea that birds have another way to find direction",
+        "note": ""
+      },
+      {
+        "text": "To explain why many birds prefer to migrate during the day",
+        "note": "No se dice."
+      },
+      {
+        "text": "To show that bad weather can confuse migrating birds",
+        "note": "Lo contrario: siguen volando bien."
+      },
+      {
+        "text": "To point out a weakness in the planetarium studies",
+        "note": "No conecta con el planetario."
+      }
+    ],
+    "answer": 0,
+    "why": "Si vuelan bien sin Sol ni estrellas, **debe haber otro sistema** (magnetismo).",
+    "trap": "Propósito = qué idea apoya el ejemplo.",
+    "hint": "¿Qué demuestra que vuelen bien cuando no ven nada?"
+  },
+  {
+    "id": "XR20",
+    "section": "reading",
+    "level": "exam",
+    "part": "Reading",
+    "topic": "Opinión del autor",
+    "passage": "birdnav",
+    "paragraph": 4,
+    "prompt": "Which of the following statements would the author most likely agree with?",
+    "options": [
+      {
+        "text": "The magnetic field is the most important guide for most birds.",
+        "note": "No se dice cuál es el más importante."
+      },
+      {
+        "text": "Scientists now understand how birds sense magnetism.",
+        "note": "Contradice 'still debate'."
+      },
+      {
+        "text": "Birds that migrate at night rely only on the stars.",
+        "note": "Contradice p4 (noches nubladas)."
+      },
+      {
+        "text": "Birds probably use different methods in different conditions.",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "Última oración: combinan fuentes y usan **la más confiable según las condiciones**.",
+    "trap": "Las opciones con only, never, fully suelen ser incorrectas.",
+    "hint": "Lee la última oración del texto."
+  }
+]

@@ -1,0 +1,4639 @@
+[
+  {
+    "id": "L1",
+    "section": "listening",
+    "level": "easy",
+    "part": "Part A",
+    "topic": "Rechazo amable",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Do you want to go to the movies tonight?"
+      },
+      {
+        "speaker": "M",
+        "text": "I wish I could, but I have a chemistry exam tomorrow morning."
+      }
+    ],
+    "prompt": "What does the man mean?",
+    "options": [
+      {
+        "text": "He will go to the movies with her.",
+        "note": "'I wish I could' significa que NO puede ir."
+      },
+      {
+        "text": "He needs to prepare for a test.",
+        "note": ""
+      },
+      {
+        "text": "He doesn't enjoy movies.",
+        "note": "Nunca dice que no le gusten; dice que no puede."
+      },
+      {
+        "text": "His exam was this morning.",
+        "note": "Dice 'tomorrow morning', no hoy."
+      }
+    ],
+    "answer": 1,
+    "why": "'I wish I could, but...' es un **rechazo amable**: le gustaría ir, pero tiene examen mañana, así que debe estudiar.",
+    "trap": "I wish I could = no puedo. Aparece mucho en Part A.",
+    "hint": "Una persona invita y la otra responde. Escucha si la respuesta es un 'sí' o un **rechazo amable**, y la razón que da.",
+    "teach": [
+      "Ella invita al cine. Él: 'I wish I could, **but** I have a chemistry exam tomorrow.'",
+      "'I wish I could' = me gustaría pero NO puedo. Es un rechazo amable. La razón: tiene examen, así que va a estudiar.",
+      "Error común: 'His exam was this morning' cambia 'tomorrow morning'. El examen cambia un detalle del tiempo para atraparte."
+    ]
+  },
+  {
+    "id": "L2",
+    "section": "listening",
+    "level": "easy",
+    "part": "Part A",
+    "topic": "Inferencia",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Have you finished the report for Professor Hall?"
+      },
+      {
+        "speaker": "W",
+        "text": "Not yet, but I'm almost done."
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "She hasn't started the report.",
+        "note": "'Not yet' solo indica que aún no termina; 'almost done' dice que ya casi."
+      },
+      {
+        "text": "She will finish the report soon.",
+        "note": ""
+      },
+      {
+        "text": "She finished it yesterday.",
+        "note": "Contradice 'Not yet'."
+      },
+      {
+        "text": "She doesn't want to write it.",
+        "note": "No expresa ninguna opinión negativa."
+      }
+    ],
+    "answer": 1,
+    "why": "'Almost done' = **casi terminado**. La idea es que lo termina pronto.",
+    "trap": "Las respuestas correctas suelen parafrasear (almost done = finish soon), no repetir palabras.",
+    "hint": "Escucha la respuesta completa: empieza con algo negativo pero luego viene un 'but'. Lo importante va después.",
+    "teach": [
+      "Él pregunta si terminó. Ella: 'Not yet, **but** I'm almost done.'",
+      "'almost done' = casi terminado, así que lo terminará pronto.",
+      "Error común: 'She hasn't started' toma solo el 'Not yet'. Escucha la respuesta completa, sobre todo lo que va después de 'but'."
+    ]
+  },
+  {
+    "id": "L3",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part A",
+    "topic": "Idiom de acuerdo",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "This soup is way too salty."
+      },
+      {
+        "speaker": "M",
+        "text": "You can say that again."
+      }
+    ],
+    "prompt": "What does the man mean?",
+    "options": [
+      {
+        "text": "He wants her to repeat what she said.",
+        "note": "Trampa literal: suena a 'repítelo', pero es una expresión idiomática."
+      },
+      {
+        "text": "He agrees that the soup is too salty.",
+        "note": ""
+      },
+      {
+        "text": "He didn't hear her.",
+        "note": "No hay nada que indique que no escuchó."
+      },
+      {
+        "text": "He thinks the soup needs more salt.",
+        "note": "Es lo contrario: está de acuerdo en que tiene demasiada."
+      }
+    ],
+    "answer": 1,
+    "why": "'You can say that again' es una expresión de **acuerdo total**: 'tienes toda la razón'.",
+    "trap": "Idioms de acuerdo frecuentes: You can say that again, Tell me about it, You said it, I'll say.",
+    "hint": "La segunda persona responde con una expresión fija. No la entiendas palabra por palabra: piensa si está **de acuerdo** o no.",
+    "teach": [
+      "Ella dice que la sopa está muy salada. Él: 'You can say that again.'",
+      "Es un idiom de **acuerdo total**: 'tienes toda la razón'. No le está pidiendo que lo repita.",
+      "Error común: 'He wants her to repeat' es la interpretación literal. En Part A, la opción literal de un idiom casi siempre es la trampa."
+    ]
+  },
+  {
+    "id": "L4",
+    "section": "listening",
+    "level": "easy",
+    "part": "Part A",
+    "topic": "Sugerencia",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "I can't find my keys anywhere."
+      },
+      {
+        "speaker": "W",
+        "text": "Have you looked in your jacket pocket?"
+      }
+    ],
+    "prompt": "What does the woman suggest?",
+    "options": [
+      {
+        "text": "Buying new keys",
+        "note": "Ella no menciona comprar nada."
+      },
+      {
+        "text": "Asking a friend for help",
+        "note": "No habla de amigos."
+      },
+      {
+        "text": "Checking his jacket",
+        "note": ""
+      },
+      {
+        "text": "Looking under the table",
+        "note": "Nunca menciona la mesa."
+      }
+    ],
+    "answer": 2,
+    "why": "Una pregunta como 'Have you looked in...?' funciona como **sugerencia**: revisa tu chaqueta.",
+    "trap": "Preguntas con 'Have you tried...?', 'Why don't you...?', 'How about...?' son sugerencias.",
+    "hint": "La mujer responde con una pregunta. En Part A, una pregunta como respuesta casi siempre es una **sugerencia**.",
+    "teach": [
+      "Él no encuentra sus llaves. Ella: 'Have you looked in your jacket pocket?'",
+      "Una pregunta como respuesta = **sugerencia**: revisa tu chaqueta.",
+      "Paráfrasis: 'looked in your jacket pocket' = 'Checking his jacket'. La correcta dice lo mismo con otras palabras."
+    ]
+  },
+  {
+    "id": "L5",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part A",
+    "topic": "Idiom de sorpresa",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Did you hear? Professor Smith canceled today's class."
+      },
+      {
+        "speaker": "M",
+        "text": "Really? That's news to me."
+      }
+    ],
+    "prompt": "What does the man mean?",
+    "options": [
+      {
+        "text": "He read about it in the news.",
+        "note": "Trampa de palabra: 'news' aquí no es el noticiero."
+      },
+      {
+        "text": "He didn't know the class was canceled.",
+        "note": ""
+      },
+      {
+        "text": "He already knew about it.",
+        "note": "Es lo contrario de lo que dice."
+      },
+      {
+        "text": "He will call Professor Smith.",
+        "note": "No lo menciona."
+      }
+    ],
+    "answer": 1,
+    "why": "'That's news to me' = **no lo sabía**, me entero ahora.",
+    "trap": "Si una opción repite una palabra exacta del audio (news), sospecha.",
+    "hint": "Escucha la reacción del hombre. ¿Ya sabía la noticia o se entera en ese momento?",
+    "teach": [
+      "Ella da una noticia. Él: 'Really? That's news to me.'",
+      "'That's news to me' = no lo sabía, me entero ahora.",
+      "Error común: 'He read about it in the news' repite la palabra 'news'. Si una opción repite una palabra exacta del audio, sospecha."
+    ]
+  },
+  {
+    "id": "L6",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part A",
+    "topic": "Inferencia",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Should I take the bus to the art museum?"
+      },
+      {
+        "speaker": "W",
+        "text": "Why bother? It's only two blocks from here."
+      }
+    ],
+    "prompt": "What does the woman imply?",
+    "options": [
+      {
+        "text": "The bus is faster.",
+        "note": "Ella no compara velocidades."
+      },
+      {
+        "text": "The museum is closed.",
+        "note": "No dice nada del horario."
+      },
+      {
+        "text": "She will drive him there.",
+        "note": "No ofrece llevarlo."
+      },
+      {
+        "text": "The man should walk.",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'Why bother?' = **no vale la pena**. Si está a dos cuadras, la implicación es que puede ir caminando.",
+    "trap": "'Imply' = la respuesta no se dice directamente; debes deducirla.",
+    "hint": "La mujer responde 'Why bother?' y da un dato de distancia. ¿Qué está sugiriendo realmente?",
+    "teach": [
+      "Él pregunta si tomar el autobús. Ella: 'Why bother? It's only two blocks from here.'",
+      "'Why bother?' = no vale la pena. Si está a dos cuadras, puede **caminar**.",
+      "La respuesta no se dice directo: la deduces del dato (two blocks). Eso es 'imply'."
+    ]
+  },
+  {
+    "id": "L7",
+    "section": "listening",
+    "level": "easy",
+    "part": "Part A",
+    "topic": "Contraste con but",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "How was the new restaurant?"
+      },
+      {
+        "speaker": "M",
+        "text": "The food was excellent, but I won't be going back. The waiters ignored us for almost an hour."
+      }
+    ],
+    "prompt": "What does the man mean?",
+    "options": [
+      {
+        "text": "He didn't like the service.",
+        "note": ""
+      },
+      {
+        "text": "The food was bad.",
+        "note": "Dijo que la comida fue 'excellent'."
+      },
+      {
+        "text": "He will return soon.",
+        "note": "Dijo 'I won't be going back'."
+      },
+      {
+        "text": "The restaurant was empty.",
+        "note": "No lo menciona."
+      }
+    ],
+    "answer": 0,
+    "why": "Lo importante viene **después de 'but'**: los meseros los ignoraron, así que el problema fue el servicio.",
+    "trap": "En Part A, la información clave suele estar después de but, however o actually.",
+    "hint": "El hombre dice algo positivo y luego algo negativo. Pon atención a lo que viene **después de 'but'**.",
+    "teach": [
+      "Él: 'The food was excellent, **but** I won't be going back. The waiters ignored us for almost an hour.'",
+      "Lo importante va después de 'but': no regresará porque los meseros los ignoraron. Problema = **el servicio**.",
+      "Error común: 'The food was bad' contradice 'excellent'. Separa lo positivo de lo negativo."
+    ]
+  },
+  {
+    "id": "L8",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part A",
+    "topic": "Condicional",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Could I borrow your notes from yesterday's lecture?"
+      },
+      {
+        "speaker": "W",
+        "text": "I would if I could. I missed it too."
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "She will lend him her notes.",
+        "note": "'I would if I could' significa que no puede."
+      },
+      {
+        "text": "She doesn't want to help him.",
+        "note": "Sí quiere ('I would'), pero no puede."
+      },
+      {
+        "text": "She doesn't have notes because she was absent.",
+        "note": ""
+      },
+      {
+        "text": "The lecture was canceled.",
+        "note": "Ella faltó; la clase sí ocurrió."
+      }
+    ],
+    "answer": 2,
+    "why": "'I missed it too' = **ella también faltó**, por eso no tiene apuntes.",
+    "trap": "I would if I could / I wish I could = negativa por imposibilidad, no por falta de ganas.",
+    "hint": "Él pide algo. Escucha si ella puede ayudar y **por qué**.",
+    "teach": [
+      "Él pide los apuntes. Ella: 'I would if I could. I missed it too.'",
+      "'I would if I could' = quiero, pero no puedo. 'I missed it too' = ella también faltó, así que no tiene apuntes.",
+      "Error común: 'She doesn't want to help' es falso: sí quiere, pero no puede. No confundas 'no puede' con 'no quiere'."
+    ]
+  },
+  {
+    "id": "L9",
+    "section": "listening",
+    "level": "easy",
+    "part": "Part A",
+    "topic": "Petición",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "I'm heading to the library. Do you need anything?"
+      },
+      {
+        "speaker": "M",
+        "text": "Now that you mention it, could you return this book for me?"
+      }
+    ],
+    "prompt": "What does the man want the woman to do?",
+    "options": [
+      {
+        "text": "Buy him a book",
+        "note": "'Return' es devolver, no comprar."
+      },
+      {
+        "text": "Take a book back to the library",
+        "note": ""
+      },
+      {
+        "text": "Study with him",
+        "note": "No lo pide."
+      },
+      {
+        "text": "Mention his name to the librarian",
+        "note": "Trampa: repite 'mention' del audio."
+      }
+    ],
+    "answer": 1,
+    "why": "'Return this book' = **devolver el libro** a la biblioteca.",
+    "trap": "return = devolver; take back = devolver. Es una paráfrasis típica.",
+    "hint": "Ella ofrece ayuda. Escucha qué le pide él exactamente; probablemente lo diga con otras palabras en las opciones.",
+    "teach": [
+      "Ella va a la biblioteca. Él: 'could you **return** this book for me?'",
+      "return = devolver = take back. Quiere que devuelva el libro.",
+      "Error común: 'Mention his name' usa 'mention' del audio ('Now that you mention it'), pero con otro sentido."
+    ]
+  },
+  {
+    "id": "L10",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part A",
+    "topic": "Idiom",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Are you going to Mark's party on Saturday?"
+      },
+      {
+        "speaker": "W",
+        "text": "I wouldn't miss it for the world."
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "She will definitely go.",
+        "note": ""
+      },
+      {
+        "text": "She will miss the party.",
+        "note": "Trampa: escuchas 'miss' pero la frase es negativa: no se la perdería."
+      },
+      {
+        "text": "She is traveling around the world.",
+        "note": "Trampa: repite 'world'."
+      },
+      {
+        "text": "She doesn't know Mark.",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 0,
+    "why": "'I wouldn't miss it for the world' = **no me lo perdería por nada**. Irá seguro.",
+    "trap": "Cuando una opción repite palabras del audio (miss, world), casi siempre es incorrecta.",
+    "hint": "La respuesta es una expresión idiomática con 'miss'. Cuidado: la opción que repite 'miss' o 'world' es sospechosa.",
+    "teach": [
+      "Él pregunta si irá a la fiesta. Ella: 'I wouldn't miss it for the world.'",
+      "= no me la perdería por nada del mundo. Irá **seguro**.",
+      "Error común: 'She will miss the party' y 'traveling around the world' repiten 'miss' y 'world'. Dos trampas del mismo tipo."
+    ]
+  },
+  {
+    "id": "L11",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part B",
+    "topic": "Problema principal",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Hi, Mr. Lopez. I want to take the biology lab this semester, but the online system says the class is full."
+      },
+      {
+        "speaker": "M",
+        "text": "Yes, that lab fills up quickly. But there is a waiting list. If a student drops the class in the first week, the next person on the list gets the place."
+      },
+      {
+        "speaker": "W",
+        "text": "How many people are on the list now?"
+      },
+      {
+        "speaker": "M",
+        "text": "Three. You would be number four."
+      },
+      {
+        "speaker": "W",
+        "text": "Hmm. Is there any other option?"
+      },
+      {
+        "speaker": "M",
+        "text": "There's a new evening section on Thursdays. It just opened, so it still has space."
+      },
+      {
+        "speaker": "W",
+        "text": "Thursdays work for me. My job ends at five."
+      },
+      {
+        "speaker": "M",
+        "text": "Great. The lab starts at six thirty, so you'll have time. I can register you right now."
+      }
+    ],
+    "prompt": "What is the woman's problem?",
+    "options": [
+      {
+        "text": "She can't find the biology building.",
+        "note": "No habla de ubicación."
+      },
+      {
+        "text": "The lab she wants is full.",
+        "note": ""
+      },
+      {
+        "text": "She failed her biology class.",
+        "note": "No menciona calificaciones."
+      },
+      {
+        "text": "She has to work on Thursdays.",
+        "note": "Dice que los jueves SÍ le funcionan."
+      }
+    ],
+    "answer": 1,
+    "why": "Al inicio dice: 'the online system says the class is full'. El **problema** casi siempre aparece en las primeras líneas.",
+    "trap": "Pregunta de 'problem' o 'main topic': concéntrate en el principio de la conversación.",
+    "hint": "Pregunta por el **problema**: casi siempre se dice en las primeras líneas de la conversación.",
+    "teach": [
+      "Al inicio ella dice: 'the online system says the class is **full**.'",
+      "Ese es el problema: el laboratorio está lleno.",
+      "Regla: en Part B, el problema o el tema casi siempre se dice en las primeras 1 o 2 líneas."
+    ]
+  },
+  {
+    "id": "L12",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part B",
+    "topic": "Detalle",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Hi, Mr. Lopez. I want to take the biology lab this semester, but the online system says the class is full."
+      },
+      {
+        "speaker": "M",
+        "text": "Yes, that lab fills up quickly. But there is a waiting list. If a student drops the class in the first week, the next person on the list gets the place."
+      },
+      {
+        "speaker": "W",
+        "text": "How many people are on the list now?"
+      },
+      {
+        "speaker": "M",
+        "text": "Three. You would be number four."
+      },
+      {
+        "speaker": "W",
+        "text": "Hmm. Is there any other option?"
+      },
+      {
+        "speaker": "M",
+        "text": "There's a new evening section on Thursdays. It just opened, so it still has space."
+      },
+      {
+        "speaker": "W",
+        "text": "Thursdays work for me. My job ends at five."
+      },
+      {
+        "speaker": "M",
+        "text": "Great. The lab starts at six thirty, so you'll have time. I can register you right now."
+      }
+    ],
+    "prompt": "According to the advisor, what happens if a student drops the class?",
+    "options": [
+      {
+        "text": "The class is canceled.",
+        "note": "No se dice."
+      },
+      {
+        "text": "The woman becomes number three.",
+        "note": "Ella sería la número cuatro; el número no cambia por eso."
+      },
+      {
+        "text": "The lab moves to Thursday.",
+        "note": "La sección del jueves es otra, nueva."
+      },
+      {
+        "text": "The next student on the waiting list gets the place.",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "El asesor dice: 'the next person on the list gets the place'.",
+    "trap": "'According to' = respuesta literal (parafraseada) del audio. No infieras.",
+    "hint": "Pregunta 'According to the advisor': la respuesta es lo que él dice, casi literal. Escucha la parte de la lista de espera.",
+    "teach": [
+      "El asesor dice: 'If a student drops the class..., **the next person on the list gets the place**.'",
+      "La correcta repite casi igual esa idea.",
+      "Error común: 'The woman becomes number three' mezcla números del audio (three, four). 'According to' = respuesta literal, no inventes."
+    ]
+  },
+  {
+    "id": "L13",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part B",
+    "topic": "Qué hará después",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Hi, Mr. Lopez. I want to take the biology lab this semester, but the online system says the class is full."
+      },
+      {
+        "speaker": "M",
+        "text": "Yes, that lab fills up quickly. But there is a waiting list. If a student drops the class in the first week, the next person on the list gets the place."
+      },
+      {
+        "speaker": "W",
+        "text": "How many people are on the list now?"
+      },
+      {
+        "speaker": "M",
+        "text": "Three. You would be number four."
+      },
+      {
+        "speaker": "W",
+        "text": "Hmm. Is there any other option?"
+      },
+      {
+        "speaker": "M",
+        "text": "There's a new evening section on Thursdays. It just opened, so it still has space."
+      },
+      {
+        "speaker": "W",
+        "text": "Thursdays work for me. My job ends at five."
+      },
+      {
+        "speaker": "M",
+        "text": "Great. The lab starts at six thirty, so you'll have time. I can register you right now."
+      }
+    ],
+    "prompt": "What will the woman probably do next?",
+    "options": [
+      {
+        "text": "Wait for someone to drop the class",
+        "note": "Hay tres personas antes que ella; acepta otra opción."
+      },
+      {
+        "text": "Change her work schedule",
+        "note": "Su trabajo termina a las 5 y el lab empieza a las 6:30; no necesita cambiarlo."
+      },
+      {
+        "text": "Register for the Thursday evening lab",
+        "note": ""
+      },
+      {
+        "text": "Take biology next year",
+        "note": "No lo menciona."
+      }
+    ],
+    "answer": 2,
+    "why": "Dice 'Thursdays work for me' y el asesor ofrece 'I can register you right now'. Lo más probable es que se **inscriba en la sección del jueves**.",
+    "trap": "Preguntas de 'do next': la respuesta está en las últimas líneas.",
+    "hint": "Pregunta qué hará después: escucha con atención las **últimas líneas**.",
+    "teach": [
+      "Al final: ella dice 'Thursdays work for me' y él: 'I can register you right now.'",
+      "Lo más probable es que se inscriba en la sección del jueves en la noche.",
+      "Error común: 'Wait for someone to drop' era la primera opción, pero la abandonó. Regla: lo que hará la persona está en las últimas líneas."
+    ]
+  },
+  {
+    "id": "L14",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part C",
+    "topic": "Idea principal",
+    "lines": [
+      {
+        "speaker": "P",
+        "text": "Today we're going to talk about how honeybees communicate. When a worker bee finds a good group of flowers, she returns to the hive and performs a special movement called the waggle dance. The direction of the dance tells the other bees which way to fly, using the sun as a reference. The length of the dance shows how far away the flowers are. A longer dance means a longer distance. Amazingly, the other bees can find the flowers without ever seeing them first."
+      }
+    ],
+    "prompt": "What is the talk mainly about?",
+    "options": [
+      {
+        "text": "How bees make honey",
+        "note": "Nunca habla de miel."
+      },
+      {
+        "text": "How bees tell other bees where food is",
+        "note": ""
+      },
+      {
+        "text": "Why bees are in danger",
+        "note": "No menciona peligros."
+      },
+      {
+        "text": "How flowers grow",
+        "note": "Las flores solo son el destino."
+      }
+    ],
+    "answer": 1,
+    "why": "Desde la primera frase: 'how honeybees communicate'. Todo explica cómo el baile indica **dónde están las flores**.",
+    "trap": "La primera oración de una charla (Part C) casi siempre anuncia el tema.",
+    "hint": "Pregunta por el tema de la charla: el profesor lo anuncia en la **primera oración**.",
+    "teach": [
+      "Primera oración: 'Today we're going to talk about **how honeybees communicate**.'",
+      "Todo lo demás explica cómo el baile dice dónde están las flores (la comida).",
+      "Error común: 'How bees make honey' suena relacionado, pero no se menciona. El tema siempre se anuncia al principio."
+    ]
+  },
+  {
+    "id": "L15",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part C",
+    "topic": "Detalle",
+    "lines": [
+      {
+        "speaker": "P",
+        "text": "Today we're going to talk about how honeybees communicate. When a worker bee finds a good group of flowers, she returns to the hive and performs a special movement called the waggle dance. The direction of the dance tells the other bees which way to fly, using the sun as a reference. The length of the dance shows how far away the flowers are. A longer dance means a longer distance. Amazingly, the other bees can find the flowers without ever seeing them first."
+      }
+    ],
+    "prompt": "According to the professor, what does the length of the dance show?",
+    "options": [
+      {
+        "text": "How far away the flowers are",
+        "note": ""
+      },
+      {
+        "text": "Which direction to fly",
+        "note": "Eso lo indica la dirección del baile, no su duración."
+      },
+      {
+        "text": "How many flowers there are",
+        "note": "No se dice."
+      },
+      {
+        "text": "What time of day it is",
+        "note": "El sol es la referencia de dirección, no de hora."
+      }
+    ],
+    "answer": 0,
+    "why": "'The length of the dance shows how far away the flowers are. A longer dance means a longer distance.'",
+    "trap": "Dos datos parecidos en el audio (dirección vs. duración) = el examen preguntará por uno y pondrá el otro como trampa.",
+    "hint": "El baile tiene dos características y cada una significa algo distinto. Separa **dirección** de **duración**.",
+    "teach": [
+      "El profesor da dos datos: 'The **direction** of the dance tells... which way to fly' y 'The **length** of the dance shows how far away the flowers are.'",
+      "Length = duración = distancia.",
+      "Error común: 'Which direction to fly' es el OTRO dato. Cuando el audio da dos datos parecidos, el examen pregunta uno y pone el otro como trampa."
+    ]
+  },
+  {
+    "id": "L16",
+    "section": "listening",
+    "level": "easy",
+    "part": "Part A",
+    "topic": "Expresión común",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "I'm going to the store. Do you want anything?"
+      },
+      {
+        "speaker": "M",
+        "text": "No thanks, I'm all set."
+      }
+    ],
+    "prompt": "What does the man mean?",
+    "options": [
+      {
+        "text": "He wants to go to the store with her.",
+        "note": "No pide acompañarla."
+      },
+      {
+        "text": "He needs to set the table.",
+        "note": "Trampa: repite 'set' de forma literal."
+      },
+      {
+        "text": "He doesn't need anything.",
+        "note": ""
+      },
+      {
+        "text": "He is ready to leave.",
+        "note": "'all set' aquí responde a 'Do you want anything?'."
+      }
+    ],
+    "answer": 2,
+    "why": "'I'm all set' = **ya tengo todo / no necesito nada**.",
+    "trap": "all set = listo, no necesito nada.",
+    "hint": "'I'm all set' es una expresión fija. Piensa en la pregunta que la mujer hizo: ¿quiere algo o no?",
+    "teach": [
+      "Ella pregunta si quiere algo. Él: 'No thanks, I'm all set.'",
+      "'all set' = listo, no necesito nada.",
+      "Error común: 'set the table' usa la palabra 'set' con otro sentido."
+    ]
+  },
+  {
+    "id": "L17",
+    "section": "listening",
+    "level": "easy",
+    "part": "Part A",
+    "topic": "Comparación",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Did you like the movie?"
+      },
+      {
+        "speaker": "W",
+        "text": "It was better than I expected."
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "She enjoyed the movie more than she thought she would.",
+        "note": ""
+      },
+      {
+        "text": "She didn't like the movie.",
+        "note": "Dice que fue mejor de lo que esperaba."
+      },
+      {
+        "text": "She expected the movie to be excellent.",
+        "note": "Es al revés: esperaba menos."
+      },
+      {
+        "text": "She hasn't seen the movie yet.",
+        "note": "Ya la vio."
+      }
+    ],
+    "answer": 0,
+    "why": "'Better than I expected' = **le gustó más de lo que pensaba**.",
+    "trap": "better / worse than I expected: compara la expectativa con el resultado.",
+    "hint": "Escucha la comparación: '___ than I expected'. ¿El resultado fue mejor o peor de lo que esperaba?",
+    "teach": [
+      "Él pregunta si le gustó. Ella: 'It was **better than I expected**.'",
+      "Esperaba poco, pero le gustó más de lo que pensaba.",
+      "Error común: 'She expected it to be excellent' invierte la idea. Compara la expectativa con el resultado."
+    ]
+  },
+  {
+    "id": "L18",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part A",
+    "topic": "Sugerencia implícita",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "I can't believe how much this book cost."
+      },
+      {
+        "speaker": "M",
+        "text": "Why didn't you borrow it from the library?"
+      }
+    ],
+    "prompt": "What does the man imply?",
+    "options": [
+      {
+        "text": "The library is closed.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "The book was cheap.",
+        "note": "Ella dice que fue caro."
+      },
+      {
+        "text": "She should sell the book.",
+        "note": "No lo sugiere."
+      },
+      {
+        "text": "She could have gotten the book for free.",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'Why didn't you borrow it...?' implica que **pudo conseguirlo gratis** en la biblioteca.",
+    "trap": "Why didn't you...? = crítica o sugerencia sobre el pasado.",
+    "hint": "Él responde con 'Why didn't you...?'. Eso critica o sugiere algo sobre el pasado. ¿Qué pudo haber hecho ella?",
+    "teach": [
+      "Ella se queja del precio. Él: 'Why didn't you borrow it from the library?'",
+      "'Why didn't you...?' sugiere algo sobre el pasado: en la biblioteca era **gratis**.",
+      "La respuesta se deduce: pedir prestado en la biblioteca = no pagar."
+    ]
+  },
+  {
+    "id": "L19",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part A",
+    "topic": "Idiom",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Are you coming to the meeting this afternoon?"
+      },
+      {
+        "speaker": "W",
+        "text": "I'm afraid I'm tied up all afternoon."
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "She is afraid of the meeting.",
+        "note": "'I'm afraid' aquí es una forma amable de dar una mala noticia."
+      },
+      {
+        "text": "She is too busy to attend.",
+        "note": ""
+      },
+      {
+        "text": "She will arrive late.",
+        "note": "No dice eso."
+      },
+      {
+        "text": "She has to tie something.",
+        "note": "Trampa literal: 'tied up' = ocupada."
+      }
+    ],
+    "answer": 1,
+    "why": "'Tied up' = **muy ocupado**. 'I'm afraid' = lo siento, lamentablemente.",
+    "trap": "I'm afraid... = lo siento, no tiene que ver con miedo.",
+    "hint": "'I'm afraid' en una respuesta no significa miedo. Escucha la expresión después: 'tied up'.",
+    "teach": [
+      "Ella: 'I'm afraid I'm **tied up** all afternoon.'",
+      "'I'm afraid' = lo siento. 'tied up' = muy ocupado. No puede ir.",
+      "Error común: 'afraid of the meeting' y 'tie something' son interpretaciones literales."
+    ]
+  },
+  {
+    "id": "L20",
+    "section": "listening",
+    "level": "easy",
+    "part": "Part A",
+    "topic": "Ofrecimiento",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "This math homework is impossible."
+      },
+      {
+        "speaker": "M",
+        "text": "Let me take a look. Maybe I can help."
+      }
+    ],
+    "prompt": "What does the man offer to do?",
+    "options": [
+      {
+        "text": "Do the homework for her",
+        "note": "Ofrece ayudar, no hacerla por ella."
+      },
+      {
+        "text": "Take a math class",
+        "note": "No lo menciona."
+      },
+      {
+        "text": "Look at the problems with her",
+        "note": ""
+      },
+      {
+        "text": "Find her a tutor",
+        "note": "No lo menciona."
+      }
+    ],
+    "answer": 2,
+    "why": "'Let me take a look' = **déjame ver**, ofrece revisar y ayudar.",
+    "trap": "Let me... = ofrecimiento.",
+    "hint": "Escucha 'Let me...': es una fórmula de **ofrecimiento**. ¿Qué ofrece hacer exactamente?",
+    "teach": [
+      "Él: '**Let me** take a look. Maybe I can help.'",
+      "'Let me' = ofrecimiento. Ofrece revisar los problemas con ella.",
+      "Error común: 'Do the homework for her' exagera. Él solo ofrece mirar y quizá ayudar."
+    ]
+  },
+  {
+    "id": "L21",
+    "section": "listening",
+    "level": "easy",
+    "part": "Part A",
+    "topic": "Rechazo",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "How about going for a run this afternoon?"
+      },
+      {
+        "speaker": "W",
+        "text": "I'd rather not. It's way too hot."
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "She doesn't want to run today.",
+        "note": ""
+      },
+      {
+        "text": "She prefers to run in the afternoon.",
+        "note": "Trampa: 'I'd rather' sugiere preferencia, pero aquí es 'I'd rather not'."
+      },
+      {
+        "text": "She likes hot weather.",
+        "note": "Dice que hace demasiado calor."
+      },
+      {
+        "text": "She will run later.",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 0,
+    "why": "'I'd rather not' = **prefiero no hacerlo**.",
+    "trap": "I'd rather not = no, gracias.",
+    "hint": "Escucha 'I'd rather not'. ¿Acepta o rechaza la invitación?",
+    "teach": [
+      "Él la invita a correr. Ella: 'I'd rather not. It's way too hot.'",
+      "'I'd rather not' = prefiero no. Rechaza hoy por el calor.",
+      "Error común: 'She prefers to run in the afternoon' confunde 'rather' (preferir) con aceptar."
+    ]
+  },
+  {
+    "id": "L22",
+    "section": "listening",
+    "level": "easy",
+    "part": "Part A",
+    "topic": "Idiom",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "How did the chemistry exam go?"
+      },
+      {
+        "speaker": "W",
+        "text": "It was a piece of cake."
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "She ate cake after the exam.",
+        "note": "Trampa literal."
+      },
+      {
+        "text": "The exam was very difficult.",
+        "note": "Es lo contrario."
+      },
+      {
+        "text": "She didn't take the exam.",
+        "note": "Sí lo presentó."
+      },
+      {
+        "text": "The exam was easy.",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'A piece of cake' = **muy fácil**.",
+    "trap": "Idioms de facilidad: a piece of cake, a breeze, no sweat.",
+    "hint": "Ella usa un idiom con comida para hablar de un examen. No es literal: ¿fue fácil o difícil?",
+    "teach": [
+      "Ella: 'It was a piece of cake.'",
+      "Idiom: muy fácil.",
+      "Error común: 'She ate cake' es literal. Los idioms de Part A casi nunca significan lo literal."
+    ]
+  },
+  {
+    "id": "L23",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part A",
+    "topic": "Consejo",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "I think I'm going to quit the chess club."
+      },
+      {
+        "speaker": "W",
+        "text": "Don't give up so easily."
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "The man should join a different club.",
+        "note": "No lo sugiere."
+      },
+      {
+        "text": "The man should continue in the club.",
+        "note": ""
+      },
+      {
+        "text": "Chess is an easy game.",
+        "note": "Trampa: repite 'easily'."
+      },
+      {
+        "text": "She will quit the club too.",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 1,
+    "why": "'Don't give up' = **no te rindas**: quiere que siga.",
+    "trap": "give up = rendirse, dejar de intentar.",
+    "hint": "Él quiere dejar algo. Escucha el consejo de ella: 'give up' = rendirse.",
+    "teach": [
+      "Él quiere dejar el club. Ella: 'Don't give up so easily.'",
+      "'give up' = rendirse. Ella le aconseja **seguir**.",
+      "La correcta lo dice con otras palabras: 'should continue in the club'."
+    ]
+  },
+  {
+    "id": "L24",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part A",
+    "topic": "Inferencia",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Did you get the job?"
+      },
+      {
+        "speaker": "M",
+        "text": "They said they'd let me know next week."
+      }
+    ],
+    "prompt": "What does the man mean?",
+    "options": [
+      {
+        "text": "He got the job.",
+        "note": "Todavía no sabe."
+      },
+      {
+        "text": "He didn't get the job.",
+        "note": "Todavía no sabe."
+      },
+      {
+        "text": "He doesn't know the result yet.",
+        "note": ""
+      },
+      {
+        "text": "He will start working next week.",
+        "note": "Next week le darán la respuesta, no empezará."
+      }
+    ],
+    "answer": 2,
+    "why": "'They'd let me know next week' = **le avisarán** la próxima semana. Aún no sabe.",
+    "trap": "let someone know = avisar.",
+    "hint": "Escucha cuándo le van a avisar. ¿Ya sabe el resultado?",
+    "teach": [
+      "Ella pregunta por el trabajo. Él: 'They said they'd let me know next week.'",
+      "'let me know' = avisarme. Todavía **no sabe** el resultado.",
+      "Error común: 'He will start working next week' toma 'next week' pero cambia el sentido."
+    ]
+  },
+  {
+    "id": "L25",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part A",
+    "topic": "Inferencia",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Excuse me, is this seat taken?"
+      },
+      {
+        "speaker": "W",
+        "text": "My friend just stepped out for a minute."
+      }
+    ],
+    "prompt": "What does the woman imply?",
+    "options": [
+      {
+        "text": "The seat is not available.",
+        "note": ""
+      },
+      {
+        "text": "The man can sit there.",
+        "note": "Implica lo contrario."
+      },
+      {
+        "text": "Her friend is not coming back.",
+        "note": "Dice 'for a minute': regresa pronto."
+      },
+      {
+        "text": "She will leave soon.",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 0,
+    "why": "Su amigo salió un momento y va a volver: **el asiento está ocupado**.",
+    "trap": "Part A rara vez responde con sí o no: tienes que deducir.",
+    "hint": "Ella no dice 'sí' ni 'no'. Escucha qué pasa con su amigo y deduce si el asiento está libre.",
+    "teach": [
+      "Él pregunta si el asiento está ocupado. Ella: 'My friend just stepped out for a minute.'",
+      "Su amigo salió un momento y va a volver: el asiento **no está disponible**.",
+      "Regla: Part A rara vez responde con sí o no directo. Tienes que deducir."
+    ]
+  },
+  {
+    "id": "L26",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part A",
+    "topic": "Inferencia",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "I hear the new cafeteria is finally open."
+      },
+      {
+        "speaker": "M",
+        "text": "Yes, but you'd better get there early. The line is out the door by noon."
+      }
+    ],
+    "prompt": "What does the man imply about the cafeteria?",
+    "options": [
+      {
+        "text": "It closes at noon.",
+        "note": "Trampa: 'by noon' habla de la fila."
+      },
+      {
+        "text": "It is not open yet.",
+        "note": "Él confirma que está abierta."
+      },
+      {
+        "text": "The food is not good.",
+        "note": "No habla de la comida."
+      },
+      {
+        "text": "It is very popular.",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "Una fila que llega hasta la puerta = **mucha gente**, es muy popular.",
+    "trap": "you'd better = deberías (consejo).",
+    "hint": "Escucha el consejo ('you'd better') y la razón (una fila larga). ¿Qué dice eso del lugar?",
+    "teach": [
+      "Él: 'you'd better get there early. The line is out the door by noon.'",
+      "Una fila hasta la puerta = mucha gente = es **popular**.",
+      "Error común: 'It closes at noon' usa 'noon' del audio con otro sentido."
+    ]
+  },
+  {
+    "id": "L27",
+    "section": "listening",
+    "level": "easy",
+    "part": "Part A",
+    "topic": "Expresión común",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Should I bring anything to the picnic?"
+      },
+      {
+        "speaker": "W",
+        "text": "Just yourself."
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "The man should bring a friend.",
+        "note": "Dice 'yourself', no un amigo."
+      },
+      {
+        "text": "The man doesn't need to bring anything.",
+        "note": ""
+      },
+      {
+        "text": "The picnic is canceled.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "The man should cook something.",
+        "note": "Es lo contrario."
+      }
+    ],
+    "answer": 1,
+    "why": "'Just yourself' = **solo trae tu persona**, no hace falta nada más.",
+    "trap": "Respuestas cortas e idiomáticas: busca el sentido, no las palabras.",
+    "hint": "Respuesta muy corta: 'Just yourself'. ¿Qué tiene que llevar él?",
+    "teach": [
+      "Él pregunta qué llevar. Ella: 'Just yourself.'",
+      "= solo ven tú, no traigas nada.",
+      "Error común: 'bring a friend' agrega algo que no se dijo."
+    ]
+  },
+  {
+    "id": "L28",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part A",
+    "topic": "Opinión",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Your presentation was great."
+      },
+      {
+        "speaker": "M",
+        "text": "Thanks, but I think I could have done better."
+      }
+    ],
+    "prompt": "What does the man mean?",
+    "options": [
+      {
+        "text": "He didn't give a presentation.",
+        "note": "Sí la dio."
+      },
+      {
+        "text": "He thinks the presentation was perfect.",
+        "note": "Es lo contrario."
+      },
+      {
+        "text": "He is not completely satisfied with his work.",
+        "note": ""
+      },
+      {
+        "text": "He will give the presentation again.",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 2,
+    "why": "'I could have done better' = **pudo hacerlo mejor**: no está del todo satisfecho.",
+    "trap": "could have + participio = posibilidad en el pasado que no ocurrió.",
+    "hint": "Escucha 'could have done better'. ¿Está totalmente satisfecho?",
+    "teach": [
+      "Ella lo felicita. Él: 'Thanks, but I think I **could have done better**.'",
+      "'could have done better' = pudo hacerlo mejor: no está totalmente satisfecho.",
+      "Error común: 'He thinks it was perfect' contradice. Lo importante va después de 'but'."
+    ]
+  },
+  {
+    "id": "L29",
+    "section": "listening",
+    "level": "easy",
+    "part": "Part A",
+    "topic": "Sugerencia",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "I missed the bus again this morning!"
+      },
+      {
+        "speaker": "W",
+        "text": "Maybe you should leave home a little earlier."
+      }
+    ],
+    "prompt": "What does the woman suggest?",
+    "options": [
+      {
+        "text": "Leaving home earlier",
+        "note": ""
+      },
+      {
+        "text": "Taking a taxi",
+        "note": "No lo menciona."
+      },
+      {
+        "text": "Buying a car",
+        "note": "No lo menciona."
+      },
+      {
+        "text": "Missing class",
+        "note": "Trampa: repite 'missed'."
+      }
+    ],
+    "answer": 0,
+    "why": "'Maybe you should...' = **sugerencia**: salir más temprano.",
+    "trap": "Maybe you should / Why don't you / You'd better = sugerencias.",
+    "hint": "Escucha 'Maybe you should...'. Es una sugerencia: ¿qué sugiere?",
+    "teach": [
+      "Él perdió el autobús. Ella: 'Maybe you should leave home a little earlier.'",
+      "'Maybe you should' = sugerencia: salir más temprano.",
+      "La correcta casi repite: 'Leaving home earlier'. En preguntas de sugerencia, la respuesta suele estar casi literal."
+    ]
+  },
+  {
+    "id": "L30",
+    "section": "listening",
+    "level": "easy",
+    "part": "Part A",
+    "topic": "Inferencia",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Do you know where Tom is?"
+      },
+      {
+        "speaker": "M",
+        "text": "He hasn't come back from lunch yet."
+      }
+    ],
+    "prompt": "What does the man mean?",
+    "options": [
+      {
+        "text": "Tom went home.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "Tom is in the office.",
+        "note": "Todavía no regresa."
+      },
+      {
+        "text": "Tom never eats lunch.",
+        "note": "Es lo contrario."
+      },
+      {
+        "text": "Tom is still at lunch.",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'Hasn't come back yet' = **todavía no regresa** del almuerzo.",
+    "trap": "yet en negativo = todavía no.",
+    "hint": "'hasn't ... yet' = todavía no. ¿Dónde está Tom?",
+    "teach": [
+      "Ella pregunta por Tom. Él: 'He hasn't come back from lunch **yet**.'",
+      "'hasn't ... yet' = todavía no ha regresado: sigue comiendo.",
+      "Error común: 'Tom went home' agrega información que no se dijo."
+    ]
+  },
+  {
+    "id": "L31",
+    "section": "listening",
+    "level": "easy",
+    "part": "Part A",
+    "topic": "Sugerencia",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "I've been studying for six hours straight."
+      },
+      {
+        "speaker": "W",
+        "text": "Why don't you take a break?"
+      }
+    ],
+    "prompt": "What does the woman suggest?",
+    "options": [
+      {
+        "text": "Studying for six more hours",
+        "note": "Es lo contrario."
+      },
+      {
+        "text": "Resting for a while",
+        "note": ""
+      },
+      {
+        "text": "Breaking something",
+        "note": "Trampa literal: 'break' = descanso."
+      },
+      {
+        "text": "Taking a class",
+        "note": "No lo menciona."
+      }
+    ],
+    "answer": 1,
+    "why": "'Take a break' = **descansar** un rato.",
+    "trap": "take a break = tomar un descanso.",
+    "hint": "Escucha 'Why don't you...?'. Es sugerencia. 'take a break' = ?",
+    "teach": [
+      "Él lleva seis horas estudiando. Ella: 'Why don't you take a break?'",
+      "'Why don't you' = sugerencia. 'take a break' = descansar.",
+      "Error común: 'Breaking something' confunde 'break' (descanso) con 'romper'."
+    ]
+  },
+  {
+    "id": "L32",
+    "section": "listening",
+    "level": "easy",
+    "part": "Part A",
+    "topic": "Reacción",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Could you turn down the music, please?"
+      },
+      {
+        "speaker": "M",
+        "text": "Oh, sorry. I didn't realize it was so loud."
+      }
+    ],
+    "prompt": "What will the man probably do?",
+    "options": [
+      {
+        "text": "Turn the music up",
+        "note": "Es lo contrario."
+      },
+      {
+        "text": "Leave the room",
+        "note": "No lo dice."
+      },
+      {
+        "text": "Make the music quieter",
+        "note": ""
+      },
+      {
+        "text": "Change the song",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 2,
+    "why": "'Turn down' = **bajar el volumen**. Él se disculpa, así que lo bajará.",
+    "trap": "turn down = bajar; turn up = subir.",
+    "hint": "Ella pide algo con 'turn down'. Él se disculpa. ¿Qué hará entonces?",
+    "teach": [
+      "Ella: 'Could you **turn down** the music?' Él se disculpa: 'I didn't realize it was so loud.'",
+      "Se disculpa, así que bajará el volumen.",
+      "Error común: 'Turn the music up' es lo contrario. turn down = bajar, turn up = subir."
+    ]
+  },
+  {
+    "id": "L33",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part A",
+    "topic": "Idiom de acuerdo",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "That lecture was so long."
+      },
+      {
+        "speaker": "W",
+        "text": "I'll say! I almost fell asleep."
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "She agrees with the man.",
+        "note": ""
+      },
+      {
+        "text": "She wants to speak to the class.",
+        "note": "Trampa: 'I'll say' no significa que vaya a hablar."
+      },
+      {
+        "text": "She enjoyed the lecture.",
+        "note": "Casi se duerme."
+      },
+      {
+        "text": "She slept during the whole lecture.",
+        "note": "Dice 'almost'."
+      }
+    ],
+    "answer": 0,
+    "why": "'I'll say!' = **totalmente de acuerdo**.",
+    "trap": "I'll say / You can say that again / Tell me about it = acuerdo.",
+    "hint": "Escucha 'I'll say!' más lo que agrega después. ¿Está de acuerdo?",
+    "teach": [
+      "Él: la clase fue muy larga. Ella: 'I'll say! I almost fell asleep.'",
+      "'I'll say!' = ¡ya lo creo! Está de acuerdo.",
+      "Error común: 'She slept during the whole lecture' exagera: dice 'almost'."
+    ]
+  },
+  {
+    "id": "L34",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part A",
+    "topic": "Idiom",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Did you finish reading the novel I lent you?"
+      },
+      {
+        "speaker": "M",
+        "text": "I couldn't put it down."
+      }
+    ],
+    "prompt": "What does the man mean?",
+    "options": [
+      {
+        "text": "He couldn't find the book.",
+        "note": "No dice eso."
+      },
+      {
+        "text": "The book was too heavy.",
+        "note": "Trampa literal."
+      },
+      {
+        "text": "He didn't like the book.",
+        "note": "Es lo contrario."
+      },
+      {
+        "text": "He found the book very exciting.",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'I couldn't put it down' = **no podía dejar de leerlo**, le encantó.",
+    "trap": "Las expresiones idiomáticas casi nunca significan lo literal.",
+    "hint": "'I couldn't put it down' es un idiom sobre un libro. ¿Lo dejó porque era malo, o no podía dejar de leer?",
+    "teach": [
+      "Ella pregunta por la novela. Él: 'I couldn't put it down.'",
+      "Idiom: no podía dejar de leerla, era muy emocionante.",
+      "Error común: 'too heavy' es la lectura literal de 'put down'."
+    ]
+  },
+  {
+    "id": "L35",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part A",
+    "topic": "Idiom",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Do you think it's going to snow this weekend?"
+      },
+      {
+        "speaker": "W",
+        "text": "I wouldn't count on it."
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "She will count the days until the weekend.",
+        "note": "Trampa literal: 'count'."
+      },
+      {
+        "text": "It probably won't snow.",
+        "note": ""
+      },
+      {
+        "text": "She hopes it will snow.",
+        "note": "No expresa deseo."
+      },
+      {
+        "text": "It will definitely snow.",
+        "note": "Es lo contrario."
+      }
+    ],
+    "answer": 1,
+    "why": "'I wouldn't count on it' = **yo no contaría con eso**: es poco probable.",
+    "trap": "count on = contar con, depender de.",
+    "hint": "'I wouldn't count on it' = no confíes en eso. ¿Cree que va a nevar?",
+    "teach": [
+      "Él pregunta si nevará. Ella: 'I wouldn't count on it.'",
+      "= no cuentes con eso: probablemente **no** nevará.",
+      "Error común: 'count the days' usa 'count' literal."
+    ]
+  },
+  {
+    "id": "L36",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part A",
+    "topic": "Duda",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "I'm thinking about taking five classes next semester."
+      },
+      {
+        "speaker": "M",
+        "text": "Are you sure you can handle that?"
+      }
+    ],
+    "prompt": "What does the man imply?",
+    "options": [
+      {
+        "text": "Five classes are not enough.",
+        "note": "Es lo contrario."
+      },
+      {
+        "text": "He will take five classes too.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "Five classes might be too many.",
+        "note": ""
+      },
+      {
+        "text": "She should take the classes next year.",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 2,
+    "why": "La pregunta 'Are you sure...?' expresa **duda**: cree que puede ser demasiado.",
+    "trap": "Are you sure...? / Do you really think...? = duda.",
+    "hint": "Él responde con 'Are you sure...?'. Esa pregunta expresa **duda**.",
+    "teach": [
+      "Ella quiere tomar cinco clases. Él: 'Are you sure you can handle that?'",
+      "'Are you sure...?' = duda. Cree que cinco clases pueden ser **demasiadas**.",
+      "Regla: preguntas como 'Are you sure?' o 'Do you really think?' expresan duda."
+    ]
+  },
+  {
+    "id": "L37",
+    "section": "listening",
+    "level": "easy",
+    "part": "Part A",
+    "topic": "Información",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "The printer is out of paper again."
+      },
+      {
+        "speaker": "W",
+        "text": "There's a box in the supply closet."
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "The man can get more paper from the closet.",
+        "note": ""
+      },
+      {
+        "text": "The printer is broken.",
+        "note": "Solo no tiene papel."
+      },
+      {
+        "text": "She will buy more paper.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "The closet is locked.",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 0,
+    "why": "Le dice **dónde encontrar papel**.",
+    "trap": "Respuesta indirecta: da la solución sin decir 've por papel'.",
+    "hint": "Ella no dice 've por papel', pero da un dato útil. ¿Qué solución da indirectamente?",
+    "teach": [
+      "Él: no hay papel. Ella: 'There's a box in the supply closet.'",
+      "No dice 've por papel', pero da la solución: hay papel en el armario.",
+      "Respuesta indirecta: en Part A tienes que deducir para qué da ese dato."
+    ]
+  },
+  {
+    "id": "L38",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part A",
+    "topic": "Idiom",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Jim said he'd help us move on Saturday."
+      },
+      {
+        "speaker": "M",
+        "text": "Don't hold your breath."
+      }
+    ],
+    "prompt": "What does the man mean?",
+    "options": [
+      {
+        "text": "Jim will definitely help.",
+        "note": "Es lo contrario."
+      },
+      {
+        "text": "They should move quickly.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "The woman is breathing too fast.",
+        "note": "Trampa literal."
+      },
+      {
+        "text": "Jim will probably not help.",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'Don't hold your breath' = **no esperes que pase**. Jim probablemente no ayudará.",
+    "trap": "Idioms de duda: don't hold your breath, I wouldn't count on it.",
+    "hint": "'Don't hold your breath' es un idiom. ¿Confía en que Jim ayude?",
+    "teach": [
+      "Ella: Jim dijo que ayudaría. Él: 'Don't hold your breath.'",
+      "Idiom: no esperes que pase. Jim probablemente **no** ayudará.",
+      "Error común: 'breathing too fast' es literal."
+    ]
+  },
+  {
+    "id": "L39",
+    "section": "listening",
+    "level": "easy",
+    "part": "Part A",
+    "topic": "Sugerencia",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "I think I lost my phone at the concert."
+      },
+      {
+        "speaker": "W",
+        "text": "Have you checked with the lost and found?"
+      }
+    ],
+    "prompt": "What does the woman suggest?",
+    "options": [
+      {
+        "text": "Buying a new phone",
+        "note": "No lo dice."
+      },
+      {
+        "text": "Asking at the place for lost items",
+        "note": ""
+      },
+      {
+        "text": "Going to another concert",
+        "note": "No lo dice."
+      },
+      {
+        "text": "Calling the police",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 1,
+    "why": "'Lost and found' = **objetos perdidos**. Le sugiere preguntar ahí.",
+    "trap": "Have you checked / tried...? = sugerencia.",
+    "hint": "Ella responde con 'Have you checked...?'. Es una sugerencia. ¿Dónde?",
+    "teach": [
+      "Él perdió su teléfono. Ella: 'Have you checked with the lost and found?'",
+      "'Have you checked...?' = sugerencia. Lost and found = oficina de objetos perdidos.",
+      "La correcta lo parafrasea: 'the place for lost items'."
+    ]
+  },
+  {
+    "id": "L40",
+    "section": "listening",
+    "level": "easy",
+    "part": "Part A",
+    "topic": "Contraste",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "How do you like your new apartment?"
+      },
+      {
+        "speaker": "M",
+        "text": "It's nice, but it's a long way from campus."
+      }
+    ],
+    "prompt": "What does the man say about the apartment?",
+    "options": [
+      {
+        "text": "It is very small.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "It is close to campus.",
+        "note": "Es lo contrario."
+      },
+      {
+        "text": "It is far from the university.",
+        "note": ""
+      },
+      {
+        "text": "He doesn't like it at all.",
+        "note": "Dice que es bonito."
+      }
+    ],
+    "answer": 2,
+    "why": "Después de 'but': **está lejos** del campus.",
+    "trap": "La información importante sigue a but.",
+    "hint": "Escucha qué viene **después de 'but'**.",
+    "teach": [
+      "Él: 'It's nice, **but** it's a long way from campus.'",
+      "Después de 'but': está lejos de la universidad.",
+      "Error común: 'He doesn't like it at all' contradice 'It's nice'."
+    ]
+  },
+  {
+    "id": "L41",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part A",
+    "topic": "Idiom",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Can you believe it's already December?"
+      },
+      {
+        "speaker": "W",
+        "text": "Time flies, doesn't it?"
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "Time seems to pass quickly.",
+        "note": ""
+      },
+      {
+        "text": "She is going to take a plane.",
+        "note": "Trampa literal: 'flies'."
+      },
+      {
+        "text": "She doesn't believe it's December.",
+        "note": "Está de acuerdo con él."
+      },
+      {
+        "text": "She has no time.",
+        "note": "No dice eso."
+      }
+    ],
+    "answer": 0,
+    "why": "'Time flies' = **el tiempo pasa volando**.",
+    "trap": "Las tag questions (doesn't it?) suelen indicar acuerdo.",
+    "hint": "'Time flies' es un idiom. No tiene nada que ver con aviones.",
+    "teach": [
+      "Él: ¿ya es diciembre? Ella: 'Time flies, doesn't it?'",
+      "Idiom: el tiempo pasa rápido. La tag question (doesn't it?) busca acuerdo.",
+      "Error común: 'take a plane' es literal ('flies')."
+    ]
+  },
+  {
+    "id": "L42",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part A",
+    "topic": "Condición",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Is Professor Davis's class difficult?"
+      },
+      {
+        "speaker": "M",
+        "text": "Not if you keep up with the reading."
+      }
+    ],
+    "prompt": "What does the man mean?",
+    "options": [
+      {
+        "text": "The class is always very difficult.",
+        "note": "Dice 'not if...'."
+      },
+      {
+        "text": "The class is manageable if you read regularly.",
+        "note": ""
+      },
+      {
+        "text": "There is no reading in the class.",
+        "note": "Sí hay lecturas."
+      },
+      {
+        "text": "He never did the reading.",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 1,
+    "why": "'Not if you keep up' = **no es difícil si vas al día** con las lecturas.",
+    "trap": "keep up with = mantenerse al día.",
+    "hint": "Respuesta con 'Not if...': la clase NO es difícil SI haces algo. Escucha la condición.",
+    "teach": [
+      "Ella pregunta si la clase es difícil. Él: 'Not if you keep up with the reading.'",
+      "= no es difícil SI lees al día. 'keep up with' = mantenerse al día.",
+      "La correcta resume la condición: es manejable si lees regularmente."
+    ]
+  },
+  {
+    "id": "L43",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part A",
+    "topic": "Inferencia",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Did Sarah enjoy her trip to Peru?"
+      },
+      {
+        "speaker": "W",
+        "text": "She hasn't stopped talking about it."
+      }
+    ],
+    "prompt": "What does the woman imply?",
+    "options": [
+      {
+        "text": "Sarah talks too much.",
+        "note": "Trampa: interpreta mal la intención."
+      },
+      {
+        "text": "Sarah hasn't gone to Peru.",
+        "note": "Ya fue."
+      },
+      {
+        "text": "Sarah didn't like the trip.",
+        "note": "Es lo contrario."
+      },
+      {
+        "text": "Sarah loved the trip.",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "Si no deja de hablar del viaje, **le encantó**.",
+    "trap": "Inferencia: la emoción se muestra con acciones, no con palabras directas.",
+    "hint": "Ella describe una **acción** de Sarah en vez de decir si le gustó. ¿Qué revela esa acción?",
+    "teach": [
+      "Él pregunta si a Sarah le gustó Perú. Ella: 'She hasn't stopped talking about it.'",
+      "Si no deja de hablar del viaje, le **encantó**.",
+      "Inferencia: la emoción se muestra con una acción, no con 'she loved it'."
+    ]
+  },
+  {
+    "id": "L44",
+    "section": "listening",
+    "level": "easy",
+    "part": "Part A",
+    "topic": "Inferencia",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "You look exhausted."
+      },
+      {
+        "speaker": "M",
+        "text": "I was up all night finishing my paper."
+      }
+    ],
+    "prompt": "What does the man mean?",
+    "options": [
+      {
+        "text": "He woke up early.",
+        "note": "Trampa: 'up' aquí es 'despierto'."
+      },
+      {
+        "text": "He didn't finish his paper.",
+        "note": "Lo estaba terminando."
+      },
+      {
+        "text": "He didn't sleep last night.",
+        "note": ""
+      },
+      {
+        "text": "He is going to sleep now.",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 2,
+    "why": "'Up all night' = **despierto toda la noche**.",
+    "trap": "be up = estar despierto.",
+    "hint": "Escucha 'I was up all night'. 'be up' = estar despierto.",
+    "teach": [
+      "Ella: te ves agotado. Él: 'I was up all night finishing my paper.'",
+      "'be up' = estar despierto. No durmió.",
+      "Error común: 'woke up early' confunde 'up' con despertarse."
+    ]
+  },
+  {
+    "id": "L45",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part A",
+    "topic": "Idiom",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "I'm going to call the restaurant to make a reservation."
+      },
+      {
+        "speaker": "W",
+        "text": "Don't bother. They don't take reservations."
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "It is not possible to reserve a table.",
+        "note": ""
+      },
+      {
+        "text": "The man is bothering her.",
+        "note": "Trampa literal: 'bother'."
+      },
+      {
+        "text": "The restaurant is closed.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "She already made a reservation.",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 0,
+    "why": "'Don't bother' = **no te molestes**, no hace falta: no aceptan reservaciones.",
+    "trap": "Don't bother / Why bother? = no vale la pena.",
+    "hint": "'Don't bother' + una razón. Escucha la razón: ¿se puede reservar?",
+    "teach": [
+      "Él va a reservar. Ella: 'Don't bother. They don't take reservations.'",
+      "'Don't bother' = no te molestes, no vale la pena. No se puede reservar.",
+      "Error común: 'The man is bothering her' es la lectura literal de 'bother'."
+    ]
+  },
+  {
+    "id": "L46",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part B",
+    "topic": "Tema principal",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Hey Ana, I heard you got a job at the campus bookstore."
+      },
+      {
+        "speaker": "W",
+        "text": "Yes, I started last Monday. I work there on Tuesday and Thursday afternoons."
+      },
+      {
+        "speaker": "M",
+        "text": "Do you like it?"
+      },
+      {
+        "speaker": "W",
+        "text": "Mostly. The pay isn't great, but the hours are flexible, so I can still go to all my classes."
+      },
+      {
+        "speaker": "M",
+        "text": "I'm looking for a job too. Are they hiring?"
+      },
+      {
+        "speaker": "W",
+        "text": "I think so. At the beginning of every semester they need extra people, because so many students are buying books."
+      },
+      {
+        "speaker": "M",
+        "text": "How did you apply?"
+      },
+      {
+        "speaker": "W",
+        "text": "I filled out a form on the university website. Then I had a short interview with the manager."
+      },
+      {
+        "speaker": "M",
+        "text": "Great. I'll apply tonight."
+      }
+    ],
+    "prompt": "What is the conversation mainly about?",
+    "options": [
+      {
+        "text": "Buying books for class",
+        "note": "Los libros solo explican por qué contratan."
+      },
+      {
+        "text": "The woman's job at the bookstore",
+        "note": ""
+      },
+      {
+        "text": "How to talk to a manager",
+        "note": "Es un detalle."
+      },
+      {
+        "text": "The man's class schedule",
+        "note": "No lo mencionan."
+      }
+    ],
+    "answer": 1,
+    "why": "Todo gira en torno al **trabajo de Ana** en la librería y cómo conseguirlo.",
+    "trap": "Tema principal = lo que se discute en toda la conversación.",
+    "hint": "Pregunta por el tema principal de la conversación: ¿de qué hablan desde el principio hasta el final?",
+    "teach": [
+      "Desde la primera línea hablan del trabajo de Ana en la librería: horario, qué le gusta, cómo aplicó.",
+      "Tema principal = lo que se discute en TODA la conversación.",
+      "Error común: 'Buying books' aparece una vez como detalle (por qué contratan gente)."
+    ]
+  },
+  {
+    "id": "L47",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part B",
+    "topic": "Detalle",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Hey Ana, I heard you got a job at the campus bookstore."
+      },
+      {
+        "speaker": "W",
+        "text": "Yes, I started last Monday. I work there on Tuesday and Thursday afternoons."
+      },
+      {
+        "speaker": "M",
+        "text": "Do you like it?"
+      },
+      {
+        "speaker": "W",
+        "text": "Mostly. The pay isn't great, but the hours are flexible, so I can still go to all my classes."
+      },
+      {
+        "speaker": "M",
+        "text": "I'm looking for a job too. Are they hiring?"
+      },
+      {
+        "speaker": "W",
+        "text": "I think so. At the beginning of every semester they need extra people, because so many students are buying books."
+      },
+      {
+        "speaker": "M",
+        "text": "How did you apply?"
+      },
+      {
+        "speaker": "W",
+        "text": "I filled out a form on the university website. Then I had a short interview with the manager."
+      },
+      {
+        "speaker": "M",
+        "text": "Great. I'll apply tonight."
+      }
+    ],
+    "prompt": "What does the woman like most about her job?",
+    "options": [
+      {
+        "text": "The good pay",
+        "note": "Dice 'the pay isn't great'."
+      },
+      {
+        "text": "Working with books",
+        "note": "No lo menciona."
+      },
+      {
+        "text": "Her manager",
+        "note": "No lo menciona."
+      },
+      {
+        "text": "The flexible hours",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'The hours are flexible, so I can still go to all my classes.'",
+    "trap": "Cuando alguien dice 'X isn't great, but Y...', lo positivo es Y.",
+    "hint": "Ella dice algo negativo y algo positivo de su trabajo. Lo que más le gusta es lo positivo, que viene después de 'but'.",
+    "teach": [
+      "Ella: 'The pay isn't great, **but** the hours are flexible, so I can still go to all my classes.'",
+      "Lo negativo: la paga. Lo positivo (después de but): horario flexible.",
+      "Error común: 'The good pay' es lo contrario de lo que dijo."
+    ]
+  },
+  {
+    "id": "L48",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part B",
+    "topic": "Causa",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Hey Ana, I heard you got a job at the campus bookstore."
+      },
+      {
+        "speaker": "W",
+        "text": "Yes, I started last Monday. I work there on Tuesday and Thursday afternoons."
+      },
+      {
+        "speaker": "M",
+        "text": "Do you like it?"
+      },
+      {
+        "speaker": "W",
+        "text": "Mostly. The pay isn't great, but the hours are flexible, so I can still go to all my classes."
+      },
+      {
+        "speaker": "M",
+        "text": "I'm looking for a job too. Are they hiring?"
+      },
+      {
+        "speaker": "W",
+        "text": "I think so. At the beginning of every semester they need extra people, because so many students are buying books."
+      },
+      {
+        "speaker": "M",
+        "text": "How did you apply?"
+      },
+      {
+        "speaker": "W",
+        "text": "I filled out a form on the university website. Then I had a short interview with the manager."
+      },
+      {
+        "speaker": "M",
+        "text": "Great. I'll apply tonight."
+      }
+    ],
+    "prompt": "Why does the bookstore need extra workers at the beginning of the semester?",
+    "options": [
+      {
+        "text": "Many students are buying books.",
+        "note": ""
+      },
+      {
+        "text": "Many workers quit.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "The store opens longer hours.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "The manager is on vacation.",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 0,
+    "why": "'They need extra people, because so many students are buying books.'",
+    "trap": "Preguntas con why: busca because en el audio.",
+    "hint": "Pregunta 'why': escucha la palabra **because** cuando hablan del inicio del semestre.",
+    "teach": [
+      "Ella: 'they need extra people, **because** so many students are buying books.'",
+      "La causa está justo después de 'because'.",
+      "Regla: preguntas con 'why' = escucha 'because'."
+    ]
+  },
+  {
+    "id": "L49",
+    "section": "listening",
+    "level": "easy",
+    "part": "Part B",
+    "topic": "Qué hará",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Hey Ana, I heard you got a job at the campus bookstore."
+      },
+      {
+        "speaker": "W",
+        "text": "Yes, I started last Monday. I work there on Tuesday and Thursday afternoons."
+      },
+      {
+        "speaker": "M",
+        "text": "Do you like it?"
+      },
+      {
+        "speaker": "W",
+        "text": "Mostly. The pay isn't great, but the hours are flexible, so I can still go to all my classes."
+      },
+      {
+        "speaker": "M",
+        "text": "I'm looking for a job too. Are they hiring?"
+      },
+      {
+        "speaker": "W",
+        "text": "I think so. At the beginning of every semester they need extra people, because so many students are buying books."
+      },
+      {
+        "speaker": "M",
+        "text": "How did you apply?"
+      },
+      {
+        "speaker": "W",
+        "text": "I filled out a form on the university website. Then I had a short interview with the manager."
+      },
+      {
+        "speaker": "M",
+        "text": "Great. I'll apply tonight."
+      }
+    ],
+    "prompt": "What will the man probably do tonight?",
+    "options": [
+      {
+        "text": "Talk to the manager",
+        "note": "La entrevista viene después."
+      },
+      {
+        "text": "Buy his books",
+        "note": "No lo dice."
+      },
+      {
+        "text": "Fill out an application online",
+        "note": ""
+      },
+      {
+        "text": "Visit the bookstore",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 2,
+    "why": "Ella explica que llenó un formulario en la web y él dice 'I'll apply tonight'.",
+    "trap": "La última línea suele responder 'What will he do?'.",
+    "hint": "Pregunta qué hará esta noche: escucha la **última línea** del hombre y cómo se aplica.",
+    "teach": [
+      "Ella explicó que aplicó llenando un formulario en el sitio web. Él termina: 'I'll apply tonight.'",
+      "Aplicar = llenar el formulario en línea.",
+      "Error común: 'Talk to the manager' es el segundo paso, no lo que hará esta noche."
+    ]
+  },
+  {
+    "id": "L50",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part B",
+    "topic": "Propósito",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Professor Grant, do you have a minute? It's about the history paper."
+      },
+      {
+        "speaker": "M",
+        "text": "Sure, Emily. What's the problem?"
+      },
+      {
+        "speaker": "W",
+        "text": "I've been sick with the flu for a week, and I couldn't go to the library. I'm worried I won't finish by Friday."
+      },
+      {
+        "speaker": "M",
+        "text": "I'm sorry to hear that. Do you have a note from the health center?"
+      },
+      {
+        "speaker": "W",
+        "text": "Yes, I have it right here."
+      },
+      {
+        "speaker": "M",
+        "text": "All right. You can turn it in next Wednesday instead. But I'd like to see an outline of your paper by Monday, so I know you're on track."
+      },
+      {
+        "speaker": "W",
+        "text": "Thank you so much. I'll email it to you over the weekend."
+      }
+    ],
+    "prompt": "Why did the woman go to see the professor?",
+    "options": [
+      {
+        "text": "To ask about her grade",
+        "note": "No lo menciona."
+      },
+      {
+        "text": "To ask for more time for her paper",
+        "note": ""
+      },
+      {
+        "text": "To return a library book",
+        "note": "No lo menciona."
+      },
+      {
+        "text": "To change her topic",
+        "note": "No lo menciona."
+      }
+    ],
+    "answer": 1,
+    "why": "Le preocupa no terminar el viernes: pide **más tiempo**.",
+    "trap": "Propósito de la visita: suele estar en las primeras líneas.",
+    "hint": "Pregunta por el propósito de la visita: ella lo dice en las primeras líneas.",
+    "teach": [
+      "Al inicio: 'It's about the history paper.' Luego explica que no terminará para el viernes.",
+      "Quiere **más tiempo** para su trabajo.",
+      "Regla: el propósito de la visita suele estar en las primeras líneas."
+    ]
+  },
+  {
+    "id": "L51",
+    "section": "listening",
+    "level": "easy",
+    "part": "Part B",
+    "topic": "Causa",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Professor Grant, do you have a minute? It's about the history paper."
+      },
+      {
+        "speaker": "M",
+        "text": "Sure, Emily. What's the problem?"
+      },
+      {
+        "speaker": "W",
+        "text": "I've been sick with the flu for a week, and I couldn't go to the library. I'm worried I won't finish by Friday."
+      },
+      {
+        "speaker": "M",
+        "text": "I'm sorry to hear that. Do you have a note from the health center?"
+      },
+      {
+        "speaker": "W",
+        "text": "Yes, I have it right here."
+      },
+      {
+        "speaker": "M",
+        "text": "All right. You can turn it in next Wednesday instead. But I'd like to see an outline of your paper by Monday, so I know you're on track."
+      },
+      {
+        "speaker": "W",
+        "text": "Thank you so much. I'll email it to you over the weekend."
+      }
+    ],
+    "prompt": "Why couldn't the woman work on her paper?",
+    "options": [
+      {
+        "text": "She lost her notes.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "The library was closed.",
+        "note": "Ella no pudo ir; la biblioteca no estaba cerrada."
+      },
+      {
+        "text": "She had too many exams.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "She was sick.",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'I've been sick with the flu for a week.'",
+    "trap": "Cuidado con opciones que mezclan palabras reales del audio (library).",
+    "hint": "Pregunta 'why': escucha por qué no pudo ir a la biblioteca.",
+    "teach": [
+      "Ella: 'I've been sick with the flu for a week, and I couldn't go to the library.'",
+      "La causa es que estuvo enferma.",
+      "Error común: 'The library was closed' usa 'library' pero cambia la razón."
+    ]
+  },
+  {
+    "id": "L52",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part B",
+    "topic": "Detalle",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Professor Grant, do you have a minute? It's about the history paper."
+      },
+      {
+        "speaker": "M",
+        "text": "Sure, Emily. What's the problem?"
+      },
+      {
+        "speaker": "W",
+        "text": "I've been sick with the flu for a week, and I couldn't go to the library. I'm worried I won't finish by Friday."
+      },
+      {
+        "speaker": "M",
+        "text": "I'm sorry to hear that. Do you have a note from the health center?"
+      },
+      {
+        "speaker": "W",
+        "text": "Yes, I have it right here."
+      },
+      {
+        "speaker": "M",
+        "text": "All right. You can turn it in next Wednesday instead. But I'd like to see an outline of your paper by Monday, so I know you're on track."
+      },
+      {
+        "speaker": "W",
+        "text": "Thank you so much. I'll email it to you over the weekend."
+      }
+    ],
+    "prompt": "What does the professor want the woman to send him by Monday?",
+    "options": [
+      {
+        "text": "An outline of her paper",
+        "note": ""
+      },
+      {
+        "text": "The complete paper",
+        "note": "El trabajo completo es para el miércoles."
+      },
+      {
+        "text": "A note from the health center",
+        "note": "Ya se la mostró."
+      },
+      {
+        "text": "A list of library books",
+        "note": "No lo pide."
+      }
+    ],
+    "answer": 0,
+    "why": "'I'd like to see an **outline** of your paper by Monday.'",
+    "trap": "Hay dos fechas (Monday / Wednesday): relaciona cada una con su tarea.",
+    "hint": "Hay DOS entregas con fechas distintas. Separa qué se entrega el lunes y qué se entrega después.",
+    "teach": [
+      "El profesor da dos fechas: el trabajo completo el miércoles, y 'I'd like to see an **outline** of your paper by Monday'.",
+      "Para el lunes: el esquema (outline).",
+      "Error común: 'The complete paper' es lo del miércoles. Relaciona cada fecha con su tarea."
+    ]
+  },
+  {
+    "id": "L53",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part B",
+    "topic": "Detalle",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Professor Grant, do you have a minute? It's about the history paper."
+      },
+      {
+        "speaker": "M",
+        "text": "Sure, Emily. What's the problem?"
+      },
+      {
+        "speaker": "W",
+        "text": "I've been sick with the flu for a week, and I couldn't go to the library. I'm worried I won't finish by Friday."
+      },
+      {
+        "speaker": "M",
+        "text": "I'm sorry to hear that. Do you have a note from the health center?"
+      },
+      {
+        "speaker": "W",
+        "text": "Yes, I have it right here."
+      },
+      {
+        "speaker": "M",
+        "text": "All right. You can turn it in next Wednesday instead. But I'd like to see an outline of your paper by Monday, so I know you're on track."
+      },
+      {
+        "speaker": "W",
+        "text": "Thank you so much. I'll email it to you over the weekend."
+      }
+    ],
+    "prompt": "When is the woman's paper now due?",
+    "options": [
+      {
+        "text": "This Friday",
+        "note": "Era la fecha original."
+      },
+      {
+        "text": "Next Monday",
+        "note": "Es la fecha del outline."
+      },
+      {
+        "text": "Next Wednesday",
+        "note": ""
+      },
+      {
+        "text": "Over the weekend",
+        "note": "Es cuando enviará el outline."
+      }
+    ],
+    "answer": 2,
+    "why": "'You can turn it in **next Wednesday** instead.'",
+    "trap": "turn in = entregar.",
+    "hint": "Hay varias fechas: Friday, Monday, Wednesday, weekend. Escucha cuál es la **nueva** fecha del trabajo completo.",
+    "teach": [
+      "Antes: Friday. El profesor: 'You can turn it in **next Wednesday** instead.'",
+      "'turn in' = entregar. 'instead' = en lugar de la fecha anterior.",
+      "Error común: Friday era la fecha original, Monday es para el outline, weekend es cuando ella lo enviará."
+    ]
+  },
+  {
+    "id": "L54",
+    "section": "listening",
+    "level": "easy",
+    "part": "Part C",
+    "topic": "Tema principal",
+    "lines": [
+      {
+        "speaker": "P",
+        "text": "Good morning. Today I want to explain why the ocean has tides. Tides are the regular rise and fall of the sea level. They are caused mainly by the gravity of the Moon, which pulls on the Earth's oceans. Because the Earth rotates, most coastal places have two high tides and two low tides about every day. The Sun also affects the tides, but less than the Moon, because it is so much farther away. When the Sun and the Moon line up, during the new moon and the full moon, their forces combine. This produces especially high tides, called spring tides. Interestingly, spring tides have nothing to do with the season of spring."
+      }
+    ],
+    "prompt": "What is the talk mainly about?",
+    "options": [
+      {
+        "text": "The seasons of the year",
+        "note": "Solo se menciona para aclarar 'spring tides'."
+      },
+      {
+        "text": "What causes ocean tides",
+        "note": ""
+      },
+      {
+        "text": "How the Moon was formed",
+        "note": "No lo menciona."
+      },
+      {
+        "text": "Dangerous ocean waves",
+        "note": "No lo menciona."
+      }
+    ],
+    "answer": 1,
+    "why": "'Today I want to explain **why the ocean has tides**.'",
+    "trap": "La primera oración anuncia el tema.",
+    "hint": "Tema de la charla: el profesor lo anuncia en la primera oración ('Today I want to explain...').",
+    "teach": [
+      "Primera oración: 'Today I want to explain **why the ocean has tides**.'",
+      "Toda la charla explica las causas de las mareas.",
+      "Error común: 'The seasons' viene de 'spring tides', que el profesor aclara que NO tiene que ver con la primavera."
+    ]
+  },
+  {
+    "id": "L55",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part C",
+    "topic": "Detalle",
+    "lines": [
+      {
+        "speaker": "P",
+        "text": "Good morning. Today I want to explain why the ocean has tides. Tides are the regular rise and fall of the sea level. They are caused mainly by the gravity of the Moon, which pulls on the Earth's oceans. Because the Earth rotates, most coastal places have two high tides and two low tides about every day. The Sun also affects the tides, but less than the Moon, because it is so much farther away. When the Sun and the Moon line up, during the new moon and the full moon, their forces combine. This produces especially high tides, called spring tides. Interestingly, spring tides have nothing to do with the season of spring."
+      }
+    ],
+    "prompt": "According to the professor, what is the main cause of tides?",
+    "options": [
+      {
+        "text": "The wind",
+        "note": "No lo menciona."
+      },
+      {
+        "text": "The Sun's heat",
+        "note": "El Sol influye por gravedad, no por calor, y menos que la Luna."
+      },
+      {
+        "text": "The Earth's rotation",
+        "note": "Explica cuántas mareas hay, no la causa principal."
+      },
+      {
+        "text": "The Moon's gravity",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'They are caused mainly by the **gravity of the Moon**.'",
+    "trap": "mainly = principalmente. Hay otras causas, pero esta es la principal.",
+    "hint": "Escucha la palabra **mainly**: el profesor menciona varias causas, pero una es la principal.",
+    "teach": [
+      "El profesor: 'They are caused **mainly** by the gravity of the Moon.'",
+      "'mainly' = principalmente. Hay otras causas (el Sol), pero la principal es la Luna.",
+      "Error común: 'Earth's rotation' se menciona, pero explica cuántas mareas hay, no la causa principal."
+    ]
+  },
+  {
+    "id": "L56",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part C",
+    "topic": "Causa",
+    "lines": [
+      {
+        "speaker": "P",
+        "text": "Good morning. Today I want to explain why the ocean has tides. Tides are the regular rise and fall of the sea level. They are caused mainly by the gravity of the Moon, which pulls on the Earth's oceans. Because the Earth rotates, most coastal places have two high tides and two low tides about every day. The Sun also affects the tides, but less than the Moon, because it is so much farther away. When the Sun and the Moon line up, during the new moon and the full moon, their forces combine. This produces especially high tides, called spring tides. Interestingly, spring tides have nothing to do with the season of spring."
+      }
+    ],
+    "prompt": "Why does the Sun have a smaller effect on tides than the Moon?",
+    "options": [
+      {
+        "text": "It is much farther from the Earth.",
+        "note": ""
+      },
+      {
+        "text": "It is smaller than the Moon.",
+        "note": "Es falso: el Sol es mucho más grande."
+      },
+      {
+        "text": "It only affects the tides in spring.",
+        "note": "Trampa: confunde 'spring tides'."
+      },
+      {
+        "text": "It rotates more slowly.",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 0,
+    "why": "'less than the Moon, **because it is so much farther away**.'",
+    "trap": "Why = busca because en el audio.",
+    "hint": "Pregunta 'why': escucha la explicación con **because** cuando habla del Sol.",
+    "teach": [
+      "El profesor: 'The Sun also affects the tides, but less than the Moon, **because** it is so much farther away.'",
+      "La causa sigue a 'because': está mucho más lejos.",
+      "Error común: 'It is smaller than the Moon' es falso (y no se dijo)."
+    ]
+  },
+  {
+    "id": "L57",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part C",
+    "topic": "Detalle",
+    "lines": [
+      {
+        "speaker": "P",
+        "text": "Good morning. Today I want to explain why the ocean has tides. Tides are the regular rise and fall of the sea level. They are caused mainly by the gravity of the Moon, which pulls on the Earth's oceans. Because the Earth rotates, most coastal places have two high tides and two low tides about every day. The Sun also affects the tides, but less than the Moon, because it is so much farther away. When the Sun and the Moon line up, during the new moon and the full moon, their forces combine. This produces especially high tides, called spring tides. Interestingly, spring tides have nothing to do with the season of spring."
+      }
+    ],
+    "prompt": "What does the professor say about spring tides?",
+    "options": [
+      {
+        "text": "They only happen in spring.",
+        "note": "Dice que no tienen nada que ver con la estación."
+      },
+      {
+        "text": "They are the lowest tides of the year.",
+        "note": "Son especialmente altas."
+      },
+      {
+        "text": "They happen when the Sun and Moon line up.",
+        "note": ""
+      },
+      {
+        "text": "They are caused by the wind.",
+        "note": "No lo menciona."
+      }
+    ],
+    "answer": 2,
+    "why": "Cuando el Sol y la Luna **se alinean** (luna nueva y llena), sus fuerzas se suman.",
+    "trap": "El profesor aclara un malentendido común: es una pista de pregunta.",
+    "hint": "El profesor aclara un malentendido sobre el nombre 'spring tides'. Escucha cuándo ocurren.",
+    "teach": [
+      "El profesor: 'When the Sun and the Moon line up... This produces especially high tides, called spring tides.' Y aclara: no tienen que ver con la primavera.",
+      "Spring tides = cuando el Sol y la Luna se alinean.",
+      "Regla: cuando el profesor aclara un malentendido ('Interestingly...'), casi siempre lo preguntan."
+    ]
+  },
+  {
+    "id": "L58",
+    "section": "listening",
+    "level": "easy",
+    "part": "Part C",
+    "topic": "Propósito",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Welcome to the museum's chocolate exhibit. Chocolate comes from the seeds of the cacao tree, which grows in tropical regions. Long before Europeans arrived, the Maya and the Aztecs in Mexico and Central America were already using cacao. However, they did not eat it as a sweet bar. Instead, they made a bitter drink, sometimes adding chili peppers. Cacao seeds were so valuable that the Aztecs even used them as money. In the sixteenth century, the Spanish brought cacao to Europe, where people began adding sugar to make it sweeter. Solid chocolate bars, like the ones we eat today, came much later, in the eighteen hundreds."
+      }
+    ],
+    "prompt": "What is the purpose of the talk?",
+    "options": [
+      {
+        "text": "To teach how to make chocolate",
+        "note": "No da instrucciones."
+      },
+      {
+        "text": "To introduce an exhibit about the history of chocolate",
+        "note": ""
+      },
+      {
+        "text": "To sell chocolate bars",
+        "note": "No vende nada."
+      },
+      {
+        "text": "To compare Mexican and European food",
+        "note": "Solo menciona cómo cambió el chocolate."
+      }
+    ],
+    "answer": 1,
+    "why": "'Welcome to the museum's chocolate exhibit' y luego cuenta su **historia**.",
+    "trap": "Quién habla y dónde (museum, tour) ayuda a deducir el propósito.",
+    "hint": "Escucha quién habla y dónde ('Welcome to...'). Eso te dice el propósito.",
+    "teach": [
+      "Inicio: 'Welcome to the museum's chocolate exhibit.' Luego cuenta la historia del chocolate.",
+      "Quien habla es guía de un museo: presenta una exhibición sobre la historia del chocolate.",
+      "Regla: quién habla y dónde ('Welcome to...') te da el propósito."
+    ]
+  },
+  {
+    "id": "L59",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part C",
+    "topic": "Detalle",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Welcome to the museum's chocolate exhibit. Chocolate comes from the seeds of the cacao tree, which grows in tropical regions. Long before Europeans arrived, the Maya and the Aztecs in Mexico and Central America were already using cacao. However, they did not eat it as a sweet bar. Instead, they made a bitter drink, sometimes adding chili peppers. Cacao seeds were so valuable that the Aztecs even used them as money. In the sixteenth century, the Spanish brought cacao to Europe, where people began adding sugar to make it sweeter. Solid chocolate bars, like the ones we eat today, came much later, in the eighteen hundreds."
+      }
+    ],
+    "prompt": "How did the Maya and Aztecs consume cacao?",
+    "options": [
+      {
+        "text": "As a sweet bar",
+        "note": "Dice 'they did not eat it as a sweet bar'."
+      },
+      {
+        "text": "Mixed with sugar",
+        "note": "El azúcar se agregó en Europa."
+      },
+      {
+        "text": "Only as medicine",
+        "note": "No lo dice."
+      },
+      {
+        "text": "As a bitter drink",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'They made a **bitter drink**, sometimes adding chili peppers.'",
+    "trap": "Cuidado con opciones que mezclan periodos distintos (Europa vs. Mesoamérica).",
+    "hint": "Escucha cómo usaban el cacao los mayas y aztecas. Cuidado: luego habla de cómo lo cambiaron los europeos.",
+    "teach": [
+      "'they did not eat it as a sweet bar. Instead, they made a **bitter drink**.'",
+      "'Instead' introduce lo que sí hacían: una bebida amarga.",
+      "Error común: 'Mixed with sugar' es lo que hicieron los europeos después. No mezcles épocas."
+    ]
+  },
+  {
+    "id": "L60",
+    "section": "listening",
+    "level": "normal",
+    "part": "Part C",
+    "topic": "Detalle",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Welcome to the museum's chocolate exhibit. Chocolate comes from the seeds of the cacao tree, which grows in tropical regions. Long before Europeans arrived, the Maya and the Aztecs in Mexico and Central America were already using cacao. However, they did not eat it as a sweet bar. Instead, they made a bitter drink, sometimes adding chili peppers. Cacao seeds were so valuable that the Aztecs even used them as money. In the sixteenth century, the Spanish brought cacao to Europe, where people began adding sugar to make it sweeter. Solid chocolate bars, like the ones we eat today, came much later, in the eighteen hundreds."
+      }
+    ],
+    "prompt": "According to the speaker, what did the Aztecs use cacao seeds for?",
+    "options": [
+      {
+        "text": "As money",
+        "note": ""
+      },
+      {
+        "text": "To make bread",
+        "note": "No lo dice."
+      },
+      {
+        "text": "As decoration",
+        "note": "No lo dice."
+      },
+      {
+        "text": "To plant in Europe",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 0,
+    "why": "'The Aztecs even used them **as money**.'",
+    "trap": "Detalles curiosos (even...) suelen aparecer en las preguntas.",
+    "hint": "Escucha el dato curioso sobre los aztecas, introducido con 'even'.",
+    "teach": [
+      "'Cacao seeds were so valuable that the Aztecs **even** used them as money.'",
+      "La respuesta: como dinero.",
+      "Regla: los datos curiosos (con 'even') suelen aparecer en las preguntas."
+    ]
+  },
+  {
+    "id": "L61",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part C",
+    "topic": "Cambio",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Welcome to the museum's chocolate exhibit. Chocolate comes from the seeds of the cacao tree, which grows in tropical regions. Long before Europeans arrived, the Maya and the Aztecs in Mexico and Central America were already using cacao. However, they did not eat it as a sweet bar. Instead, they made a bitter drink, sometimes adding chili peppers. Cacao seeds were so valuable that the Aztecs even used them as money. In the sixteenth century, the Spanish brought cacao to Europe, where people began adding sugar to make it sweeter. Solid chocolate bars, like the ones we eat today, came much later, in the eighteen hundreds."
+      }
+    ],
+    "prompt": "What change did Europeans make to chocolate?",
+    "options": [
+      {
+        "text": "They added chili peppers.",
+        "note": "Eso hacían los Maya y Aztecas."
+      },
+      {
+        "text": "They made solid bars immediately.",
+        "note": "Las barras llegaron mucho después (1800s)."
+      },
+      {
+        "text": "They added sugar.",
+        "note": ""
+      },
+      {
+        "text": "They stopped drinking it.",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 2,
+    "why": "'In Europe, people began **adding sugar** to make it sweeter.'",
+    "trap": "Relaciona cada cambio con su lugar y su época.",
+    "hint": "Hay varios cambios en distintas épocas. Escucha qué hicieron **los europeos**, no los mayas.",
+    "teach": [
+      "'the Spanish brought cacao to Europe, where people began **adding sugar** to make it sweeter.'",
+      "El cambio europeo fue el azúcar.",
+      "Error común: 'chili peppers' era de los mayas y aztecas. 'solid bars immediately' es falso: las barras llegaron mucho después."
+    ]
+  },
+  {
+    "id": "L62",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part A",
+    "topic": "Doble negativo",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "I don't think the bookstore will still be open this late."
+      },
+      {
+        "speaker": "M",
+        "text": "It's not unusual for it to stay open until ten."
+      }
+    ],
+    "prompt": "What does the man mean?",
+    "options": [
+      {
+        "text": "The bookstore is usually closed by now.",
+        "note": "Es lo contrario: 'not unusual' = normal."
+      },
+      {
+        "text": "The bookstore has unusual hours.",
+        "note": "Trampa: repite 'unusual'."
+      },
+      {
+        "text": "The bookstore is probably still open.",
+        "note": ""
+      },
+      {
+        "text": "The bookstore will open at ten.",
+        "note": "Dice que cierra a las diez, no que abre."
+      }
+    ],
+    "answer": 2,
+    "why": "'**Not unusual**' = normal, común. Es normal que cierre a las diez, así que **probablemente sigue abierta**.",
+    "trap": "Doble negativo (not + un-, not + never) = idea positiva. Muy típico del ITP.",
+    "hint": "Escucha 'not unusual': dos negaciones juntas. ¿Qué significa en positivo?",
+    "teach": [
+      "Ella cree que la librería ya cerró. Él: 'It's not unusual for it to stay open until ten.'",
+      "not + unusual = usual (normal). Es normal que esté abierta hasta las diez: probablemente sigue abierta.",
+      "Regla: dos negativos (not + un-) = idea positiva. Muy típico del ITP."
+    ]
+  },
+  {
+    "id": "L63",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part A",
+    "topic": "Wish (irreal)",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "How is your biology class going?"
+      },
+      {
+        "speaker": "M",
+        "text": "I wish I had signed up for the morning section of biology."
+      }
+    ],
+    "prompt": "What does the man mean?",
+    "options": [
+      {
+        "text": "He is in the morning section.",
+        "note": "'I wish I had...' significa que NO lo hizo."
+      },
+      {
+        "text": "He didn't register for the morning section.",
+        "note": ""
+      },
+      {
+        "text": "He will sign up for biology tomorrow.",
+        "note": "Habla del pasado."
+      },
+      {
+        "text": "He doesn't like biology.",
+        "note": "Le gusta lo suficiente para querer otra sección."
+      }
+    ],
+    "answer": 1,
+    "why": "'I wish I had + participio' = **lamento sobre el pasado**: no se inscribió en la sección de la mañana.",
+    "trap": "wish + had done = no lo hizo. wish + did = no lo hace ahora.",
+    "hint": "'I wish I had...' habla de algo que **no** pasó. Invierte la frase.",
+    "teach": [
+      "Él: 'I wish I **had signed up** for the morning section.'",
+      "wish + had + participio = lamenta algo que NO hizo. No se inscribió en la sección de la mañana.",
+      "Error común: 'He is in the morning section' es lo contrario. Siempre invierte las frases con wish."
+    ]
+  },
+  {
+    "id": "L64",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part A",
+    "topic": "Condicional irreal",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Are you ready for the quiz?"
+      },
+      {
+        "speaker": "W",
+        "text": "If I had known the quiz was today, I would have studied last night."
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "She didn't know about the quiz.",
+        "note": ""
+      },
+      {
+        "text": "She studied last night.",
+        "note": "'would have studied' = no estudió."
+      },
+      {
+        "text": "The quiz was canceled.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "She will study tonight.",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 0,
+    "why": "Tercer condicional = **lo contrario ocurrió**: no sabía del quiz y no estudió.",
+    "trap": "If + had + participio: invierte ambas partes para saber qué pasó en realidad.",
+    "hint": "'If I had known...' es irreal: dice lo contrario de lo que pasó. ¿Sabía del examen?",
+    "teach": [
+      "Ella: 'If I had known the quiz was today, I would have studied last night.'",
+      "Condicional irreal: invierte las dos partes. No sabía del examen, así que no estudió.",
+      "Error común: 'She studied last night' es la lectura literal de la segunda parte."
+    ]
+  },
+  {
+    "id": "L65",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part A",
+    "topic": "Acuerdo con neither",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "I can't stand waiting in long lines."
+      },
+      {
+        "speaker": "W",
+        "text": "Neither can I."
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "She doesn't mind waiting.",
+        "note": "Es lo contrario."
+      },
+      {
+        "text": "She can't stand up.",
+        "note": "Trampa literal: 'can't stand' = no soportar."
+      },
+      {
+        "text": "She disagrees with the man.",
+        "note": "'Neither can I' es acuerdo."
+      },
+      {
+        "text": "She also dislikes waiting in lines.",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'Neither can I' = **yo tampoco** (puedo soportarlo). Está de acuerdo.",
+    "trap": "So do I / So am I = yo también. Neither do I / Neither can I = yo tampoco.",
+    "hint": "'Neither can I' responde a algo negativo. ¿Está de acuerdo o en desacuerdo?",
+    "teach": [
+      "Él: 'I can't stand waiting in long lines.' Ella: 'Neither can I.'",
+      "'Neither can I' = yo tampoco. Ella tampoco soporta esperar.",
+      "Error común: 'She can't stand up' toma 'stand' literal."
+    ]
+  },
+  {
+    "id": "L66",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part A",
+    "topic": "Sorpresa",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Did you know that Jack got an A on the physics exam?"
+      },
+      {
+        "speaker": "M",
+        "text": "Jack? He hardly ever comes to class."
+      }
+    ],
+    "prompt": "What does the man imply?",
+    "options": [
+      {
+        "text": "Jack always comes to class.",
+        "note": "'hardly ever' = casi nunca."
+      },
+      {
+        "text": "He is surprised that Jack did so well.",
+        "note": ""
+      },
+      {
+        "text": "Jack failed the exam.",
+        "note": "La mujer dice que sacó A."
+      },
+      {
+        "text": "He didn't take the physics exam.",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 1,
+    "why": "Si Jack casi nunca va a clase, al hombre le **sorprende** que haya sacado A.",
+    "trap": "Repetir un nombre con tono de pregunta (Jack?) = sorpresa.",
+    "hint": "El hombre repite el nombre como pregunta y da un dato. ¿Qué emoción muestra?",
+    "teach": [
+      "Ella: Jack sacó A. Él: 'Jack? He hardly ever comes to class.'",
+      "Repetir el nombre como pregunta = sorpresa. Además, casi nunca va a clase: no esperaba que le fuera bien.",
+      "Error común: 'Jack failed' contradice la información de ella."
+    ]
+  },
+  {
+    "id": "L67",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part A",
+    "topic": "Casi negativo",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Were there many people at the guest lecture?"
+      },
+      {
+        "speaker": "W",
+        "text": "Hardly anyone came."
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "The lecture was very crowded.",
+        "note": "Es lo contrario."
+      },
+      {
+        "text": "It was hard to get to the lecture.",
+        "note": "Trampa: 'hardly' no significa 'difícil'."
+      },
+      {
+        "text": "Very few people attended.",
+        "note": ""
+      },
+      {
+        "text": "Nobody knew about the lecture.",
+        "note": "No da la razón."
+      }
+    ],
+    "answer": 2,
+    "why": "'**Hardly anyone**' = casi nadie.",
+    "trap": "hardly, scarcely, barely = casi no. No significan 'difícilmente' en el sentido de esfuerzo.",
+    "hint": "'Hardly anyone' = casi nadie. Cuidado con 'hard' = difícil.",
+    "teach": [
+      "Ella: 'Hardly anyone came.'",
+      "hardly anyone = casi nadie. Fue muy poca gente.",
+      "Error común: 'hard to get to' confunde hardly con hard (difícil). 'Nobody' exagera: 'hardly' = casi, no cero."
+    ]
+  },
+  {
+    "id": "L68",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part A",
+    "topic": "Causativo",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Your car looks great."
+      },
+      {
+        "speaker": "M",
+        "text": "Thanks. I had it painted last week."
+      }
+    ],
+    "prompt": "What does the man mean?",
+    "options": [
+      {
+        "text": "Someone painted his car for him.",
+        "note": ""
+      },
+      {
+        "text": "He painted the car himself.",
+        "note": "'had it painted' = otra persona lo hizo."
+      },
+      {
+        "text": "He is going to paint the car.",
+        "note": "Ya está hecho: last week."
+      },
+      {
+        "text": "He bought a new car.",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 0,
+    "why": "'**Have something done**' = pagar o pedir a alguien que lo haga.",
+    "trap": "I had my hair cut / my car fixed = otra persona lo hizo.",
+    "hint": "'I had it painted' tiene una estructura especial: ¿él lo pintó o alguien más?",
+    "teach": [
+      "Él: 'I **had it painted** last week.'",
+      "have + objeto + participio = otra persona lo hizo por él.",
+      "Error común: 'He painted the car himself' es lo que parece, pero la estructura causativa dice lo contrario."
+    ]
+  },
+  {
+    "id": "L69",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part A",
+    "topic": "Expectativa",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "I thought the play would be boring."
+      },
+      {
+        "speaker": "W",
+        "text": "So did I, but it turned out to be wonderful."
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "She found the play boring.",
+        "note": "'turned out to be wonderful' = resultó maravillosa."
+      },
+      {
+        "text": "She didn't see the play.",
+        "note": "Sí la vio."
+      },
+      {
+        "text": "She disagrees with the man's opinion before the play.",
+        "note": "'So did I' = ella pensaba lo mismo."
+      },
+      {
+        "text": "She was surprised that she enjoyed the play.",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'So did I' = yo también pensé que sería aburrida. 'But it turned out...' = **resultó** buena: fue una sorpresa.",
+    "trap": "turn out = resultar. Expectativa vs. realidad.",
+    "hint": "Escucha 'turned out to be'. Compara lo que esperaba con lo que pasó.",
+    "teach": [
+      "Él pensaba que sería aburrida. Ella: 'So did I, but it **turned out** to be wonderful.'",
+      "'So did I' = yo también lo pensaba. 'turned out' = resultó. Le sorprendió que le gustara.",
+      "Compara expectativa (boring) con realidad (wonderful)."
+    ]
+  },
+  {
+    "id": "L70",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part A",
+    "topic": "Idiom",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "You look upset."
+      },
+      {
+        "speaker": "W",
+        "text": "My roommate left dirty dishes in the sink again. That's the last straw!"
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "She will wash the dishes.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "She won't tolerate the situation anymore.",
+        "note": ""
+      },
+      {
+        "text": "She needs a straw for her drink.",
+        "note": "Trampa literal."
+      },
+      {
+        "text": "Her roommate is very clean.",
+        "note": "Es lo contrario."
+      }
+    ],
+    "answer": 1,
+    "why": "'**That's the last straw**' = es el colmo, ya no lo soporto.",
+    "trap": "Idioms de enojo: the last straw, I've had it, I'm fed up.",
+    "hint": "'That's the last straw' es un idiom de enojo. ¿Va a seguir tolerando la situación?",
+    "teach": [
+      "Ella: 'My roommate left dirty dishes in the sink again. That's the last straw!'",
+      "Idiom: es lo último que aguanto. Ya no tolerará la situación.",
+      "Error común: 'She needs a straw' es literal."
+    ]
+  },
+  {
+    "id": "L71",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part A",
+    "topic": "Comparativo negativo",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "How was your vacation in Oaxaca?"
+      },
+      {
+        "speaker": "W",
+        "text": "It couldn't have been better."
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "Her vacation was excellent.",
+        "note": ""
+      },
+      {
+        "text": "Her vacation could have been better.",
+        "note": "Trampa: suena igual, pero 'couldn't' = imposible mejorar."
+      },
+      {
+        "text": "She couldn't go on vacation.",
+        "note": "Sí fue."
+      },
+      {
+        "text": "The weather was bad.",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 0,
+    "why": "'**It couldn't have been better**' = imposible que fuera mejor: fue excelente.",
+    "trap": "couldn't be better / couldn't agree more = máximo positivo.",
+    "hint": "'It couldn't have been better' = no podría haber sido mejor. ¿Fue buena o mala?",
+    "teach": [
+      "Él pregunta por sus vacaciones. Ella: 'It couldn't have been better.'",
+      "= no podría haber sido mejor: fue excelente.",
+      "Error común: 'could have been better' quita la negación y cambia todo el sentido."
+    ]
+  },
+  {
+    "id": "L72",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part A",
+    "topic": "Not until",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Has Professor Kim graded our essays yet?"
+      },
+      {
+        "speaker": "M",
+        "text": "Not until the end of the week."
+      }
+    ],
+    "prompt": "What does the man mean?",
+    "options": [
+      {
+        "text": "The essays are already graded.",
+        "note": "'Not until' = todavía no."
+      },
+      {
+        "text": "The professor won't grade the essays.",
+        "note": "Sí los calificará, más tarde."
+      },
+      {
+        "text": "The essays will be graded later.",
+        "note": ""
+      },
+      {
+        "text": "The essays are due at the end of the week.",
+        "note": "Trampa: la fecha es de la calificación, no de la entrega."
+      }
+    ],
+    "answer": 2,
+    "why": "'Not until the end of the week' = **no antes del fin de semana**: los calificará después.",
+    "trap": "Not until X = no antes de X.",
+    "hint": "'Not until the end of the week' = no antes del fin de semana. ¿Ya están calificados?",
+    "teach": [
+      "Ella pregunta si ya calificó. Él: 'Not until the end of the week.'",
+      "= no antes del fin de semana: las calificará después.",
+      "Error común: 'due at the end of the week' confunde calificar con entregar."
+    ]
+  },
+  {
+    "id": "L73",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part A",
+    "topic": "Otherwise",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Should we take a taxi to the airport?"
+      },
+      {
+        "speaker": "W",
+        "text": "We'd never make it on time otherwise."
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "They have plenty of time.",
+        "note": "Es lo contrario."
+      },
+      {
+        "text": "The taxi will be too slow.",
+        "note": "Es lo contrario."
+      },
+      {
+        "text": "They already missed the flight.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "They should take a taxi.",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'Otherwise' = si no (tomamos el taxi). Sin taxi no llegan: **sí deben tomarlo**.",
+    "trap": "otherwise = de lo contrario. Reconstruye la condición completa.",
+    "hint": "'otherwise' = de lo contrario. Reconstruye: si NO toman el taxi, ¿qué pasa?",
+    "teach": [
+      "Él pregunta si toman taxi. Ella: 'We'd never make it on time **otherwise**.'",
+      "otherwise = si no lo hacemos. Sin taxi no llegarían: deben tomar el taxi.",
+      "Reconstruye la condición completa: 'If we don't take a taxi, we'll never make it on time.'"
+    ]
+  },
+  {
+    "id": "L74",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part C",
+    "topic": "Tema principal",
+    "lines": [
+      {
+        "speaker": "P",
+        "text": "In today's lecture, we'll look at one of the biggest engineering projects of the nineteenth century: the first transcontinental railroad in the United States. Before it was built, traveling from the East Coast to California could take several months, either by wagon across the continent or by ship around South America. In 1863, two companies began building toward each other. The Central Pacific started in Sacramento, California, and built east through the steep Sierra Nevada mountains. Much of this difficult work was done by thousands of Chinese immigrant workers. Meanwhile, the Union Pacific built west from Nebraska across the Great Plains. In May 1869, the two lines finally met at Promontory Summit, in Utah. After that, a trip across the country took only about a week. The railroad helped settle the West, but it also brought serious problems for Native American communities, whose lands it crossed."
+      }
+    ],
+    "prompt": "What is the lecture mainly about?",
+    "options": [
+      {
+        "text": "The history of Chinese immigration",
+        "note": "Es un detalle de la construcción."
+      },
+      {
+        "text": "The building of the first transcontinental railroad",
+        "note": ""
+      },
+      {
+        "text": "Life on the Great Plains",
+        "note": "Solo se menciona como ruta."
+      },
+      {
+        "text": "Travel by ship around South America",
+        "note": "Es el contexto anterior al tren."
+      }
+    ],
+    "answer": 1,
+    "why": "'We'll look at... **the first transcontinental railroad**.'",
+    "trap": "Las opciones incorrectas suelen ser detalles verdaderos de la charla.",
+    "hint": "Tema de la clase: el profesor lo anuncia al inicio con 'we'll look at...'.",
+    "teach": [
+      "Inicio: 'we'll look at... **the first transcontinental railroad** in the United States.'",
+      "Todo lo demás es la construcción: quiénes, dónde, cuándo y efectos.",
+      "Error común: los inmigrantes chinos y las Grandes Llanuras son detalles verdaderos de la charla, pero no el tema."
+    ]
+  },
+  {
+    "id": "L75",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part C",
+    "topic": "Detalle",
+    "lines": [
+      {
+        "speaker": "P",
+        "text": "In today's lecture, we'll look at one of the biggest engineering projects of the nineteenth century: the first transcontinental railroad in the United States. Before it was built, traveling from the East Coast to California could take several months, either by wagon across the continent or by ship around South America. In 1863, two companies began building toward each other. The Central Pacific started in Sacramento, California, and built east through the steep Sierra Nevada mountains. Much of this difficult work was done by thousands of Chinese immigrant workers. Meanwhile, the Union Pacific built west from Nebraska across the Great Plains. In May 1869, the two lines finally met at Promontory Summit, in Utah. After that, a trip across the country took only about a week. The railroad helped settle the West, but it also brought serious problems for Native American communities, whose lands it crossed."
+      }
+    ],
+    "prompt": "Where did the two railroad lines meet?",
+    "options": [
+      {
+        "text": "In Sacramento",
+        "note": "Ahí empezó la Central Pacific."
+      },
+      {
+        "text": "In Nebraska",
+        "note": "Ahí empezó la Union Pacific."
+      },
+      {
+        "text": "In the Sierra Nevada",
+        "note": "Es por donde construyó la Central Pacific."
+      },
+      {
+        "text": "In Utah",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'The two lines finally met at Promontory Summit, **in Utah**.'",
+    "trap": "Varios lugares en el audio: anota cada uno con su función.",
+    "hint": "Escucha los lugares: hay varios. ¿Dónde se **encontraron** las dos líneas?",
+    "teach": [
+      "'In May 1869, the two lines finally met at Promontory Summit, **in Utah**.'",
+      "Sacramento y Nebraska fueron los puntos de inicio, no el encuentro.",
+      "Regla: cuando se mencionan varios lugares, conecta cada uno con su función (inicio, encuentro)."
+    ]
+  },
+  {
+    "id": "L76",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part C",
+    "topic": "Detalle",
+    "lines": [
+      {
+        "speaker": "P",
+        "text": "In today's lecture, we'll look at one of the biggest engineering projects of the nineteenth century: the first transcontinental railroad in the United States. Before it was built, traveling from the East Coast to California could take several months, either by wagon across the continent or by ship around South America. In 1863, two companies began building toward each other. The Central Pacific started in Sacramento, California, and built east through the steep Sierra Nevada mountains. Much of this difficult work was done by thousands of Chinese immigrant workers. Meanwhile, the Union Pacific built west from Nebraska across the Great Plains. In May 1869, the two lines finally met at Promontory Summit, in Utah. After that, a trip across the country took only about a week. The railroad helped settle the West, but it also brought serious problems for Native American communities, whose lands it crossed."
+      }
+    ],
+    "prompt": "According to the professor, who did much of the work for the Central Pacific?",
+    "options": [
+      {
+        "text": "Chinese immigrant workers",
+        "note": ""
+      },
+      {
+        "text": "Native American communities",
+        "note": "Fueron afectados, no trabajadores."
+      },
+      {
+        "text": "Farmers from Nebraska",
+        "note": "No lo dice."
+      },
+      {
+        "text": "Soldiers",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 0,
+    "why": "'Much of this difficult work was done by thousands of **Chinese immigrant workers**.'",
+    "trap": "Relaciona cada grupo con lo que hizo o lo que le pasó.",
+    "hint": "Hay varios grupos de personas en la charla. Conecta cada grupo con lo que hizo o lo que le pasó.",
+    "teach": [
+      "'Much of this difficult work was done by thousands of **Chinese immigrant workers**.'",
+      "'this work' se refiere a la construcción del Central Pacific en la Sierra Nevada.",
+      "Error común: 'Native American communities' sí se mencionan, pero como afectados, no como trabajadores."
+    ]
+  },
+  {
+    "id": "L77",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part C",
+    "topic": "Efecto",
+    "lines": [
+      {
+        "speaker": "P",
+        "text": "In today's lecture, we'll look at one of the biggest engineering projects of the nineteenth century: the first transcontinental railroad in the United States. Before it was built, traveling from the East Coast to California could take several months, either by wagon across the continent or by ship around South America. In 1863, two companies began building toward each other. The Central Pacific started in Sacramento, California, and built east through the steep Sierra Nevada mountains. Much of this difficult work was done by thousands of Chinese immigrant workers. Meanwhile, the Union Pacific built west from Nebraska across the Great Plains. In May 1869, the two lines finally met at Promontory Summit, in Utah. After that, a trip across the country took only about a week. The railroad helped settle the West, but it also brought serious problems for Native American communities, whose lands it crossed."
+      }
+    ],
+    "prompt": "According to the professor, how did the railroad change travel across the country?",
+    "options": [
+      {
+        "text": "It made travel more expensive.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "It replaced ships to Europe.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "It reduced the trip from months to about a week.",
+        "note": ""
+      },
+      {
+        "text": "It made the trip slightly faster.",
+        "note": "Fue un cambio enorme, no ligero."
+      }
+    ],
+    "answer": 2,
+    "why": "Antes: 'several months'. Después: 'only **about a week**'.",
+    "trap": "Preguntas de cambio: compara el antes y el después.",
+    "hint": "Compara el **antes** y el **después** del ferrocarril.",
+    "teach": [
+      "Antes: 'could take several **months**'. Después: 'took only about a **week**'.",
+      "De meses a una semana: un cambio enorme.",
+      "Error común: 'slightly faster' minimiza el cambio. Compara antes y después con precisión."
+    ]
+  },
+  {
+    "id": "L78",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part C",
+    "topic": "Tema principal",
+    "lines": [
+      {
+        "speaker": "P",
+        "text": "Let's turn now to the Dust Bowl, a disaster that hit the southern Great Plains of the United States during the 1930s. For years, farmers in the region had plowed up the native grasses to plant wheat. Those grasses had deep roots that held the soil in place. When a long drought arrived, the crops died, and nothing was left to protect the dry soil. Strong winds picked it up and created enormous dust storms. People called them black blizzards, because they could turn day into night. Thousands of families lost their farms, and many moved west to California looking for work. In response, the federal government created the Soil Conservation Service in 1935. It taught farmers new methods, such as rotating crops and planting rows of trees to slow the wind. These practices are still used today."
+      }
+    ],
+    "prompt": "What is the main topic of the talk?",
+    "options": [
+      {
+        "text": "How to grow wheat",
+        "note": "Solo es un detalle."
+      },
+      {
+        "text": "Life in California in the 1930s",
+        "note": "Solo se menciona la migración."
+      },
+      {
+        "text": "The causes and effects of the Dust Bowl",
+        "note": ""
+      },
+      {
+        "text": "The history of the federal government",
+        "note": "Solo menciona una agencia."
+      }
+    ],
+    "answer": 2,
+    "why": "Explica por qué ocurrió (pastos arados + sequía), qué pasó y cómo se respondió.",
+    "trap": "Causa + efecto + solución = tema 'causes and effects'.",
+    "hint": "La charla tiene causa, consecuencias y solución. ¿Qué opción resume todo?",
+    "teach": [
+      "La charla tiene: causa (quitaron las hierbas + sequía), efecto (tormentas, familias que se van) y respuesta del gobierno.",
+      "Eso es 'causes and effects' del Dust Bowl.",
+      "Error común: 'Life in California' es solo una consecuencia mencionada una vez."
+    ]
+  },
+  {
+    "id": "L79",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part C",
+    "topic": "Causa",
+    "lines": [
+      {
+        "speaker": "P",
+        "text": "Let's turn now to the Dust Bowl, a disaster that hit the southern Great Plains of the United States during the 1930s. For years, farmers in the region had plowed up the native grasses to plant wheat. Those grasses had deep roots that held the soil in place. When a long drought arrived, the crops died, and nothing was left to protect the dry soil. Strong winds picked it up and created enormous dust storms. People called them black blizzards, because they could turn day into night. Thousands of families lost their farms, and many moved west to California looking for work. In response, the federal government created the Soil Conservation Service in 1935. It taught farmers new methods, such as rotating crops and planting rows of trees to slow the wind. These practices are still used today."
+      }
+    ],
+    "prompt": "According to the professor, why was the soil easily blown away?",
+    "options": [
+      {
+        "text": "The native grasses that held it had been removed.",
+        "note": ""
+      },
+      {
+        "text": "There was too much rain.",
+        "note": "Hubo sequía, no lluvia."
+      },
+      {
+        "text": "Too many trees had been planted.",
+        "note": "Los árboles fueron la solución."
+      },
+      {
+        "text": "The wheat roots were too deep.",
+        "note": "Las raíces profundas eran de los pastos nativos."
+      }
+    ],
+    "answer": 0,
+    "why": "Los pastos nativos con **raíces profundas** sostenían el suelo; al ararlos y llegar la sequía, el suelo quedó desprotegido.",
+    "trap": "Cuidado con opciones que cambian de lugar un dato (deep roots).",
+    "hint": "Escucha qué hacían las hierbas nativas y qué hicieron los granjeros con ellas.",
+    "teach": [
+      "'farmers had plowed up the native grasses... Those grasses had deep roots that held the soil in place.'",
+      "Sin esas hierbas, nada sostenía el suelo y el viento se lo llevó.",
+      "Error común: 'The wheat roots were too deep' cambia de lugar el dato: las raíces profundas eran de las hierbas, no del trigo."
+    ]
+  },
+  {
+    "id": "L80",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part C",
+    "topic": "Vocabulario en contexto",
+    "lines": [
+      {
+        "speaker": "P",
+        "text": "Let's turn now to the Dust Bowl, a disaster that hit the southern Great Plains of the United States during the 1930s. For years, farmers in the region had plowed up the native grasses to plant wheat. Those grasses had deep roots that held the soil in place. When a long drought arrived, the crops died, and nothing was left to protect the dry soil. Strong winds picked it up and created enormous dust storms. People called them black blizzards, because they could turn day into night. Thousands of families lost their farms, and many moved west to California looking for work. In response, the federal government created the Soil Conservation Service in 1935. It taught farmers new methods, such as rotating crops and planting rows of trees to slow the wind. These practices are still used today."
+      }
+    ],
+    "prompt": "Why were the storms called 'black blizzards'?",
+    "options": [
+      {
+        "text": "They happened in winter.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "They brought snow.",
+        "note": "Trampa: blizzard normalmente es tormenta de nieve."
+      },
+      {
+        "text": "They happened only at night.",
+        "note": "Dice que convertían el día en noche."
+      },
+      {
+        "text": "They were so dark they could turn day into night.",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'They could **turn day into night**': por eso 'black'.",
+    "trap": "El hablante explica el nombre justo después: escucha el 'because'.",
+    "hint": "El hablante explica el nombre justo después de decirlo. Escucha el **because**.",
+    "teach": [
+      "'People called them black blizzards, **because** they could turn day into night.'",
+      "La explicación sigue al 'because': eran tan oscuras que hacían de día noche.",
+      "Error común: 'They brought snow' interpreta 'blizzard' (tormenta de nieve) literal."
+    ]
+  },
+  {
+    "id": "L81",
+    "section": "listening",
+    "level": "hard",
+    "part": "Part C",
+    "topic": "Detalle",
+    "lines": [
+      {
+        "speaker": "P",
+        "text": "Let's turn now to the Dust Bowl, a disaster that hit the southern Great Plains of the United States during the 1930s. For years, farmers in the region had plowed up the native grasses to plant wheat. Those grasses had deep roots that held the soil in place. When a long drought arrived, the crops died, and nothing was left to protect the dry soil. Strong winds picked it up and created enormous dust storms. People called them black blizzards, because they could turn day into night. Thousands of families lost their farms, and many moved west to California looking for work. In response, the federal government created the Soil Conservation Service in 1935. It taught farmers new methods, such as rotating crops and planting rows of trees to slow the wind. These practices are still used today."
+      }
+    ],
+    "prompt": "What did the Soil Conservation Service teach farmers to do?",
+    "options": [
+      {
+        "text": "Move to California",
+        "note": "Eso hicieron muchas familias, no fue una enseñanza."
+      },
+      {
+        "text": "Rotate crops and plant trees",
+        "note": ""
+      },
+      {
+        "text": "Plow more land",
+        "note": "Eso causó el problema."
+      },
+      {
+        "text": "Stop growing food",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 1,
+    "why": "'New methods, such as **rotating crops** and **planting rows of trees** to slow the wind.'",
+    "trap": "such as = la respuesta viene en forma de ejemplos.",
+    "hint": "Escucha 'such as': la respuesta viene como ejemplos.",
+    "teach": [
+      "'It taught farmers new methods, **such as** rotating crops and planting rows of trees.'",
+      "'such as' = la respuesta viene como ejemplos: rotar cultivos y plantar árboles.",
+      "Error común: 'Move to California' es lo que hicieron muchas familias, no lo que enseñó el gobierno."
+    ]
+  },
+  {
+    "id": "XL1",
+    "section": "listening",
+    "level": "exam",
+    "part": "Part A",
+    "topic": "Idiom de acuerdo",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "I can't believe how much reading the professor assigned for this weekend."
+      },
+      {
+        "speaker": "M",
+        "text": "Tell me about it. I'll be in the library until Sunday night."
+      }
+    ],
+    "prompt": "What does the man mean?",
+    "options": [
+      {
+        "text": "He wants the woman to describe the assignment.",
+        "note": "Trampa: interpreta 'tell me about it' literalmente."
+      },
+      {
+        "text": "He also has a lot of work to do.",
+        "note": ""
+      },
+      {
+        "text": "He will meet the professor in the library.",
+        "note": "Mezcla palabras oídas."
+      },
+      {
+        "text": "He has already finished the reading.",
+        "note": "Contradice 'until Sunday night'."
+      }
+    ],
+    "answer": 1,
+    "why": "'Tell me about it' = **ya lo sé, a mí también me pasa**.",
+    "trap": "Los idioms casi nunca significan lo literal.",
+    "hint": "'Tell me about it' no es una petición. Escucha lo que dice después."
+  },
+  {
+    "id": "XL2",
+    "section": "listening",
+    "level": "exam",
+    "part": "Part A",
+    "topic": "Consejo indirecto",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Do you think I should take the job at the bank?"
+      },
+      {
+        "speaker": "W",
+        "text": "I'd think twice if I were you. The hours are pretty long."
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "He should apply at two banks.",
+        "note": "Trampa con 'twice'."
+      },
+      {
+        "text": "She wants to work at the bank too.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "He should consider the decision carefully.",
+        "note": ""
+      },
+      {
+        "text": "He should accept the job right away.",
+        "note": "Lo contrario."
+      }
+    ],
+    "answer": 2,
+    "why": "'I'd think twice' = **piénsalo bien, tengo dudas**.",
+    "trap": "think twice = reconsiderar.",
+    "hint": "'If I were you' introduce un consejo. ¿Es a favor o en contra?"
+  },
+  {
+    "id": "XL3",
+    "section": "listening",
+    "level": "exam",
+    "part": "Part A",
+    "topic": "Condicional irreal",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Did you finish the chemistry lab report?"
+      },
+      {
+        "speaker": "M",
+        "text": "I would have if my computer hadn't crashed."
+      }
+    ],
+    "prompt": "What does the man mean?",
+    "options": [
+      {
+        "text": "He was not able to finish the report.",
+        "note": ""
+      },
+      {
+        "text": "He finished it on a different computer.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "His computer is working well now.",
+        "note": "Lo contrario."
+      },
+      {
+        "text": "He doesn't have a report to write.",
+        "note": "Sí lo tiene."
+      }
+    ],
+    "answer": 0,
+    "why": "'I would have (finished) if...hadn't' = **no lo terminó**.",
+    "trap": "would have + if hadn't = lo contrario pasó.",
+    "hint": "Condicional en pasado: dice lo que NO pasó."
+  },
+  {
+    "id": "XL4",
+    "section": "listening",
+    "level": "exam",
+    "part": "Part A",
+    "topic": "Rechazo formal",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Professor Lee, could I turn in my paper on Monday instead of Friday?"
+      },
+      {
+        "speaker": "W",
+        "text": "I'm afraid that's out of the question."
+      }
+    ],
+    "prompt": "What does the professor mean?",
+    "options": [
+      {
+        "text": "She has a question about his paper.",
+        "note": "Trampa con 'question'."
+      },
+      {
+        "text": "She is afraid he won't finish it.",
+        "note": "Trampa con 'afraid'."
+      },
+      {
+        "text": "He may turn it in on Monday.",
+        "note": "Lo contrario."
+      },
+      {
+        "text": "She won't accept the paper late.",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'Out of the question' = **imposible**.",
+    "trap": "Los distractores repiten palabras que oíste (question, afraid).",
+    "hint": "'out of the question' es una forma educada de decir no."
+  },
+  {
+    "id": "XL5",
+    "section": "listening",
+    "level": "exam",
+    "part": "Part A",
+    "topic": "Queja implícita",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "The cafeteria is serving pizza again."
+      },
+      {
+        "speaker": "M",
+        "text": "That's the third time this week. I'm starting to get tired of it."
+      }
+    ],
+    "prompt": "What does the man imply?",
+    "options": [
+      {
+        "text": "He is too tired to eat.",
+        "note": "Trampa con 'tired'."
+      },
+      {
+        "text": "He would like the cafeteria to serve something else.",
+        "note": ""
+      },
+      {
+        "text": "He has eaten pizza only once this week.",
+        "note": "Contradice 'third time'."
+      },
+      {
+        "text": "He goes to the cafeteria three times a day.",
+        "note": "Mezcla números."
+      }
+    ],
+    "answer": 1,
+    "why": "'Get tired of' = **aburrirse de algo**. Quiere otra comida.",
+    "trap": "tired of ≠ tired. Una palabra puede cambiar el sentido.",
+    "hint": "'tired of' no es lo mismo que cansado."
+  },
+  {
+    "id": "XL6",
+    "section": "listening",
+    "level": "exam",
+    "part": "Part A",
+    "topic": "Plan cancelado",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "I heard you're moving off campus next semester."
+      },
+      {
+        "speaker": "W",
+        "text": "That was the plan, but the rent turned out to be more than I could afford."
+      }
+    ],
+    "prompt": "What can be inferred about the woman?",
+    "options": [
+      {
+        "text": "She will probably stay on campus.",
+        "note": ""
+      },
+      {
+        "text": "She has already found an apartment.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "She is moving next semester.",
+        "note": "Era el plan, ya no."
+      },
+      {
+        "text": "Her campus housing became more expensive.",
+        "note": "Habla del alquiler fuera del campus."
+      }
+    ],
+    "answer": 0,
+    "why": "'That was the plan, but...' = **ya no lo hará**.",
+    "trap": "'That was the plan' / 'I was going to' = no va a pasar.",
+    "hint": "'That was the plan' está en pasado. ¿Sigue en pie?"
+  },
+  {
+    "id": "XL7",
+    "section": "listening",
+    "level": "exam",
+    "part": "Part A",
+    "topic": "Rechazo con razón",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Can you give me a ride to the airport tomorrow morning?"
+      },
+      {
+        "speaker": "M",
+        "text": "I'd be glad to, but my car is in the shop until Thursday."
+      }
+    ],
+    "prompt": "What does the man mean?",
+    "options": [
+      {
+        "text": "He is going shopping on Thursday.",
+        "note": "Trampa: 'in the shop' = en el taller."
+      },
+      {
+        "text": "He will take her to the airport.",
+        "note": "Lo que dice después de 'but' lo niega."
+      },
+      {
+        "text": "He can't drive her to the airport.",
+        "note": ""
+      },
+      {
+        "text": "He works at a car repair shop.",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 2,
+    "why": "'In the shop' = **en el taller**. No tiene coche.",
+    "trap": "Lo importante viene después de 'but'.",
+    "hint": "Escucha lo que viene después de 'but'."
+  },
+  {
+    "id": "XL8",
+    "section": "listening",
+    "level": "exam",
+    "part": "Part A",
+    "topic": "Elogio con negación",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "How did your interview go?"
+      },
+      {
+        "speaker": "W",
+        "text": "I couldn't have asked for a better one."
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "She didn't ask any questions.",
+        "note": "Trampa con 'asked'."
+      },
+      {
+        "text": "She wanted a better interview.",
+        "note": "Lo contrario."
+      },
+      {
+        "text": "She will have another interview.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "The interview went very well.",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'Couldn't have asked for better' = **fue perfecto**.",
+    "trap": "Negativo + comparativo (couldn't be better) = lo máximo.",
+    "hint": "Una negación con 'better' puede ser muy positiva."
+  },
+  {
+    "id": "XL9",
+    "section": "listening",
+    "level": "exam",
+    "part": "Part A",
+    "topic": "So did I",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "I thought you were going to the conference in Chicago."
+      },
+      {
+        "speaker": "M",
+        "text": "So did I, until my flight was canceled."
+      }
+    ],
+    "prompt": "What does the man mean?",
+    "options": [
+      {
+        "text": "He is flying to Chicago tonight.",
+        "note": "Su vuelo se canceló."
+      },
+      {
+        "text": "He didn't go to the conference.",
+        "note": ""
+      },
+      {
+        "text": "The conference was canceled.",
+        "note": "Se canceló el vuelo, no la conferencia."
+      },
+      {
+        "text": "He thought the woman was going.",
+        "note": "Trampa con 'so did I'."
+      }
+    ],
+    "answer": 1,
+    "why": "'So did I (think so), until...' = **pensaba ir, pero no fue**.",
+    "trap": "Distingue qué se canceló: el vuelo, no la conferencia.",
+    "hint": "'So did I' = yo también lo pensaba. ¿Qué cambió?"
+  },
+  {
+    "id": "XL10",
+    "section": "listening",
+    "level": "exam",
+    "part": "Part A",
+    "topic": "Inferencia sobre tercero",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "This is the last time I lend Steve my notes."
+      },
+      {
+        "speaker": "W",
+        "text": "Did he lose them again?"
+      }
+    ],
+    "prompt": "What can be inferred about Steve?",
+    "options": [
+      {
+        "text": "He has lost the man's notes before.",
+        "note": ""
+      },
+      {
+        "text": "He lends his notes to the woman.",
+        "note": "Al revés."
+      },
+      {
+        "text": "He takes very good notes.",
+        "note": "No se dice."
+      },
+      {
+        "text": "He will return the notes soon.",
+        "note": "Contradice 'lose'."
+      }
+    ],
+    "answer": 0,
+    "why": "'Again' revela que **ya había pasado antes**.",
+    "trap": "Palabras como again, still, already esconden la inferencia.",
+    "hint": "Una sola palabra de la mujer revela la historia."
+  },
+  {
+    "id": "XL11",
+    "section": "listening",
+    "level": "exam",
+    "part": "Part A",
+    "topic": "Necesidad",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Are you coming to the review session tonight?"
+      },
+      {
+        "speaker": "M",
+        "text": "I've got no choice. I'm way behind in that class."
+      }
+    ],
+    "prompt": "What does the man mean?",
+    "options": [
+      {
+        "text": "He can't come because he's behind schedule.",
+        "note": "Lo contrario."
+      },
+      {
+        "text": "He doesn't have to choose a class.",
+        "note": "Trampa con 'choice'."
+      },
+      {
+        "text": "He has to attend because he needs help.",
+        "note": ""
+      },
+      {
+        "text": "He has already reviewed the material.",
+        "note": "Dice que va atrasado."
+      }
+    ],
+    "answer": 2,
+    "why": "'No choice' + 'way behind' = **tiene que ir porque va atrasado**.",
+    "trap": "way behind = muy atrasado.",
+    "hint": "Une las dos ideas: no tiene opción + va atrasado."
+  },
+  {
+    "id": "XL12",
+    "section": "listening",
+    "level": "exam",
+    "part": "Part A",
+    "topic": "Sugerencia",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "The bookstore is out of the textbook for our biology class."
+      },
+      {
+        "speaker": "W",
+        "text": "Why don't you check the library's reserve desk?"
+      }
+    ],
+    "prompt": "What does the woman suggest the man do?",
+    "options": [
+      {
+        "text": "Buy the book at another bookstore.",
+        "note": "No lo sugiere."
+      },
+      {
+        "text": "Look for the book at the library.",
+        "note": ""
+      },
+      {
+        "text": "Take a different biology class.",
+        "note": "No lo sugiere."
+      },
+      {
+        "text": "Ask the professor for a copy.",
+        "note": "No lo sugiere."
+      }
+    ],
+    "answer": 1,
+    "why": "'Why don't you...?' = **sugerencia**: buscarlo en la biblioteca.",
+    "trap": "Why don't you / How about / You might = sugerencia.",
+    "hint": "'Why don't you...' no es una pregunta real."
+  },
+  {
+    "id": "XL13",
+    "section": "listening",
+    "level": "exam",
+    "part": "Part A",
+    "topic": "Escepticismo",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Jack said he'd help us paint the apartment this weekend."
+      },
+      {
+        "speaker": "M",
+        "text": "I'll believe it when I see it."
+      }
+    ],
+    "prompt": "What does the man mean?",
+    "options": [
+      {
+        "text": "He will see Jack this weekend.",
+        "note": "Trampa literal."
+      },
+      {
+        "text": "He believes Jack paints well.",
+        "note": "Trampa con 'believe'."
+      },
+      {
+        "text": "He wants to see the apartment.",
+        "note": "Trampa con 'see'."
+      },
+      {
+        "text": "He doubts that Jack will help.",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'I'll believe it when I see it' = **no lo creo**.",
+    "trap": "Frases de duda: I'll believe it when I see it / That'll be the day.",
+    "hint": "Es una frase hecha de duda."
+  },
+  {
+    "id": "XL14",
+    "section": "listening",
+    "level": "exam",
+    "part": "Part A",
+    "topic": "Cambio de fecha",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Wasn't the history exam supposed to be today?"
+      },
+      {
+        "speaker": "W",
+        "text": "Didn't you get the e-mail? Professor Grant pushed it back a week."
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "The exam has been postponed.",
+        "note": ""
+      },
+      {
+        "text": "The professor sent the exam by e-mail.",
+        "note": "Envió un aviso, no el examen."
+      },
+      {
+        "text": "The exam was last week.",
+        "note": "'pushed back' = más tarde."
+      },
+      {
+        "text": "The man sent the professor an e-mail.",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 0,
+    "why": "'Push back' = **posponer**.",
+    "trap": "push back = posponer. move up = adelantar.",
+    "hint": "'pushed it back' es un phrasal verb de tiempo."
+  },
+  {
+    "id": "XL15",
+    "section": "listening",
+    "level": "exam",
+    "part": "Part A",
+    "topic": "Inferencia de aburrimiento",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "I'm going to need more than one cup of coffee to get through this lecture."
+      },
+      {
+        "speaker": "M",
+        "text": "It's not that bad. Professor Hill just has a quiet voice."
+      }
+    ],
+    "prompt": "What does the woman imply?",
+    "options": [
+      {
+        "text": "She wants to buy the man coffee.",
+        "note": "Trampa con 'coffee'."
+      },
+      {
+        "text": "The professor speaks too loudly.",
+        "note": "Él dice que habla bajo."
+      },
+      {
+        "text": "She finds the lecture boring.",
+        "note": ""
+      },
+      {
+        "text": "She will leave the lecture early.",
+        "note": "Al contrario: piensa quedarse."
+      }
+    ],
+    "answer": 2,
+    "why": "Necesitar mucho café para aguantar = **la clase le parece aburrida**.",
+    "trap": "Lo que la persona necesita revela cómo se siente.",
+    "hint": "¿Para qué necesitaría tanto café en una clase?"
+  },
+  {
+    "id": "XL16",
+    "section": "listening",
+    "level": "exam",
+    "part": "Part A",
+    "topic": "No sabe",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Do you know where the meeting is?"
+      },
+      {
+        "speaker": "W",
+        "text": "Your guess is as good as mine."
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "The man should guess the room.",
+        "note": "Trampa literal."
+      },
+      {
+        "text": "She doesn't know either.",
+        "note": ""
+      },
+      {
+        "text": "The man's guess is correct.",
+        "note": "No lo dice."
+      },
+      {
+        "text": "The meeting is at her place.",
+        "note": "Trampa con 'mine'."
+      }
+    ],
+    "answer": 1,
+    "why": "'Your guess is as good as mine' = **yo tampoco sé**.",
+    "trap": "Idioms de ignorancia: beats me / your guess is as good as mine.",
+    "hint": "Es una forma de decir 'no tengo idea'."
+  },
+  {
+    "id": "XL17",
+    "section": "listening",
+    "level": "exam",
+    "part": "Part A",
+    "topic": "Opinión negativa suave",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "Did you enjoy the play?"
+      },
+      {
+        "speaker": "M",
+        "text": "Let's just say I'm glad it wasn't any longer."
+      }
+    ],
+    "prompt": "What does the man mean?",
+    "options": [
+      {
+        "text": "He wishes the play had been longer.",
+        "note": "Lo contrario."
+      },
+      {
+        "text": "The play was very short.",
+        "note": "No habla de la duración real."
+      },
+      {
+        "text": "He wants to discuss the play later.",
+        "note": "Trampa con 'let's say'."
+      },
+      {
+        "text": "He didn't enjoy the play.",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "Alegrarse de que no durara más = **no le gustó**.",
+    "trap": "'Let's just say...' introduce una opinión negativa educada.",
+    "hint": "¿Por qué alguien se alegraría de que algo no durara más?"
+  },
+  {
+    "id": "XL18",
+    "section": "listening",
+    "level": "exam",
+    "part": "Part A",
+    "topic": "Qué hará después",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "Do you want to study together for the statistics test?"
+      },
+      {
+        "speaker": "W",
+        "text": "I'd love to, but I've already made plans with Maria. Why don't you join us?"
+      }
+    ],
+    "prompt": "What will the man probably do?",
+    "options": [
+      {
+        "text": "Study with the woman and Maria.",
+        "note": ""
+      },
+      {
+        "text": "Study alone for the test.",
+        "note": "Ella lo invita."
+      },
+      {
+        "text": "Make plans with Maria.",
+        "note": "Trampa con palabras oídas."
+      },
+      {
+        "text": "Take the test with Maria.",
+        "note": "No se habla de eso."
+      }
+    ],
+    "answer": 0,
+    "why": "'Why don't you join us?' = **estudiar con ellas**.",
+    "trap": "La última frase suele resolver la pregunta 'what will...do'.",
+    "hint": "La última frase cambia la respuesta: escucha la invitación."
+  },
+  {
+    "id": "XL19",
+    "section": "listening",
+    "level": "exam",
+    "part": "Part A",
+    "topic": "Inferencia",
+    "lines": [
+      {
+        "speaker": "W",
+        "text": "You look exhausted."
+      },
+      {
+        "speaker": "M",
+        "text": "I am. I was up all night finishing my project, and it isn't even due until Friday."
+      }
+    ],
+    "prompt": "What can be inferred about the man?",
+    "options": [
+      {
+        "text": "His project is due today.",
+        "note": "Es el viernes."
+      },
+      {
+        "text": "He slept well last night.",
+        "note": "Lo contrario."
+      },
+      {
+        "text": "He didn't need to finish the project so soon.",
+        "note": ""
+      },
+      {
+        "text": "He forgot about the project.",
+        "note": "No lo dice."
+      }
+    ],
+    "answer": 2,
+    "why": "'Isn't even due until Friday' = **no tenía que hacerlo todavía**.",
+    "trap": "'even' marca lo innecesario o sorprendente.",
+    "hint": "La palabra 'even' te da la pista."
+  },
+  {
+    "id": "XL20",
+    "section": "listening",
+    "level": "exam",
+    "part": "Part A",
+    "topic": "No wonder",
+    "lines": [
+      {
+        "speaker": "M",
+        "text": "The new student center is huge."
+      },
+      {
+        "speaker": "W",
+        "text": "No wonder it took them three years to build."
+      }
+    ],
+    "prompt": "What does the woman mean?",
+    "options": [
+      {
+        "text": "She wonders why it is so big.",
+        "note": "Trampa con 'wonder'."
+      },
+      {
+        "text": "She isn't surprised that it took so long.",
+        "note": ""
+      },
+      {
+        "text": "The center will be finished in three years.",
+        "note": "Ya está construido."
+      },
+      {
+        "text": "She thinks the center is too small.",
+        "note": "Lo contrario."
+      }
+    ],
+    "answer": 1,
+    "why": "'No wonder' = **con razón / no me sorprende**.",
+    "trap": "No wonder ≠ I wonder.",
+    "hint": "'No wonder' expresa que algo tiene sentido."
+  }
+]

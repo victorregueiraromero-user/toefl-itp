@@ -1,0 +1,1970 @@
+{
+  "id": "E1",
+  "title": "Examen 1",
+  "listening": {
+    "partA": [
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "Are you going to sign up for the field trip to the observatory?"
+          },
+          {
+            "speaker": "M",
+            "text": "I would if it weren't the night before my chemistry final."
+          }
+        ],
+        "prompt": "What does the man mean?",
+        "options": [
+          "He probably won't go on the field trip.",
+          "He has already signed up for the trip.",
+          "His chemistry final has been moved.",
+          "He will go to the observatory after his final."
+        ],
+        "answer": 0,
+        "why": "Condicional irreal: 'I would if it weren't...' = iría si no fuera la noche antes del examen, pero SÍ lo es. Entonces no va a ir. Siempre invierte lo que dice el condicional."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "What was the name of that book you recommended to me last week?"
+          },
+          {
+            "speaker": "W",
+            "text": "It's on the tip of my tongue. Give me a second."
+          }
+        ],
+        "prompt": "What does the woman mean?",
+        "options": [
+          "She can't remember the title right now.",
+          "She doesn't want to recommend the book again.",
+          "She will lend the man the book in a second.",
+          "She has a problem with her tongue."
+        ],
+        "answer": 0,
+        "why": "'On the tip of my tongue' = lo tengo en la punta de la lengua: casi lo recuerda, pero no le sale. La trampa literal es la de 'tongue'."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "I'm going to ask Professor Grant if I can retake the quiz."
+          },
+          {
+            "speaker": "M",
+            "text": "I wouldn't count on it. She's never made an exception before."
+          }
+        ],
+        "prompt": "What does the man imply?",
+        "options": [
+          "The professor will probably refuse.",
+          "The woman should count her mistakes first.",
+          "The professor has changed her policy.",
+          "He will speak to the professor for her."
+        ],
+        "answer": 0,
+        "why": "'I wouldn't count on it' = yo no contaría con eso: es poco probable. 'never made an exception' lo confirma. 'count her mistakes' usa la palabra 'count' con otro sentido."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "Did Sarah ever pay you back for the concert tickets?"
+          },
+          {
+            "speaker": "W",
+            "text": "Don't hold your breath. She still owes me from last spring."
+          }
+        ],
+        "prompt": "What does the woman imply?",
+        "options": [
+          "She doesn't expect Sarah to pay her soon.",
+          "Sarah paid her back last spring.",
+          "She is going to buy the tickets herself.",
+          "The man should lend Sarah some money."
+        ],
+        "answer": 0,
+        "why": "'Don't hold your breath' = no esperes sentado. Si Sarah todavía le debe dinero de la primavera, no pagará pronto. 'last spring' aparece en el audio, pero con otro sentido."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "I have no idea how to use this new statistics software."
+          },
+          {
+            "speaker": "M",
+            "text": "I'm in the same boat. Maybe we can figure it out together."
+          }
+        ],
+        "prompt": "What does the man mean?",
+        "options": [
+          "He doesn't know how to use the software either.",
+          "He has a boat they could use.",
+          "He already understands the software.",
+          "He wants to take a trip with the woman."
+        ],
+        "answer": 0,
+        "why": "'I'm in the same boat' = estoy en la misma situación. Las opciones del barco y del viaje son la lectura literal: la trampa más típica del Part A."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "Have you finished the reading for Thursday's seminar?"
+          },
+          {
+            "speaker": "W",
+            "text": "I've barely made a dent in it."
+          }
+        ],
+        "prompt": "What does the woman mean?",
+        "options": [
+          "She has read very little of it.",
+          "She has finished most of it.",
+          "She accidentally damaged the book.",
+          "She thinks the seminar is not important."
+        ],
+        "answer": 0,
+        "why": "'barely made a dent' = apenas he avanzado. 'barely' = casi nada. 'dent' (abolladura) produce la trampa de 'damaged the book'."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "Wasn't Mark supposed to give his presentation today?"
+          },
+          {
+            "speaker": "M",
+            "text": "He came down with the flu over the weekend."
+          }
+        ],
+        "prompt": "What can be inferred about Mark?",
+        "options": [
+          "He was too sick to give the presentation.",
+          "He returned from a trip over the weekend.",
+          "He gave a presentation about the flu.",
+          "He gave his presentation early."
+        ],
+        "answer": 0,
+        "why": "'came down with' = se enfermó de. No lo dice directo, pero la respuesta a '¿no iba a presentar hoy?' es la razón por la que no lo hizo. 'came down' NO es bajar ni regresar."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "We've been working on this lab report for five hours."
+          },
+          {
+            "speaker": "W",
+            "text": "Let's call it a day and finish it tomorrow morning."
+          }
+        ],
+        "prompt": "What does the woman suggest?",
+        "options": [
+          "Stopping work until tomorrow",
+          "Calling a classmate for help",
+          "Finishing the report tonight",
+          "Working on the report all day tomorrow"
+        ],
+        "answer": 0,
+        "why": "'call it a day' = dejarlo por hoy. Las trampas usan 'call' (llamar) y 'day' (todo el día)."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "Do you think it'll be hard to find a parking space near the stadium?"
+          },
+          {
+            "speaker": "M",
+            "text": "On a game day? You'd be lucky to find one within a mile."
+          }
+        ],
+        "prompt": "What does the man imply?",
+        "options": [
+          "Parking will be very difficult to find.",
+          "The stadium is about a mile away.",
+          "The woman is usually lucky.",
+          "There is no game today."
+        ],
+        "answer": 0,
+        "why": "'You'd be lucky to find one within a mile' = será muy difícil encontrar lugar. 'a mile' es un número del audio usado como trampa."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "Professor Kim said the final exam would be cumulative."
+          },
+          {
+            "speaker": "W",
+            "text": "That's news to me. I've only been studying the last three chapters."
+          }
+        ],
+        "prompt": "What had the woman assumed?",
+        "options": [
+          "The exam would cover only the recent material.",
+          "The exam had been canceled.",
+          "Professor Kim would send her the news.",
+          "She would not need to study for the exam."
+        ],
+        "answer": 0,
+        "why": "Pregunta clásica 'What had the woman assumed?': lo que ella creía ANTES. 'That's news to me' = no lo sabía. Estudiaba solo los últimos capítulos porque pensaba que el examen no era acumulativo."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "I can't decide between the blue sweater and the gray one."
+          },
+          {
+            "speaker": "M",
+            "text": "Why not get both? They're half price today."
+          }
+        ],
+        "prompt": "What does the man suggest the woman do?",
+        "options": [
+          "Buy both sweaters",
+          "Wait until the price drops",
+          "Choose the gray sweater",
+          "Return the blue sweater"
+        ],
+        "answer": 0,
+        "why": "'Why not...?' = sugerencia. 'half price today' explica por qué: hoy cuestan la mitad. 'Wait until the price drops' es lo contrario: el descuento ya está."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "How was the talk by the visiting economist?"
+          },
+          {
+            "speaker": "W",
+            "text": "Most of it went right over my head."
+          }
+        ],
+        "prompt": "What does the woman mean?",
+        "options": [
+          "She didn't understand much of the talk.",
+          "She thought the talk was too short.",
+          "She couldn't see the speaker from her seat.",
+          "She left before the talk ended."
+        ],
+        "answer": 0,
+        "why": "'went over my head' = no lo entendí, era demasiado complicado. La trampa 'couldn't see the speaker' viene de imaginar algo pasando por encima de la cabeza."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "You've only been playing the guitar for two months? You sound great."
+          },
+          {
+            "speaker": "M",
+            "text": "Thanks. I'm finally getting the hang of it."
+          }
+        ],
+        "prompt": "What does the man mean?",
+        "options": [
+          "He is starting to play well.",
+          "He is going to hang the guitar on the wall.",
+          "He has played for many years.",
+          "He is getting tired of playing."
+        ],
+        "answer": 0,
+        "why": "'getting the hang of it' = le estoy agarrando la onda, ya me sale. 'hang' (colgar) es la trampa literal."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "I'm taking six courses this semester and working twenty hours a week."
+          },
+          {
+            "speaker": "W",
+            "text": "Aren't you biting off more than you can chew?"
+          }
+        ],
+        "prompt": "What does the woman imply?",
+        "options": [
+          "The man may have taken on too much.",
+          "The man should eat more slowly.",
+          "The man should work more hours.",
+          "The man's courses are too easy for him."
+        ],
+        "answer": 0,
+        "why": "'biting off more than you can chew' = abarcar más de lo que puedes. La pregunta negativa ('Aren't you...?') expresa su opinión: es demasiado."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "Is there a pharmacy anywhere near here?"
+          },
+          {
+            "speaker": "M",
+            "text": "There's one in the shopping center, but it closed an hour ago."
+          }
+        ],
+        "prompt": "What does the man imply?",
+        "options": [
+          "The woman can't use that pharmacy now.",
+          "The shopping center has two pharmacies.",
+          "The pharmacy will open in an hour.",
+          "He works at the pharmacy."
+        ],
+        "answer": 0,
+        "why": "Sí hay una farmacia, pero cerró hace una hora: no le sirve ahora. 'open in an hour' cambia 'an hour ago' por un tiempo futuro."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "That exam was brutal. There's no way I passed."
+          },
+          {
+            "speaker": "W",
+            "text": "You say that every time, and you always end up with an A."
+          }
+        ],
+        "prompt": "What does the woman imply?",
+        "options": [
+          "The man probably did better than he thinks.",
+          "The man always fails his exams.",
+          "The exam was easy for her.",
+          "She received an A on the exam."
+        ],
+        "answer": 0,
+        "why": "Ella le recuerda que siempre dice lo mismo y siempre saca A: seguramente le fue mejor de lo que cree. 'She received an A' cambia quién sacó la A."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "Could you help me carry these boxes up to the third floor?"
+          },
+          {
+            "speaker": "M",
+            "text": "Sure, as soon as I get off the phone."
+          }
+        ],
+        "prompt": "What will the man probably do?",
+        "options": [
+          "Help the woman after he finishes his call",
+          "Carry the boxes by himself right away",
+          "Call someone else to help her",
+          "Take the boxes to the first floor"
+        ],
+        "answer": 0,
+        "why": "'as soon as I get off the phone' = en cuanto cuelgue. Primero termina la llamada y luego ayuda."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "Did you hear the library will be open twenty-four hours during finals week?"
+          },
+          {
+            "speaker": "W",
+            "text": "It's about time."
+          }
+        ],
+        "prompt": "What does the woman mean?",
+        "options": [
+          "The change should have happened earlier.",
+          "She wants to know what time it opens.",
+          "The library will be open too long.",
+          "She doesn't have time to study."
+        ],
+        "answer": 0,
+        "why": "'It's about time' = ya era hora. Está de acuerdo, pero piensa que debieron hacerlo antes. Las trampas usan 'time' de forma literal."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "I heard you were thinking about switching your major to engineering."
+          },
+          {
+            "speaker": "M",
+            "text": "I was, but my advisor talked me out of it."
+          }
+        ],
+        "prompt": "What does the man mean?",
+        "options": [
+          "He decided not to change his major.",
+          "His advisor encouraged him to switch.",
+          "He has already switched to engineering.",
+          "He hasn't spoken to his advisor yet."
+        ],
+        "answer": 0,
+        "why": "'talk someone out of something' = convencer de NO hacerlo. 'I was, but...' indica que el plan cambió."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "Could I borrow your car this weekend?"
+          },
+          {
+            "speaker": "W",
+            "text": "I'd rather you didn't. The brakes have been making a strange noise."
+          }
+        ],
+        "prompt": "What does the woman mean?",
+        "options": [
+          "She doesn't want the man to use her car.",
+          "She will have the brakes fixed this weekend.",
+          "The man can borrow the car after the weekend.",
+          "The man made a strange noise."
+        ],
+        "answer": 0,
+        "why": "'I'd rather you didn't' = preferiría que no: es un 'no' amable. La razón son los frenos. Nada indica que los vaya a arreglar."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "This apartment is so much bigger than my last one."
+          },
+          {
+            "speaker": "M",
+            "text": "And a far cry from the dorm room we shared freshman year."
+          }
+        ],
+        "prompt": "What does the man mean?",
+        "options": [
+          "The apartment is very different from their old room.",
+          "Their dorm room was bigger.",
+          "The woman cried when she left the dorm.",
+          "The dorm is far from the apartment."
+        ],
+        "answer": 0,
+        "why": "'a far cry from' = muy distinto de. 'far' (lejos) y 'cry' (llorar) son las trampas literales."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "Should we make a dinner reservation for Friday?"
+          },
+          {
+            "speaker": "W",
+            "text": "Let's play it by ear. We don't know when the meeting will end."
+          }
+        ],
+        "prompt": "What does the woman suggest?",
+        "options": [
+          "Deciding later instead of planning now",
+          "Listening to music during dinner",
+          "Making a reservation right away",
+          "Having dinner before the meeting"
+        ],
+        "answer": 0,
+        "why": "'play it by ear' = improvisar, decidir sobre la marcha. 'ear' produce la trampa de la música."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "I left my calculator at home, and the test starts in five minutes."
+          },
+          {
+            "speaker": "M",
+            "text": "Here, take mine. I always carry a spare."
+          }
+        ],
+        "prompt": "What does the man mean?",
+        "options": [
+          "He has an extra calculator to lend her.",
+          "He forgot his calculator too.",
+          "The test has been postponed.",
+          "She should go home to get her calculator."
+        ],
+        "answer": 0,
+        "why": "'a spare' = uno de repuesto. Por eso le puede prestar uno."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "Why didn't you come to Ann's party last night?"
+          },
+          {
+            "speaker": "W",
+            "text": "I'd have gone if anyone had told me about it."
+          }
+        ],
+        "prompt": "What does the woman mean?",
+        "options": [
+          "She didn't know about the party.",
+          "She arrived at the party late.",
+          "She told Ann about the party.",
+          "She didn't want to go to the party."
+        ],
+        "answer": 0,
+        "why": "Condicional irreal en pasado: 'I'd have gone if anyone had told me' = habría ido si alguien me hubiera avisado. Nadie le avisó, así que no sabía."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "The heating in my room hasn't worked all week."
+          },
+          {
+            "speaker": "M",
+            "text": "Have you let the maintenance office know?"
+          }
+        ],
+        "prompt": "What does the man suggest?",
+        "options": [
+          "Reporting the problem",
+          "Moving to a different room",
+          "Buying a space heater",
+          "Fixing the heater herself"
+        ],
+        "answer": 0,
+        "why": "'Have you...?' es una sugerencia disfrazada de pregunta. 'let someone know' = avisar."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "Is Professor Davis's class as hard as everyone says?"
+          },
+          {
+            "speaker": "W",
+            "text": "By no means. If you keep up with the reading, you'll be fine."
+          }
+        ],
+        "prompt": "What does the woman mean?",
+        "options": [
+          "The class is not as hard as people say.",
+          "No one can pass the class.",
+          "The man should not take the class.",
+          "The reading is impossible to finish."
+        ],
+        "answer": 0,
+        "why": "'By no means' = de ninguna manera. Responde 'no' a '¿es tan difícil?'. 'keep up with' = mantenerse al día."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "Would you like to join our study group?"
+          },
+          {
+            "speaker": "M",
+            "text": "Thanks, but I tend to concentrate better on my own."
+          }
+        ],
+        "prompt": "What does the man mean?",
+        "options": [
+          "He prefers to study alone.",
+          "He doesn't need to study.",
+          "He already belongs to another group.",
+          "He wants the woman to study with him."
+        ],
+        "answer": 0,
+        "why": "'Thanks, but...' = rechazo amable. 'on my own' = solo."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "My roommate plays loud music every night until two in the morning."
+          },
+          {
+            "speaker": "W",
+            "text": "If I were you, I'd have a talk with him."
+          }
+        ],
+        "prompt": "What does the woman suggest the man do?",
+        "options": [
+          "Discuss the problem with his roommate",
+          "Play his own music late at night",
+          "Move out immediately",
+          "Complain to the police"
+        ],
+        "answer": 0,
+        "why": "'If I were you, I'd...' = yo que tú... Es la fórmula más común de consejo en el ITP."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "Excuse me, could you tell me which bus goes to the art museum?"
+          },
+          {
+            "speaker": "M",
+            "text": "Sorry, I'm new here myself."
+          }
+        ],
+        "prompt": "What does the man imply?",
+        "options": [
+          "He can't answer her question.",
+          "He is a new employee at the museum.",
+          "The museum is closed today.",
+          "She should take a newer bus."
+        ],
+        "answer": 0,
+        "why": "'I'm new here myself' = yo tampoco conozco el lugar: no sabe la respuesta. 'new' aparece en las trampas con otro sentido."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "Where's Ellen? The meeting started twenty minutes ago."
+          },
+          {
+            "speaker": "W",
+            "text": "That's not like her. She's usually the first one here."
+          }
+        ],
+        "prompt": "What does the woman imply about Ellen?",
+        "options": [
+          "Ellen is not usually late.",
+          "Ellen is often late.",
+          "Ellen doesn't like meetings.",
+          "Ellen left the meeting early."
+        ],
+        "answer": 0,
+        "why": "'That's not like her' = eso no es típico de ella. Siempre llega primero, así que llegar tarde es raro."
+      }
+    ],
+    "partB": [
+      {
+        "intro": "Questions 31 through 34. Listen to a conversation between a student and her professor.",
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "Professor Harris, do you have a minute? It's about my research project on urban birds."
+          },
+          {
+            "speaker": "M",
+            "text": "Of course, Megan. How is the data collection going?"
+          },
+          {
+            "speaker": "W",
+            "text": "Not very well, to be honest. I planned to count birds at the same three parks every morning, but two of them have been closed for construction since last week."
+          },
+          {
+            "speaker": "M",
+            "text": "That's unfortunate. When are they supposed to reopen?"
+          },
+          {
+            "speaker": "W",
+            "text": "The city website says not until the end of next month, and my final report is due before then."
+          },
+          {
+            "speaker": "M",
+            "text": "I see. Well, you have a couple of options. You could switch to two other parks with similar vegetation, but then your early data wouldn't really be comparable with your new data."
+          },
+          {
+            "speaker": "W",
+            "text": "That's what I was afraid of. Is there anything else I could do?"
+          },
+          {
+            "speaker": "M",
+            "text": "You could keep observing the one park that's still open and change your research question. Instead of comparing parks, you could look at how bird activity changes with the weather or the time of day at a single site."
+          },
+          {
+            "speaker": "W",
+            "text": "That would actually be simpler. But wouldn't I end up with too little data?"
+          },
+          {
+            "speaker": "M",
+            "text": "Not if you increase the number of visits. Go twice a day instead of once, and record the temperature and the wind each time."
+          },
+          {
+            "speaker": "W",
+            "text": "OK. I'll rewrite my research question tonight and e-mail it to you."
+          },
+          {
+            "speaker": "M",
+            "text": "Good. And be sure to mention the park closures in your methods section. Explaining a change of plans is part of doing research honestly."
+          }
+        ],
+        "questions": [
+          {
+            "prompt": "What problem does the woman have?",
+            "options": [
+              "She can't collect data at two of her planned sites.",
+              "She lost the data from her first week.",
+              "She can't identify the birds she sees.",
+              "Her report is already late."
+            ],
+            "answer": 0,
+            "why": "'two of them have been closed for construction'. El problema aparece casi siempre al inicio. Su reporte todavía no vence."
+          },
+          {
+            "prompt": "Why does the professor hesitate to recommend switching to other parks?",
+            "options": [
+              "New data might not be comparable with her earlier data.",
+              "The other parks have very few birds.",
+              "The other parks are also closed.",
+              "The other parks are too far from campus."
+            ],
+            "answer": 0,
+            "why": "'your early data wouldn't really be comparable with your new data'. Cuando el profesor dice 'but', ahí está la desventaja."
+          },
+          {
+            "prompt": "What does the professor suggest she do at the park that is still open?",
+            "options": [
+              "Visit it more often and record weather conditions",
+              "Count only one kind of bird",
+              "Ask the city for permission to stay longer",
+              "Compare it with parks in other cities"
+            ],
+            "answer": 0,
+            "why": "'Go twice a day instead of once, and record the temperature and the wind'. La correcta parafrasea: twice a day = more often; temperature and wind = weather conditions."
+          },
+          {
+            "prompt": "What does the professor say about the change in her plans?",
+            "options": [
+              "It should be explained in her report.",
+              "It will lower her grade.",
+              "It must be approved by the city.",
+              "It should be left out of her methods section."
+            ],
+            "answer": 0,
+            "why": "Última línea: 'mention the park closures in your methods section'. La última opción dice lo contrario."
+          }
+        ]
+      },
+      {
+        "intro": "Questions 35 through 38. Listen to a conversation between two students.",
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "Hi, Lisa. Are you going on the geology field trip to Pine Ridge on Saturday?"
+          },
+          {
+            "speaker": "W",
+            "text": "I signed up, but I'm not sure what to expect. Have you been on one of Professor Moore's trips before?"
+          },
+          {
+            "speaker": "M",
+            "text": "Last semester. It's a lot of walking, so wear boots, not sneakers. Some of the trails are pretty rocky."
+          },
+          {
+            "speaker": "W",
+            "text": "Good to know. Do we need to bring our own equipment?"
+          },
+          {
+            "speaker": "M",
+            "text": "The department provides rock hammers and hand lenses, but you'll need a field notebook and a camera. Your phone is fine for photos."
+          },
+          {
+            "speaker": "W",
+            "text": "And what do we actually do there?"
+          },
+          {
+            "speaker": "M",
+            "text": "We stop at different rock layers along the road, and Professor Moore asks us to describe them and figure out the order in which they formed. Then, for the assignment, you write up your observations and draw a cross-section."
+          },
+          {
+            "speaker": "W",
+            "text": "Is the assignment graded?"
+          },
+          {
+            "speaker": "M",
+            "text": "It's worth fifteen percent of the final grade, so it's not something you want to rush. Take detailed notes at every stop. Last time I didn't, and I had a hard time remembering which sample came from where."
+          },
+          {
+            "speaker": "W",
+            "text": "I'll label everything carefully, then. What time does the bus leave?"
+          },
+          {
+            "speaker": "M",
+            "text": "Seven thirty, from the parking lot behind the science building. And Professor Moore doesn't wait for anyone."
+          }
+        ],
+        "questions": [
+          {
+            "prompt": "What are the speakers mainly discussing?",
+            "options": [
+              "An upcoming geology field trip",
+              "A geology exam",
+              "A hiking club",
+              "Where to buy equipment"
+            ],
+            "answer": 0,
+            "why": "Toda la conversación es sobre el viaje del sábado: qué llevar, qué se hace y cómo se califica."
+          },
+          {
+            "prompt": "What will the department provide?",
+            "options": [
+              "Rock hammers and hand lenses",
+              "Field notebooks",
+              "Cameras",
+              "Boots"
+            ],
+            "answer": 0,
+            "why": "'The department provides rock hammers and hand lenses'. El cuaderno y la cámara los lleva el alumno; las botas son un consejo."
+          },
+          {
+            "prompt": "What does the man say he did wrong on his previous trip?",
+            "options": [
+              "He didn't take detailed notes.",
+              "He wore sneakers.",
+              "He missed the bus.",
+              "He lost his camera."
+            ],
+            "answer": 0,
+            "why": "'Take detailed notes at every stop. Last time I didn't'. 'sneakers' es la trampa: él aconseja no usarlos, pero no dice que los usó."
+          },
+          {
+            "prompt": "What can be inferred about Professor Moore?",
+            "options": [
+              "He expects students to arrive on time.",
+              "He grades the assignment easily.",
+              "He drives the bus himself.",
+              "He has never led a field trip before."
+            ],
+            "answer": 0,
+            "why": "'doesn't wait for anyone' = si llegas tarde, te quedas. Por eso espera puntualidad. Es inferencia: no dice 'be on time'."
+          }
+        ]
+      }
+    ],
+    "partC": [
+      {
+        "intro": "Questions 39 through 42. Listen to part of a lecture in an astronomy class.",
+        "lines": [
+          {
+            "speaker": "P",
+            "text": "Where did the Moon come from? For a long time, astronomers debated three main ideas. One was that the Moon had been a separate object that wandered too close to the Earth and was captured by its gravity. Another was that the Earth and the Moon formed side by side from the same cloud of material. A third suggested that the young Earth spun so rapidly that a piece of it broke off. Each of these ideas had serious problems. The capture theory, for example, can't easily explain why the Moon's composition is so similar to the Earth's. Then, between 1969 and 1972, the Apollo missions brought back about 380 kilograms of lunar rock. Analysis showed that the Moon has very little iron compared with the Earth, and that its surface had once been extremely hot, possibly molten. These findings led to what is now the most widely accepted explanation, the giant impact hypothesis. According to this idea, about four and a half billion years ago, an object roughly the size of Mars collided with the young Earth. The collision threw an enormous amount of rock into orbit, mostly from the Earth's outer layers, which contain little iron. Over time, this debris came together to form the Moon. The hypothesis isn't perfect. Some recent studies suggest the Moon and the Earth are even more alike than the model predicts. But for now, it fits the evidence better than any of the alternatives."
+          }
+        ],
+        "questions": [
+          {
+            "prompt": "What is the lecture mainly about?",
+            "options": [
+              "Explanations of how the Moon formed",
+              "The history of the Apollo missions",
+              "Why the Earth contains so much iron",
+              "How Mars was formed"
+            ],
+            "answer": 0,
+            "why": "Primera oración: 'Where did the Moon come from?'. Las misiones Apollo y Marte son detalles dentro de esa explicación."
+          },
+          {
+            "prompt": "According to the professor, what is one problem with the capture theory?",
+            "options": [
+              "It doesn't explain why the Moon and Earth are made of similar material.",
+              "It requires the Earth to spin too fast.",
+              "Apollo astronauts proved it was false.",
+              "It can't explain the Moon's distance from the Sun."
+            ],
+            "answer": 0,
+            "why": "'The capture theory... can't easily explain why the Moon's composition is so similar to the Earth's'. Girar muy rápido es el problema de OTRA teoría."
+          },
+          {
+            "prompt": "What did the analysis of lunar rocks show?",
+            "options": [
+              "The Moon has little iron and was once very hot.",
+              "The Moon contains more iron than the Earth.",
+              "The Moon was once part of Mars.",
+              "The rocks were younger than expected."
+            ],
+            "answer": 0,
+            "why": "'very little iron compared with the Earth' y 'had once been extremely hot, possibly molten'. Marte solo se menciona por el tamaño del objeto que chocó."
+          },
+          {
+            "prompt": "What is the professor's opinion of the giant impact hypothesis?",
+            "options": [
+              "It is the best explanation so far, although it is not perfect.",
+              "It has been completely proven.",
+              "It is less convincing than the capture theory.",
+              "It should be abandoned."
+            ],
+            "answer": 0,
+            "why": "'The hypothesis isn't perfect... But for now, it fits the evidence better than any of the alternatives'. Dos ideas: no es perfecta, pero es la mejor. La correcta conserva ambas."
+          }
+        ]
+      },
+      {
+        "intro": "Questions 43 through 46. Listen to part of a lecture in an art history class.",
+        "lines": [
+          {
+            "speaker": "P",
+            "text": "Today we're turning to one of the most demanding techniques in the history of painting: true fresco, or buon fresco, as the Italians called it. The word fresco simply means fresh, and it refers to the fact that the paint is applied to wet plaster. The painter mixes pigments with water only, with no glue or oil, and brushes them onto a layer of freshly spread lime plaster. As the plaster dries, it reacts with the air and forms a thin crystalline layer that binds the pigment into the wall itself. That's why a well-made fresco can survive for centuries. But the technique has a major drawback. The artist must finish each section before the plaster dries, which gives him only about a day. So the plaster is laid in small patches, each called a giornata, the Italian word for a day's work. If you look closely at a large fresco, such as Michelangelo's ceiling in the Sistine Chapel, you can sometimes see the faint seams between these daily sections, and historians use them to work out the order in which the painting was done. Mistakes are hard to correct. If the painter isn't satisfied, the only real option is to chip away the plaster and start over. And some colors, especially certain blues, react badly with lime, so painters often added them later, on dry plaster. Unfortunately, these additions are far less durable, and in many old frescoes they have flaked off."
+          }
+        ],
+        "questions": [
+          {
+            "prompt": "What is the main topic of the lecture?",
+            "options": [
+              "A traditional method of painting on walls",
+              "The life of Michelangelo",
+              "How to restore damaged paintings",
+              "The chemistry of blue pigments"
+            ],
+            "answer": 0,
+            "why": "Toda la charla explica la técnica del fresco: cómo se hace, su ventaja y sus problemas. Miguel Ángel es solo un ejemplo."
+          },
+          {
+            "prompt": "Why can a well-made fresco last for centuries?",
+            "options": [
+              "The pigment becomes part of the drying plaster.",
+              "It is covered with a layer of oil.",
+              "The painter mixes glue into the paint.",
+              "It is painted on a completely dry wall."
+            ],
+            "answer": 0,
+            "why": "'forms a thin crystalline layer that binds the pigment into the wall itself. That's why...'. 'That's why' marca la causa. Aceite y pegamento se mencionan como lo que NO se usa."
+          },
+          {
+            "prompt": "According to the professor, how do historians use the seams between sections?",
+            "options": [
+              "To figure out the order in which parts were painted",
+              "To find mistakes made by the painter",
+              "To identify the colors that were used",
+              "To measure the size of the painting"
+            ],
+            "answer": 0,
+            "why": "'historians use them to work out the order in which the painting was done'. work out = figure out."
+          },
+          {
+            "prompt": "What does the professor imply about colors that were added to dry plaster?",
+            "options": [
+              "Many of them have not survived well.",
+              "They were applied before the plaster was laid.",
+              "They were the most durable colors.",
+              "Italian painters never used them."
+            ],
+            "answer": 0,
+            "why": "'far less durable, and in many old frescoes they have flaked off' = se han caído. Por eso no se han conservado bien."
+          }
+        ]
+      },
+      {
+        "intro": "Questions 47 through 50. Listen to part of a lecture in a United States history class.",
+        "lines": [
+          {
+            "speaker": "P",
+            "text": "In 1862, in the middle of the Civil War, Congress passed the Homestead Act, one of the most important laws in the settlement of the American West. Under the act, any adult citizen, or anyone who intended to become a citizen, could claim 160 acres of public land. That included women who were heads of households and, after the war, formerly enslaved people. To become the owner, a homesteader had to live on the land for five years, build a house, and grow crops. At the end of that period, the land was theirs for a small filing fee. Over the next several decades, about 1.6 million claims were approved, and roughly 10 percent of all the land in the United States passed into private hands this way. But the act didn't work as well as its supporters had hoped. In the drier regions of the Great Plains, 160 acres simply wasn't enough land to support a family by farming, and many homesteaders gave up before their five years were complete. Speculators sometimes used false claims to obtain land that they later sold to railroads or large ranching companies. And, of course, the land being given away was not empty. Its distribution sped up the loss of territory by Native American nations who had lived there for generations. So when we evaluate the Homestead Act, we have to consider both the opportunities it created and the costs it imposed."
+          }
+        ],
+        "questions": [
+          {
+            "prompt": "What is the lecture mainly about?",
+            "options": [
+              "A law that gave public land to settlers, and its effects",
+              "The causes of the Civil War",
+              "Farming methods on the Great Plains",
+              "The growth of railroad companies"
+            ],
+            "answer": 0,
+            "why": "La charla explica qué era el Homestead Act, cuántas tierras repartió y qué problemas causó. La Guerra Civil solo da la fecha."
+          },
+          {
+            "prompt": "According to the professor, what did a homesteader have to do to become the owner of the land?",
+            "options": [
+              "Live on it and farm it for five years",
+              "Pay a large fee to the government",
+              "Serve in the army during the Civil War",
+              "Sell part of the land to a railroad"
+            ],
+            "answer": 0,
+            "why": "'live on the land for five years, build a house, and grow crops'. La tarifa era pequeña ('small filing fee'), no grande."
+          },
+          {
+            "prompt": "Why did many homesteaders on the Great Plains give up?",
+            "options": [
+              "Their land was too small to farm successfully in a dry climate.",
+              "Railroads took their land.",
+              "The filing fee was too expensive.",
+              "They weren't allowed to build houses."
+            ],
+            "answer": 0,
+            "why": "'In the drier regions..., 160 acres simply wasn't enough land to support a family by farming'. Los ferrocarriles compraban tierra a especuladores; no se la quitaban a los colonos."
+          },
+          {
+            "prompt": "What is the professor's main point at the end of the lecture?",
+            "options": [
+              "The act had both benefits and serious costs.",
+              "The act was a complete failure.",
+              "The act mainly helped Native American nations.",
+              "The act should not have been passed during the war."
+            ],
+            "answer": 0,
+            "why": "'we have to consider both the opportunities it created and the costs it imposed'. 'both' = las dos cosas. 'complete failure' exagera."
+          }
+        ]
+      }
+    ]
+  },
+  "structure": [
+    {
+      "prompt": "The Rocky Mountains, _____ from New Mexico to Canada, are the largest mountain system in North America.",
+      "options": [
+        "which extend",
+        "extend",
+        "they extend",
+        "are extending"
+      ],
+      "answer": 0,
+      "why": "La oración ya tiene verbo principal: 'are'. Entre comas solo cabe una cláusula que describa a las montañas: **which extend**. 'extend' o 'they extend' crearían un segundo verbo principal sin conector."
+    },
+    {
+      "prompt": "It was Edward Jenner _____ developed the first successful vaccine.",
+      "options": [
+        "who",
+        "which",
+        "he",
+        "whom"
+      ],
+      "answer": 0,
+      "why": "Estructura 'It was X who...' para enfatizar a una persona. Jenner es el sujeto de 'developed', por eso **who** y no whom."
+    },
+    {
+      "prompt": "Only recently _____ to understand how migrating birds use the Earth's magnetic field.",
+      "options": [
+        "have scientists begun",
+        "scientists have begun",
+        "scientists begun",
+        "have begun scientists"
+      ],
+      "answer": 0,
+      "why": "'Only recently' al inicio provoca inversión: auxiliar + sujeto + participio = **have scientists begun**. La opción sin inversión es la trampa más común."
+    },
+    {
+      "prompt": "The more a muscle is used, _____.",
+      "options": [
+        "the stronger it becomes",
+        "it becomes stronger",
+        "stronger it becomes",
+        "the stronger does it become"
+      ],
+      "answer": 0,
+      "why": "'The more..., the + comparativo + sujeto + verbo'. Sin inversión en la segunda parte: **the stronger it becomes**."
+    },
+    {
+      "prompt": "Glass is made by heating sand _____ it melts.",
+      "options": [
+        "until",
+        "during",
+        "since",
+        "by"
+      ],
+      "answer": 0,
+      "why": "Se calienta la arena hasta que se derrite: **until** + oración. 'during' va con sustantivo (during the night)."
+    },
+    {
+      "prompt": "_____ in 1636, Harvard is the oldest institution of higher education in the United States.",
+      "options": [
+        "Founded",
+        "It was founded",
+        "Founding",
+        "Having founded"
+      ],
+      "answer": 0,
+      "why": "Harvard fue fundada (pasiva). La frase inicial no lleva sujeto propio: participio **Founded**. 'It was founded' crearía dos oraciones sin conector."
+    },
+    {
+      "prompt": "Most hummingbirds beat their wings _____ that the human eye cannot see them clearly.",
+      "options": [
+        "so rapidly",
+        "such rapidly",
+        "so rapid",
+        "very rapidly"
+      ],
+      "answer": 0,
+      "why": "'so + adverbio + that'. Modifica al verbo 'beat', por eso adverbio: **so rapidly**. 'such' va con sustantivo."
+    },
+    {
+      "prompt": "The giant squid, _____ was long considered a myth, was first photographed alive in 2004.",
+      "options": [
+        "which",
+        "it",
+        "that it",
+        "what"
+      ],
+      "answer": 0,
+      "why": "Entre comas, para una cosa o animal, se usa **which**, y funciona como sujeto de 'was considered'."
+    },
+    {
+      "prompt": "Although copper is an excellent conductor of electricity, _____ silver.",
+      "options": [
+        "it is not as good as",
+        "it is not so good than",
+        "not as good as it",
+        "it is not good as"
+      ],
+      "answer": 0,
+      "why": "Comparación de igualdad negativa: **not as good as**. Necesita sujeto y verbo (it is) porque es la oración principal."
+    },
+    {
+      "prompt": "_____ more than 70 percent of the Earth's surface, the oceans have a major influence on climate.",
+      "options": [
+        "Covering",
+        "They cover",
+        "Covered",
+        "Cover"
+      ],
+      "answer": 0,
+      "why": "Los océanos cubren (activo): participio presente **Covering**. 'They cover' dejaría dos oraciones unidas solo por coma."
+    },
+    {
+      "prompt": "Seldom _____ in the hot, dry deserts of the Southwest.",
+      "options": [
+        "does snow fall",
+        "snow falls",
+        "falls snow does",
+        "snow does fall"
+      ],
+      "answer": 0,
+      "why": "'Seldom' es negativa; al inicio exige inversión: **does + sujeto + verbo base**."
+    },
+    {
+      "prompt": "Thomas Edison is known not only for the light bulb _____ for hundreds of other inventions.",
+      "options": [
+        "but also",
+        "and also",
+        "as well",
+        "or"
+      ],
+      "answer": 0,
+      "why": "Pareja fija: **not only ... but also**."
+    },
+    {
+      "prompt": "The professor recommended that the essay _____ before the end of the week.",
+      "options": [
+        "be submitted",
+        "is submitted",
+        "was submitted",
+        "submitting"
+      ],
+      "answer": 0,
+      "why": "Después de 'recommend that' va subjuntivo: verbo base. Como el ensayo recibe la acción, pasiva: **be submitted**."
+    },
+    {
+      "prompt": "The amount of salt in seawater varies depending on _____.",
+      "options": [
+        "where it is measured",
+        "where is it measured",
+        "it is measured where",
+        "where measured it is"
+      ],
+      "answer": 0,
+      "why": "Pregunta indirecta dentro de una oración: orden normal, sujeto + verbo: **where it is measured**. 'where is it' es orden de pregunta directa."
+    },
+    {
+      "prompt": "_____ the Sun, the Earth would be a frozen, lifeless planet.",
+      "options": [
+        "Without",
+        "Unless",
+        "Except",
+        "If not"
+      ],
+      "answer": 0,
+      "why": "Después viene solo un sustantivo (the Sun): **Without**. 'Unless' necesitaría sujeto + verbo."
+    }
+  ],
+  "written": [
+    {
+      "sentence": "The {A:aurora borealis}, a display of colored lights in the northern sky, {B:is caused} by charged particles from the Sun {C:collide} with gases {D:in} the upper atmosphere.",
+      "answer": 2,
+      "fix": "colliding",
+      "why": "Ya hay verbo principal (is caused). Después de 'particles from the Sun' se describe lo que hacen sin conjugar: particles **colliding** (partículas que chocan)."
+    },
+    {
+      "sentence": "Maple syrup is produced by {A:boiling} the sap of the sugar maple {B:until} {C:most} of the water {D:evaporate}.",
+      "answer": 3,
+      "fix": "evaporates",
+      "why": "'most of the water' es incontable, singular: the water **evaporates**."
+    },
+    {
+      "sentence": "Unlike most metals, mercury {A:remains} {B:liquid} at room temperature, {C:a property} that makes it useful in {D:thermometer}.",
+      "answer": 3,
+      "fix": "thermometers",
+      "why": "Se habla de termómetros en general: plural sin artículo, **thermometers**. Un sustantivo contable singular no puede ir solo."
+    },
+    {
+      "sentence": "The Navajo language {A:was used} during the Second World War as a code {B:what} enemy forces {C:were} never able {D:to break}.",
+      "answer": 1,
+      "fix": "that / which",
+      "why": "Después de un sustantivo (a code) el relativo es **that/which**. 'what' nunca sigue a un sustantivo."
+    },
+    {
+      "sentence": "Frogs absorb water {A:through} their skin and {B:therefore} {C:rarely} need {D:drinking}.",
+      "answer": 3,
+      "fix": "to drink",
+      "why": "need + **to + verbo**: rarely need to drink."
+    },
+    {
+      "sentence": "{A:Founding} in 1846, the Smithsonian Institution {B:is} now the {C:world's} largest {D:museum} complex.",
+      "answer": 0,
+      "fix": "Founded",
+      "why": "La institución **fue fundada** (pasiva): Founded in 1846. 'Founding' diría que ella fundó algo."
+    },
+    {
+      "sentence": "Cactuses store water in {A:its} thick stems, {B:which} allows them to survive long periods {C:with} {D:little} rain.",
+      "answer": 0,
+      "fix": "their",
+      "why": "'Cactuses' es plural: **their** stems. Revisa siempre a quién se refiere cada pronombre."
+    },
+    {
+      "sentence": "The Mississippi River {A:carries} so much sediment {B:that} its delta {C:extends} farther into the Gulf of Mexico {D:each years}.",
+      "answer": 3,
+      "fix": "each year",
+      "why": "'each' va con sustantivo singular: **each year**."
+    },
+    {
+      "sentence": "Jazz developed in New Orleans {A:in} the early twentieth century, {B:combining} elements of African rhythms, blues, and {C:European} {D:harmonic}.",
+      "answer": 3,
+      "fix": "harmony",
+      "why": "Lista de sustantivos: rhythms, blues, and European **harmony**. 'harmonic' es adjetivo."
+    },
+    {
+      "sentence": "Although the giraffe has a very long neck, it {A:has} the same number of neck bones {B:as} humans {C:does}, {D:namely} seven.",
+      "answer": 2,
+      "fix": "do",
+      "why": "'humans' es plural: as humans **do**."
+    },
+    {
+      "sentence": "Volcanic eruptions can {A:affect} global climate by {B:releasing} ash {C:who} blocks {D:sunlight}.",
+      "answer": 2,
+      "fix": "that / which",
+      "why": "La ceniza es una cosa: **that/which**. 'who' solo para personas."
+    },
+    {
+      "sentence": "The first public library in the American colonies was {A:establishing} in Philadelphia {B:by} Benjamin Franklin {C:and} his {D:friends}.",
+      "answer": 0,
+      "fix": "established",
+      "why": "Pasiva (was + participio): was **established** by Franklin."
+    },
+    {
+      "sentence": "Saturn's rings are {A:compose} mainly of ice particles that range {B:in} size from tiny grains {C:to} chunks as large {D:as} houses.",
+      "answer": 0,
+      "fix": "composed",
+      "why": "Pasiva: are **composed** of. Después de 'are' no puede ir el verbo base."
+    },
+    {
+      "sentence": "Light from the Sun {A:takes} about eight minutes {B:reaching} the Earth, {C:traveling} at nearly 300,000 kilometers {D:per} second.",
+      "answer": 1,
+      "fix": "to reach",
+      "why": "take + tiempo + **to + verbo**: takes eight minutes to reach."
+    },
+    {
+      "sentence": "Abraham Lincoln, {A:who} had very little formal education, {B:became} one of the most {C:eloquent} speakers in American {D:historical}.",
+      "answer": 3,
+      "fix": "history",
+      "why": "'American' es adjetivo y necesita un sustantivo: American **history**."
+    },
+    {
+      "sentence": "The honeybee's sense of smell {A:is} so sensitive {B:than} it can {C:detect} flowers {D:from} several kilometers away.",
+      "answer": 1,
+      "fix": "that",
+      "why": "so + adjetivo + **that** + resultado. 'than' es para comparativos."
+    },
+    {
+      "sentence": "{A:The most} of the world's coffee {B:is grown} in regions {C:where} the climate is {D:warm} and humid.",
+      "answer": 0,
+      "fix": "Most",
+      "why": "'La mayor parte de' = **Most of**, sin 'the'. 'The most' es superlativo."
+    },
+    {
+      "sentence": "The Iroquois Confederacy was a {A:politic} alliance {B:of} six Native American nations {C:that} {D:shared} similar languages.",
+      "answer": 0,
+      "fix": "political",
+      "why": "Antes del sustantivo 'alliance' va el adjetivo **political**."
+    },
+    {
+      "sentence": "Whales communicate {A:with} one another {B:by means of} {C:a} complex songs {D:that} can travel hundreds of kilometers.",
+      "answer": 2,
+      "fix": "(quitar 'a')",
+      "why": "'songs' es plural: no puede llevar 'a'."
+    },
+    {
+      "sentence": "Not all deserts {A:is} hot; Antarctica, {B:which} receives very little precipitation, is {C:technically} the {D:largest} desert on Earth.",
+      "answer": 0,
+      "fix": "are",
+      "why": "'deserts' es plural: Not all deserts **are** hot."
+    },
+    {
+      "sentence": "The oldest known musical instruments are flutes {A:made} of bird bone {B:that} {C:dates} back more than 40,000 {D:years}.",
+      "answer": 2,
+      "fix": "date",
+      "why": "'that' se refiere a 'flutes' (plural): that **date** back."
+    },
+    {
+      "sentence": "The {A:invention} of the cotton gin {B:greatly} increased the {C:profitable} of growing cotton in the {D:southern} United States.",
+      "answer": 2,
+      "fix": "profitability",
+      "why": "Entre 'the' y 'of' va un sustantivo: the **profitability** of."
+    },
+    {
+      "sentence": "Oxygen {A:makes up} {B:approximately} 21 percent of the air, {C:while} nitrogen accounts {D:with} about 78 percent.",
+      "answer": 3,
+      "fix": "for",
+      "why": "Preposición fija: account **for** (representar)."
+    },
+    {
+      "sentence": "Many species of bamboo can grow {A:almost} a meter in a single day, {B:make} them the {C:fastest-growing} plants {D:on} Earth.",
+      "answer": 1,
+      "fix": "making",
+      "why": "Después de la coma se explica el resultado sin conjugar: **making** them the fastest-growing plants."
+    },
+    {
+      "sentence": "{A:There} was not until 1920 {B:that} women in the United States {C:were} given the right {D:to vote}.",
+      "answer": 0,
+      "fix": "It",
+      "why": "Estructura enfática: **It was** not until 1920 that... ('There was' es para existencia)."
+    }
+  ],
+  "reading": [
+    {
+      "title": "The Hudson River School",
+      "paragraphs": [
+        "In the second quarter of the nineteenth century, a loosely organized group of American painters began to produce large canvases depicting the wilderness of the northeastern United States. Later critics gave them the name the Hudson River School, after the valley in New York where many of them worked, although the label was originally intended to be somewhat dismissive. The founder of the movement is generally considered to be Thomas Cole, an English-born artist who arrived in the United States as a young man and made his first sketching trip up the Hudson in 1825.",
+        "Cole and his followers did not simply record what they saw. Their usual method was to make careful pencil and oil sketches outdoors during the summer and then return to their studios, where, over the winter, they combined elements from different sketches into a single composition. A finished painting might therefore show a mountain from one location, a waterfall from another, and a sky observed weeks later. The goal was not topographical accuracy but an image of nature that seemed ideal, and often sacred. Many of the painters believed that the untouched American landscape revealed the hand of God more clearly than the cultivated countryside of Europe.",
+        "This belief gave their work a nationalistic flavor. The United States lacked the ancient cathedrals and ruins that European artists painted, but it possessed vast forests, gorges, and waterfalls on a scale that few European landscapes could match. By celebrating these features, the Hudson River painters helped persuade Americans that their country had a cultural identity of its own. Yet the movement also carried a note of anxiety. In several of Cole's paintings, a tree stump or a distant column of smoke hints at the arrival of settlers and industry, suggesting that the wilderness being praised was already disappearing.",
+        "By the 1870s, the Hudson River School had fallen out of fashion. Younger American artists, many of whom had trained in Paris, regarded its detailed, highly finished style as old-fashioned and preferred the looser brushwork of French painters. For several decades the paintings were largely ignored, and some were sold for very little. Only in the mid-twentieth century did critics and collectors begin to reconsider the movement, and today its major works hang in the leading museums of the United States."
+      ],
+      "questions": [
+        {
+          "prompt": "What does the passage mainly discuss?",
+          "options": [
+            "The methods, beliefs, and changing reputation of a group of American landscape painters",
+            "The way Thomas Cole and his followers combined outdoor sketches into idealized studio paintings",
+            "The role of landscape painting in shaping an American national identity in the 1800s",
+            "The reasons American painters abandoned a detailed style in favor of French methods"
+          ],
+          "answer": 0,
+          "why": "Las tres incorrectas son ciertas, pero cada una cubre UN solo párrafo (p2, p3 y p4). La idea principal debe cubrir todo el texto: método, creencias y cambio de reputación."
+        },
+        {
+          "prompt": "The word \"dismissive\" in paragraph 1 is closest in meaning to",
+          "options": [
+            "disrespectful",
+            "inaccurate",
+            "informal",
+            "limiting"
+          ],
+          "answer": 0,
+          "why": "El nombre se puso 'although' (aunque) al principio era **despectivo**: los críticos no los tomaban en serio. 'inaccurate', 'informal' y 'limiting' también podrían describir una etiqueta, pero no significan 'dismissive'. Así es el vocabulario del ITP: las cuatro encajan en la oración.",
+          "paragraph": 1
+        },
+        {
+          "prompt": "According to paragraph 2, how did Hudson River painters usually produce a finished painting?",
+          "options": [
+            "By combining elements from separate outdoor sketches while working indoors",
+            "By completing each painting outdoors over the course of a single summer",
+            "By painting one carefully chosen location repeatedly over several seasons",
+            "By sketching in the studio during the winter and painting outdoors in the summer"
+          ],
+          "answer": 0,
+          "why": "Bocetos afuera en verano; en el estudio en invierno 'combined elements from different sketches'. La cuarta opción usa las mismas palabras (studio, winter, outdoors, summer) pero INVIERTE el orden: trampa típica.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "It can be inferred from paragraph 2 that a Hudson River School painting",
+          "options": [
+            "might show a scene that no one could have seen exactly as painted",
+            "was intended to record the landscape as accurately as possible",
+            "usually took more than a year to complete",
+            "was normally based on a single location along the Hudson"
+          ],
+          "answer": 0,
+          "why": "Una montaña de un lugar, una cascada de otro y un cielo de semanas después: esa escena exacta no existía. La segunda contradice 'The goal was not topographical accuracy'. La tercera no se puede saber: verano + invierno cabe en un año.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "The word \"cultivated\" in paragraph 2 is closest in meaning to",
+          "options": [
+            "farmed",
+            "refined",
+            "admired",
+            "populated"
+          ],
+          "answer": 0,
+          "why": "Contrasta con el paisaje 'untouched' (intacto): es tierra **trabajada, cultivada**. 'refined' (culto) es el OTRO significado de 'cultivated', usado para personas. 'populated' es lógico para Europa, pero no es el significado.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "According to paragraph 3, why did the work of the Hudson River painters have a nationalistic quality?",
+          "options": [
+            "It suggested that American scenery could rival the cultural heritage of Europe.",
+            "It portrayed the arrival of settlers as a sign of national progress.",
+            "It rejected European artistic traditions in favor of new American techniques.",
+            "It depicted landscapes that were already familiar to most Americans."
+          ],
+          "answer": 0,
+          "why": "EE. UU. no tenía catedrales ni ruinas, pero sí paisajes que pocos lugares europeos igualaban: así mostraban una identidad propia. La segunda es la trampa fuerte: los colonos aparecen en p3, pero con ANSIEDAD, no como progreso.",
+          "paragraph": 3
+        },
+        {
+          "prompt": "Why does the author mention \"a tree stump or a distant column of smoke\" in paragraph 3?",
+          "options": [
+            "To illustrate an uneasy theme that appears in some of Cole's work",
+            "To show that Cole approved of the growth of industry",
+            "To give examples of details that made the paintings more realistic",
+            "To explain why the paintings were later considered old-fashioned"
+          ],
+          "answer": 0,
+          "why": "Son ejemplos de la 'note of anxiety' de la oración anterior: el paisaje ya estaba desapareciendo. 'more realistic' suena bien, pero el texto no dice para qué servían esos detalles en cuanto a realismo.",
+          "paragraph": 3
+        },
+        {
+          "prompt": "The phrase \"many of whom\" in paragraph 4 refers to",
+          "options": [
+            "younger American artists",
+            "French painters",
+            "the Hudson River painters",
+            "critics and collectors"
+          ],
+          "answer": 0,
+          "why": "'Younger American artists, many of whom had trained in Paris'. 'whom' sigue directamente a su referente. Los franceses no 'se entrenaron en París' en el sentido del texto: ya eran de ahí.",
+          "paragraph": 4
+        },
+        {
+          "prompt": "According to paragraph 4, younger artists objected to the Hudson River School's style because they regarded it as",
+          "options": [
+            "old-fashioned in its detail and finish",
+            "too loose and unfinished in its brushwork",
+            "too closely tied to European traditions",
+            "too concerned with religious and moral themes"
+          ],
+          "answer": 0,
+          "why": "'regarded its detailed, highly finished style as old-fashioned'. 'too loose' invierte el dato: lo suelto era lo francés que ellos preferían. 'religious themes' viene de p2 ('sacred'), pero no es la crítica que se menciona.",
+          "paragraph": 4
+        },
+        {
+          "prompt": "Which of the following statements is supported by the passage?",
+          "options": [
+            "Interest in the movement declined for several decades and later revived.",
+            "The movement's name was chosen by its own members.",
+            "Cole's paintings celebrated the spread of settlement into the wilderness.",
+            "The movement was at its most popular in the mid-twentieth century."
+          ],
+          "answer": 0,
+          "why": "p4: pasó de moda, se ignoró por décadas y luego se revalorizó. La última es la trampa sutil: a mediados del siglo XX empezó a RECONSIDERARSE, no fue su época más popular. El nombre lo pusieron 'later critics'."
+        }
+      ]
+    },
+    {
+      "title": "Karst Landscapes",
+      "paragraphs": [
+        "In some regions of the world, the land is pitted with depressions, streams vanish abruptly into the ground, and extensive networks of caves lie hidden beneath the surface. Geologists refer to such terrain as karst, a term derived from the name of a limestone plateau in Slovenia where these features were first studied in detail. Karst landscapes develop mainly in areas underlain by soluble rocks, most commonly limestone, and they cover roughly 10 to 15 percent of the Earth's land surface.",
+        "The process that creates karst is chemical rather than mechanical. As rainwater falls through the atmosphere and percolates through soil, it absorbs carbon dioxide and becomes a weak solution of carbonic acid. Although this acid is far too mild to harm living things, it is capable of slowly dissolving calcite, the principal mineral in limestone. The water seeps into cracks in the rock and gradually enlarges them. Over tens of thousands of years, narrow fractures can be widened into passages large enough for a person to walk through, and eventually into vast caverns.",
+        "The most hazardous feature of karst terrain is the sinkhole, a depression that forms when the ground above an underground cavity collapses. Some sinkholes develop gradually, as surface material slowly settles into openings below. Others appear with little or no warning. In these cases, a layer of clay or sand may bridge a cavity for years, concealing it until the support beneath finally gives way. Human activity can hasten this process. Pumping large quantities of groundwater, for instance, removes water that had helped support the roof of a cavity, and heavy construction adds weight to ground that may already be unstable.",
+        "Karst regions are also important sources of fresh water. Because water moves through them quickly along open channels rather than slowly through tiny pores, karst aquifers can supply large volumes of water to wells and springs. The same property, however, makes them vulnerable to contamination. Pollutants that enter a sinkhole or a vanishing stream are not filtered by layers of sand or soil, as they would be in other kinds of aquifers, and they may travel many kilometers underground within a few days."
+      ],
+      "questions": [
+        {
+          "prompt": "What does the passage mainly discuss?",
+          "options": [
+            "How karst forms, the hazards it presents, and its importance as a source of water",
+            "The chemical process by which slightly acidic rainwater slowly dissolves limestone",
+            "The causes of sinkholes and the ways human activity can make them more likely",
+            "The reasons karst aquifers supply large amounts of water but are easily polluted"
+          ],
+          "answer": 0,
+          "why": "Cada incorrecta resume un solo párrafo (p2, p3, p4). Solo la correcta cubre formación, peligros y agua."
+        },
+        {
+          "prompt": "The word \"abruptly\" in paragraph 1 is closest in meaning to",
+          "options": [
+            "suddenly",
+            "partly",
+            "quietly",
+            "frequently"
+          ],
+          "answer": 0,
+          "why": "Los ríos 'vanish abruptly into the ground' = desaparecen **de repente**. Las otras tres también podrían describir cómo desaparece un río, pero no significan 'abruptly'.",
+          "paragraph": 1
+        },
+        {
+          "prompt": "According to paragraph 1, the term \"karst\" comes from",
+          "options": [
+            "a region where such features were first studied closely",
+            "the name of the mineral that makes up most karst landscapes",
+            "a word that geologists use to describe soluble rock",
+            "the name of the first cave explored in Slovenia"
+          ],
+          "answer": 0,
+          "why": "'derived from the name of a limestone plateau in Slovenia where these features were first studied in detail'. plateau = region; studied in detail = examined closely. Las demás mezclan palabras del párrafo (mineral, soluble, Slovenia).",
+          "paragraph": 1
+        },
+        {
+          "prompt": "According to paragraph 2, rainwater becomes acidic because it",
+          "options": [
+            "takes in carbon dioxide from the air and soil",
+            "dissolves calcite from the limestone it passes through",
+            "flows through cracks that have been widened over time",
+            "mixes with water that is already stored in caves"
+          ],
+          "answer": 0,
+          "why": "'it absorbs carbon dioxide and becomes a weak solution of carbonic acid'. Disolver calcita es la CONSECUENCIA de ser ácida, no la causa: causa y efecto invertidos.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "The word \"principal\" in paragraph 2 is closest in meaning to",
+          "options": [
+            "main",
+            "most valuable",
+            "most visible",
+            "original"
+          ],
+          "answer": 0,
+          "why": "'the principal mineral in limestone' = el mineral **principal**, el que más hay. 'most valuable' y 'original' encajan en la oración, pero cambian el sentido.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "The word \"it\" in the phrase \"concealing it\" in paragraph 3 refers to",
+          "options": [
+            "a cavity",
+            "a layer of clay or sand",
+            "the ground",
+            "a sinkhole"
+          ],
+          "answer": 0,
+          "why": "'a layer of clay or sand may bridge a cavity for years, concealing it'. La capa es la que oculta; lo oculto es la cavidad. El sinkhole todavía no existe en ese momento.",
+          "paragraph": 3
+        },
+        {
+          "prompt": "According to paragraph 3, pumping groundwater may lead to sinkholes because it",
+          "options": [
+            "takes away water that helped support the roof of a cavity",
+            "adds weight to ground that is already unstable",
+            "allows acidic water to dissolve the rock more quickly",
+            "washes the clay and sand covering a cavity into the opening"
+          ],
+          "answer": 0,
+          "why": "'removes water that had helped support the roof of a cavity'. 'adds weight' es el efecto de la CONSTRUCCIÓN, la otra actividad humana del mismo párrafo. Las otras dos suenan científicas, pero el texto no las dice.",
+          "paragraph": 3
+        },
+        {
+          "prompt": "The word \"hasten\" in paragraph 3 is closest in meaning to",
+          "options": [
+            "accelerate",
+            "initiate",
+            "reveal",
+            "complicate"
+          ],
+          "answer": 0,
+          "why": "Los ejemplos que siguen hacen que el colapso llegue antes: **acelerar**. 'initiate' (iniciar) es la trampa: la actividad humana no empieza el proceso, que ya existe; lo hace más rápido.",
+          "paragraph": 3
+        },
+        {
+          "prompt": "According to paragraph 4, karst aquifers are easily polluted because",
+          "options": [
+            "water passes through them without being filtered by sand or soil",
+            "water moves through them slowly enough for pollutants to build up",
+            "they are fed mainly by streams that flow through cities",
+            "their open channels hold much less water than other aquifers"
+          ],
+          "answer": 0,
+          "why": "'Pollutants... are not filtered by layers of sand or soil'. La segunda invierte el dato: el agua va RÁPIDO. La cuarta contradice 'can supply large volumes of water'.",
+          "paragraph": 4
+        },
+        {
+          "prompt": "The paragraph following the passage most likely discusses",
+          "options": [
+            "ways of protecting water supplies in karst regions",
+            "techniques for detecting sinkholes before they collapse",
+            "the formation of caves in rocks other than limestone",
+            "the origin of the term karst in Slovenia"
+          ],
+          "answer": 0,
+          "why": "El texto termina con la contaminación del agua; lo siguiente lógico continúa ESA idea. Detectar sinkholes es un tema razonable, pero pertenece al p3, no al final. Esta pregunta siempre se responde con la última idea del texto."
+        }
+      ]
+    },
+    {
+      "title": "The Farmers of the Forest",
+      "paragraphs": [
+        "Long before humans began planting crops, certain ants in the tropical forests of the Americas had developed a form of agriculture. Leafcutter ants, as their name suggests, cut pieces of fresh leaves and carry them back to their underground nests, often in long columns that can be seen crossing the forest floor. Early observers assumed that the ants ate the leaves. In fact, the ants cannot digest leaf tissue at all. Instead, they use the leaves as material on which to grow a fungus, and it is the fungus that they eat.",
+        "Within the nest, the work is divided among workers of different sizes. The largest workers, often called soldiers, defend the colony. Medium-sized workers climb trees and cut leaves with their sharp jaws. Smaller workers chew the leaf fragments into a pulp and spread it in underground chambers, and the smallest workers tend the fungus gardens, removing material that might harm the crop. A mature colony may contain several million ants and consume as much vegetation in a year as a large grazing mammal.",
+        "The relationship between the ants and their fungus is so close that neither can survive without the other. The fungus is not found living independently in the wild; it depends entirely on the ants for food and protection. When a young queen leaves her birth colony to establish a new one, she carries a small piece of the fungus in a pouch in her mouth, which she uses to start the first garden of her new nest. In this way, the same lineage of fungus has been passed from generation to generation for millions of years.",
+        "Like human farmers, leafcutter ants must contend with pests. A particular type of mold can invade the gardens and destroy the fungus. Researchers have discovered that the ants carry bacteria on their bodies that produce chemicals capable of suppressing this mold. In effect, the ants apply a natural pesticide to their crop. Some scientists are now examining these bacteria in the hope that they may lead to new antibiotics for human use."
+      ],
+      "questions": [
+        {
+          "prompt": "What is the passage mainly about?",
+          "options": [
+            "The farming relationship between leafcutter ants and the fungus they grow",
+            "The division of labor among workers of different sizes in an ant colony",
+            "The way young queens carry fungus to start new colonies",
+            "The use of bacteria by ants to protect their crops from disease"
+          ],
+          "answer": 0,
+          "why": "Todo el texto trata la 'agricultura' de las hormigas. Las incorrectas son ciertas, pero cada una es el detalle de un párrafo."
+        },
+        {
+          "prompt": "According to paragraph 1, what did early observers mistakenly believe about leafcutter ants?",
+          "options": [
+            "The ants fed on the leaves they carried back to their nests.",
+            "The ants could not digest the fungus they grew.",
+            "The ants used the leaves mainly as building material for their nests.",
+            "The ants collected only leaves that had already fallen to the forest floor."
+          ],
+          "answer": 0,
+          "why": "'Early observers assumed that the ants ate the leaves. In fact...'. 'assumed' + 'In fact' = creencia equivocada y corrección. La segunda cambia qué no pueden digerir (las hojas, no el hongo).",
+          "paragraph": 1
+        },
+        {
+          "prompt": "According to paragraph 2, which workers cut the leaves?",
+          "options": [
+            "Medium-sized workers",
+            "The largest workers",
+            "Smaller workers",
+            "The smallest workers"
+          ],
+          "answer": 0,
+          "why": "'Medium-sized workers climb trees and cut leaves'. Las cuatro opciones aparecen en el párrafo: hay que leer con precisión qué hace cada tamaño.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "The word \"tend\" in paragraph 2 is closest in meaning to",
+          "options": [
+            "look after",
+            "harvest",
+            "plant",
+            "inspect"
+          ],
+          "answer": 0,
+          "why": "'tend the fungus gardens, removing material that might harm the crop' = **cuidar**. 'harvest' y 'plant' también son trabajo de jardín, pero la frase describe protección y cuidado.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "Why does the author mention \"a large grazing mammal\" in paragraph 2?",
+          "options": [
+            "To give a sense of how much plant material a colony uses",
+            "To suggest that leafcutter ants compete with mammals for food",
+            "To indicate that a colony can be as large as some mammals",
+            "To explain why a colony needs several million workers"
+          ],
+          "answer": 0,
+          "why": "'consume as much vegetation in a year as a large grazing mammal': es una comparación de CANTIDAD de comida. La tercera cambia el punto de comparación (tamaño de la colonia).",
+          "paragraph": 2
+        },
+        {
+          "prompt": "The word \"establish\" in paragraph 3 is closest in meaning to",
+          "options": [
+            "found",
+            "locate",
+            "defend",
+            "enlarge"
+          ],
+          "answer": 0,
+          "why": "La reina sale 'to establish a new one' y lleva hongo para el PRIMER jardín: va a **fundar** una colonia. 'locate' (encontrar) es tentador, pero la colonia todavía no existe.",
+          "paragraph": 3
+        },
+        {
+          "prompt": "The word \"which\" in paragraph 3 refers to",
+          "options": [
+            "the fungus",
+            "a pouch",
+            "her mouth",
+            "her new nest"
+          ],
+          "answer": 0,
+          "why": "'she carries a small piece of the fungus in a pouch in her mouth, which she uses to start the first garden'. Lo que sirve para iniciar un jardín es el hongo. La gramática permite varias lecturas: decide por el sentido.",
+          "paragraph": 3
+        },
+        {
+          "prompt": "It can be inferred from paragraph 3 that if all the ants in a colony died, their fungus would",
+          "options": [
+            "probably not survive for long",
+            "spread to neighboring colonies",
+            "begin to grow independently in the forest",
+            "be carried to a new nest by a queen"
+          ],
+          "answer": 0,
+          "why": "'neither can survive without the other' y 'it depends entirely on the ants'. La tercera contradice 'is not found living independently in the wild'.",
+          "paragraph": 3
+        },
+        {
+          "prompt": "The phrase \"contend with\" in paragraph 4 is closest in meaning to",
+          "options": [
+            "cope with",
+            "compete with",
+            "rely on",
+            "search for"
+          ],
+          "answer": 0,
+          "why": "Como los agricultores, deben **enfrentar** plagas, y el párrafo explica cómo. 'compete with' es la trampa: 'contend' a veces significa competir, pero aquí no hay competencia por nada.",
+          "paragraph": 4
+        },
+        {
+          "prompt": "According to paragraph 4, all of the following are true of the bacteria carried by the ants EXCEPT:",
+          "options": [
+            "They help the ants digest leaf tissue.",
+            "They are carried on the ants' bodies.",
+            "They produce substances that suppress a mold.",
+            "They may prove useful in developing medicines."
+          ],
+          "answer": 0,
+          "why": "Las otras tres están en p4. Nadie digiere hojas: p1 dice que las hormigas no pueden digerirlas.",
+          "paragraph": 4
+        }
+      ]
+    },
+    {
+      "title": "The Pony Express",
+      "paragraphs": [
+        "In 1860, news from the eastern United States took weeks to reach California. Letters traveled either by ship, a voyage that could last more than a month, or by stagecoach across the continent, which took about three weeks. As tensions between the northern and southern states increased, the demand for faster communication with the West grew urgent. In April of that year, a private company launched the Pony Express, a relay system of horseback riders that promised to carry mail between Missouri and California in just ten days.",
+        "The system depended on speed rather than capacity. Riders were chosen in part for their light weight, and they carried mail in a leather cover with four locked pockets that fit over the saddle. About 190 stations were built along the 3,100-kilometer route, roughly 15 to 25 kilometers apart. At each station a rider exchanged his tired horse for a fresh one in a matter of minutes, and after covering about 120 kilometers he handed the mail to the next rider. The service operated day and night, in summer heat and winter snow.",
+        "Despite its fame, the Pony Express was a financial failure. Sending a letter initially cost five dollars for half an ounce, a price that only businesses, newspapers, and the government could readily afford, and the income never covered the expense of maintaining stations, horses, and riders. More important, the service was soon made obsolete by a far faster technology. On October 24, 1861, workers completed a telegraph line linking the East and West Coasts, and messages that had taken days could now be sent in minutes. Two days later, the Pony Express announced that it would close.",
+        "The Pony Express operated for only about eighteen months, yet it holds a lasting place in American popular memory. Its riders became symbols of courage and endurance, and their exploits were celebrated, and often exaggerated, in novels, stage shows, and later in films. Historians note, however, that the more significant achievement of the period was the telegraph, which permanently changed how quickly information could move across the country."
+      ],
+      "questions": [
+        {
+          "prompt": "What is the passage mainly about?",
+          "options": [
+            "The creation, operation, and short life of a mail service",
+            "The way the telegraph replaced earlier forms of communication",
+            "The methods riders used to carry mail quickly across the West",
+            "The reasons the Pony Express became a popular legend"
+          ],
+          "answer": 0,
+          "why": "p1 por qué nació, p2 cómo funcionaba, p3 por qué cerró, p4 su recuerdo. Las incorrectas son ciertas pero parciales."
+        },
+        {
+          "prompt": "According to paragraph 1, why was there a growing demand for faster communication with California?",
+          "options": [
+            "Rising political tension made faster news from the East more important.",
+            "Ships and stagecoaches had become too expensive for most businesses.",
+            "The population of California had grown faster than that of the East.",
+            "The government needed a reliable way to send orders to its soldiers."
+          ],
+          "answer": 0,
+          "why": "'As tensions between the northern and southern states increased, the demand... grew urgent'. Barcos y diligencias eran LENTOS, no caros. Las otras dos son lógicas históricamente, pero no están en el texto.",
+          "paragraph": 1
+        },
+        {
+          "prompt": "The word \"launched\" in paragraph 1 is closest in meaning to",
+          "options": [
+            "started",
+            "promoted",
+            "funded",
+            "designed"
+          ],
+          "answer": 0,
+          "why": "'In April of that year, a private company launched the Pony Express' = lo **inició**. Una empresa también promueve, financia y diseña, pero la fecha indica el comienzo.",
+          "paragraph": 1
+        },
+        {
+          "prompt": "According to paragraph 2, riders were selected partly because they",
+          "options": [
+            "were light",
+            "were experienced with horses",
+            "knew the route well",
+            "could ride in any weather"
+          ],
+          "answer": 0,
+          "why": "'Riders were chosen in part for their light weight'. 'any weather' viene de 'in summer heat and winter snow', que describe el servicio, no el criterio para elegir.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "It can be inferred from paragraph 2 that each rider",
+          "options": [
+            "changed horses several times during his part of the route",
+            "rode the full distance between Missouri and California",
+            "stopped at every station to rest overnight",
+            "was responsible for maintaining several stations"
+          ],
+          "answer": 0,
+          "why": "Cada jinete recorría unos 120 km, con estaciones cada 15-25 km donde cambiaba de caballo: usaba varios caballos. La tercera contradice 'in a matter of minutes' y 'day and night'.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "The word \"readily\" in paragraph 3 is closest in meaning to",
+          "options": [
+            "easily",
+            "willingly",
+            "regularly",
+            "quickly"
+          ],
+          "answer": 0,
+          "why": "Solo empresas, periódicos y gobierno podían pagar 5 dólares **sin dificultad**. 'willingly' es otro significado real de 'readily', pero aquí se habla de capacidad de pagar, no de ganas.",
+          "paragraph": 3
+        },
+        {
+          "prompt": "The word \"obsolete\" in paragraph 3 is closest in meaning to",
+          "options": [
+            "outdated",
+            "unprofitable",
+            "unreliable",
+            "unpopular"
+          ],
+          "answer": 0,
+          "why": "Una tecnología mucho más rápida lo dejó **obsoleto**. 'unprofitable' es VERDAD del Pony Express (p3), pero no es lo que significa la palabra.",
+          "paragraph": 3
+        },
+        {
+          "prompt": "Paragraph 3 mentions all of the following as problems for the Pony Express EXCEPT",
+          "options": [
+            "attacks on riders along the route",
+            "the cost of maintaining stations and horses",
+            "a price that most individuals could not afford",
+            "competition from a much faster technology"
+          ],
+          "answer": 0,
+          "why": "Costos, precio alto y telégrafo están en p3. Los ataques no aparecen, aunque suenen lógicos para el Oeste.",
+          "paragraph": 3
+        },
+        {
+          "prompt": "The word \"their\" in paragraph 4 refers to",
+          "options": [
+            "the riders",
+            "novels",
+            "historians",
+            "symbols"
+          ],
+          "answer": 0,
+          "why": "'Its riders became symbols..., and their exploits were celebrated'. Las hazañas son de los jinetes.",
+          "paragraph": 4
+        },
+        {
+          "prompt": "What does the author imply about the Pony Express in paragraph 4?",
+          "options": [
+            "Its legend may exaggerate its historical importance.",
+            "It was more significant than historians usually admit.",
+            "It is rarely mentioned in accounts of the period.",
+            "It would have survived if its prices had been lower."
+          ],
+          "answer": 0,
+          "why": "Sus hazañas fueron 'often exaggerated', y los historiadores dicen que lo importante fue el telégrafo. La segunda dice lo contrario. La última no se puede inferir: también cerró por el telégrafo.",
+          "paragraph": 4
+        }
+      ]
+    },
+    {
+      "title": "Measuring the Universe",
+      "paragraphs": [
+        "For most of human history, the distances to the stars were a mystery. Astronomers could measure the distance to a few nearby stars using parallax, the slight shift in a star's apparent position as the Earth travels around the Sun. However, the more distant a star is, the smaller this shift becomes, and beyond a few hundred light-years it was too small to detect with the instruments of the early twentieth century. A different method was needed to measure the scale of the galaxy and the universe beyond it.",
+        "The key was found by Henrietta Swan Leavitt, who began working at the Harvard College Observatory in 1895. Leavitt was one of a group of women employed to examine photographic plates of the night sky and record the brightness of stars, work that was considered routine and was poorly paid. While studying a type of star called a Cepheid variable, which regularly grows brighter and dimmer, she noticed a striking pattern: the brighter the star, the longer it took to complete one cycle.",
+        "Leavitt's insight depended on a fortunate circumstance. The stars she studied were all located in the Small Magellanic Cloud, a distant group of stars that are all at roughly the same distance from the Earth. Therefore, differences in their apparent brightness reflected real differences in the amount of light they gave off, not differences in distance. By measuring how long a Cepheid took to complete its cycle, an astronomer could determine its true brightness. Comparing that figure with how bright the star appears from Earth then revealed how far away it is, since light grows fainter in a predictable way with distance.",
+        "Leavitt published her findings in 1912. Within about a decade, other astronomers had used her method to show that some faint, cloudy patches in the sky were not part of our galaxy at all, but separate galaxies millions of light-years away. Her discovery thus helped reveal that the universe is vastly larger than had been supposed. Leavitt herself received little recognition during her lifetime. She died in 1921, several years before the full significance of her work was understood."
+      ],
+      "questions": [
+        {
+          "prompt": "What is the main topic of the passage?",
+          "options": [
+            "How a discovery about certain stars made it possible to measure great distances",
+            "The limitations of parallax as a method of measuring distances to stars",
+            "The work of the women who examined photographic plates at Harvard",
+            "The discovery that some cloudy patches in the sky are separate galaxies"
+          ],
+          "answer": 0,
+          "why": "p1 el problema, p2-p3 el descubrimiento y cómo funciona, p4 sus consecuencias. Cada incorrecta es el detalle de un solo párrafo."
+        },
+        {
+          "prompt": "According to paragraph 1, why could parallax not be used to measure the distance to most stars?",
+          "options": [
+            "The shift in their apparent positions was too small to measure.",
+            "Their brightness changed as the Earth moved around the Sun.",
+            "They were too faint to appear on photographic plates.",
+            "Their distance from the Earth changed too much during the year."
+          ],
+          "answer": 0,
+          "why": "'the more distant a star is, the smaller this shift becomes, and... it was too small to detect'. Las demás mezclan ideas de otros párrafos (brillo, placas fotográficas).",
+          "paragraph": 1
+        },
+        {
+          "prompt": "The word \"routine\" in paragraph 2 is closest in meaning to",
+          "options": [
+            "ordinary",
+            "technical",
+            "demanding",
+            "temporary"
+          ],
+          "answer": 0,
+          "why": "Un trabajo 'considered routine and... poorly paid' = **ordinario**, de poco prestigio. 'technical' y 'demanding' describen bien el trabajo real, pero no lo que significa 'routine'.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "The word \"striking\" in paragraph 2 is closest in meaning to",
+          "options": [
+            "noticeable",
+            "complex",
+            "consistent",
+            "subtle"
+          ],
+          "answer": 0,
+          "why": "'striking pattern' = patrón **notable**. 'consistent' es tentador porque el patrón es regular, pero eso no es lo que dice la palabra. 'subtle' es casi lo opuesto.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "According to paragraph 2, what pattern did Leavitt notice in Cepheid variables?",
+          "options": [
+            "A star's brightness was related to the length of its cycle.",
+            "A star's distance was related to the length of its cycle.",
+            "Brighter stars completed their cycles more quickly.",
+            "All of the stars in the cloud had cycles of the same length."
+          ],
+          "answer": 0,
+          "why": "'the brighter the star, the longer it took to complete one cycle'. La segunda cambia brillo por distancia. La tercera invierte la relación (más brillante = MÁS lento).",
+          "paragraph": 2
+        },
+        {
+          "prompt": "Why does the author describe the location of the stars Leavitt studied as \"a fortunate circumstance\"?",
+          "options": [
+            "Because the stars were equally distant, their brightness differences were real.",
+            "Because the stars were close enough for parallax to measure their distances.",
+            "Because the cloud contained more Cepheid variables than any other region.",
+            "Because the stars in the cloud did not grow brighter and dimmer over time."
+          ],
+          "answer": 0,
+          "why": "'all at roughly the same distance... Therefore, differences in their apparent brightness reflected real differences'. La última contradice 'Cepheid variable, which regularly grows brighter and dimmer'.",
+          "paragraph": 3
+        },
+        {
+          "prompt": "The word \"it\" in the last sentence of paragraph 3 refers to",
+          "options": [
+            "the star",
+            "that figure",
+            "light",
+            "distance"
+          ],
+          "answer": 0,
+          "why": "'how bright the star appears from Earth then revealed how far away it is'. Lo que está lejos es la estrella.",
+          "paragraph": 3
+        },
+        {
+          "prompt": "Which of the following best expresses the essential information in the last sentence of paragraph 3?",
+          "options": [
+            "A star's distance can be found by comparing its true brightness with its apparent brightness.",
+            "A star's true brightness can be calculated once astronomers know its distance.",
+            "Stars that appear bright from Earth are always closer than stars that appear faint.",
+            "Light from a star grows fainter with distance, but not in a predictable way."
+          ],
+          "answer": 0,
+          "why": "Brillo real + brillo aparente = distancia. La segunda invierte la dirección del cálculo. La tercera ignora el brillo real. La cuarta contradice 'predictable'.",
+          "paragraph": 3
+        },
+        {
+          "prompt": "According to paragraph 4, Leavitt's method helped astronomers discover that",
+          "options": [
+            "some faint patches in the sky were galaxies outside our own",
+            "the Small Magellanic Cloud was much closer than expected",
+            "Cepheid variables exist only within our galaxy",
+            "our galaxy was larger than had been supposed"
+          ],
+          "answer": 0,
+          "why": "'some faint, cloudy patches... were not part of our galaxy at all, but separate galaxies'. La última es la trampa: lo que resultó más grande fue el UNIVERSO, no nuestra galaxia.",
+          "paragraph": 4
+        },
+        {
+          "prompt": "It can be inferred from paragraph 4 that",
+          "options": [
+            "Leavitt's work was not fully appreciated during her lifetime",
+            "Leavitt used her own method to discover other galaxies",
+            "Leavitt was well rewarded once her findings were published",
+            "other astronomers rejected Leavitt's findings at first"
+          ],
+          "answer": 0,
+          "why": "Recibió poco reconocimiento y murió 'several years before the full significance of her work was understood'. Las galaxias las encontraron 'other astronomers', que USARON su método, no lo rechazaron.",
+          "paragraph": 4
+        }
+      ]
+    }
+  ]
+}

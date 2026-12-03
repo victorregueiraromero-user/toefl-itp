@@ -1,0 +1,3752 @@
+[
+  {
+    "id": "S1",
+    "section": "structure",
+    "level": "normal",
+    "part": "Structure",
+    "topic": "Aposición",
+    "prompt": "Jupiter, _____ planet in the solar system, is made mostly of hydrogen and helium.",
+    "options": [
+      {
+        "text": "the largest",
+        "note": ""
+      },
+      {
+        "text": "it is the largest",
+        "note": "Agrega sujeto y verbo: quedan dos oraciones pegadas sin conector."
+      },
+      {
+        "text": "is the largest",
+        "note": "Agrega un segundo verbo; la oración ya tiene 'is made'."
+      },
+      {
+        "text": "which the largest",
+        "note": "'which' necesita verbo: 'which is the largest'."
+      }
+    ],
+    "answer": 0,
+    "why": "Entre comas va una **aposición**: un sustantivo que describe a Jupiter. La oración ya tiene sujeto (Jupiter) y verbo (is made).",
+    "trap": "Si la oración ya tiene sujeto + verbo, lo que va entre comas suele ser una aposición o una cláusula reducida.",
+    "hint": "La oración ya tiene sujeto (Jupiter) y verbo (is made). Lo que va entre comas solo describe a Jupiter, así que **no puede llevar otro verbo**. ¿Qué opción es solo un sustantivo?"
+  },
+  {
+    "id": "S2",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Voz pasiva",
+    "prompt": "Coffee _____ to Europe in the seventeenth century.",
+    "options": [
+      {
+        "text": "introduced",
+        "note": "Activa: diría que el café introdujo algo."
+      },
+      {
+        "text": "was introduced",
+        "note": ""
+      },
+      {
+        "text": "it was introduced",
+        "note": "'it' repite el sujeto (Coffee it was...)."
+      },
+      {
+        "text": "introducing",
+        "note": "Una forma -ing sola no es verbo principal."
+      }
+    ],
+    "answer": 1,
+    "why": "Falta el verbo principal. El café no introduce: **fue introducido**. Voz pasiva: was + participio.",
+    "trap": "Pregúntate: ¿el sujeto hace la acción o la recibe? Si la recibe, pasiva.",
+    "hint": "Pregúntate: ¿el café introdujo algo, o **alguien lo introdujo** a Europa? Fíjate también en 'in the seventeenth century': es pasado."
+  },
+  {
+    "id": "S3",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "Inversión",
+    "prompt": "Not only _____ flowers, but they also eat insects that damage crops.",
+    "options": [
+      {
+        "text": "bats pollinate",
+        "note": "Orden normal; después de 'Not only' al inicio no se permite."
+      },
+      {
+        "text": "do bats pollinate",
+        "note": ""
+      },
+      {
+        "text": "bats do pollinate",
+        "note": "El auxiliar va antes del sujeto, no después."
+      },
+      {
+        "text": "pollinate bats",
+        "note": "Cambia el significado: 'polinizan murciélagos'."
+      }
+    ],
+    "answer": 1,
+    "why": "Con **Not only** al inicio hay **inversión**, como en una pregunta: auxiliar + sujeto + verbo (do bats pollinate).",
+    "trap": "Not only, Never, Rarely, Seldom, Hardly al inicio = orden de pregunta.",
+    "hint": "La oración empieza con **Not only**. Cuando una frase negativa abre la oración, el orden cambia como en una pregunta. ¿Qué opción suena como pregunta?"
+  },
+  {
+    "id": "S4",
+    "section": "structure",
+    "level": "normal",
+    "part": "Structure",
+    "topic": "Doble comparativo",
+    "prompt": "The more you practice listening, _____ it becomes.",
+    "options": [
+      {
+        "text": "easier",
+        "note": "Falta 'the'."
+      },
+      {
+        "text": "the easier",
+        "note": ""
+      },
+      {
+        "text": "the more easy",
+        "note": "'easy' hace 'easier', no 'more easy'."
+      },
+      {
+        "text": "easiest",
+        "note": "Superlativo; aquí se describe un cambio proporcional."
+      }
+    ],
+    "answer": 1,
+    "why": "Estructura: **The + comparativo..., the + comparativo**. Si empieza con 'The more', la segunda parte también lleva 'the'.",
+    "trap": "'The more... the more', 'The bigger... the better'. Siempre en pareja.",
+    "hint": "La primera mitad dice 'The more...'. Esta estructura siempre va en **pareja**: busca una opción que repita la misma forma."
+  },
+  {
+    "id": "S5",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Conectores",
+    "prompt": "_____ water freezes, it expands.",
+    "options": [
+      {
+        "text": "When",
+        "note": ""
+      },
+      {
+        "text": "It is when",
+        "note": "Agrega sujeto y verbo extra; la oración se rompe."
+      },
+      {
+        "text": "Because of",
+        "note": "Va con sustantivo (because of the cold), no con cláusula."
+      },
+      {
+        "text": "During",
+        "note": "También va con sustantivo (during the winter)."
+      }
+    ],
+    "answer": 0,
+    "why": "Hay dos cláusulas (water freezes / it expands). Necesitas un **conector de cláusulas** como When.",
+    "trap": "Cláusula (sujeto + verbo): because, when, although. Sustantivo: because of, during, despite.",
+    "hint": "Hay dos ideas: el agua se congela / el agua se expande. Necesitas una palabra que las una y que tenga sentido de **tiempo o condición**."
+  },
+  {
+    "id": "S6",
+    "section": "structure",
+    "level": "normal",
+    "part": "Structure",
+    "topic": "Cláusula con that",
+    "prompt": "Most scientists agree _____ birds evolved from dinosaurs.",
+    "options": [
+      {
+        "text": "what",
+        "note": "'what' se usa cuando a la cláusula le falta algo (what they found). Aquí está completa."
+      },
+      {
+        "text": "that",
+        "note": ""
+      },
+      {
+        "text": "which",
+        "note": "'which' describe un sustantivo anterior; aquí no hay."
+      },
+      {
+        "text": "it",
+        "note": "'agree it birds...' no es gramatical."
+      }
+    ],
+    "answer": 1,
+    "why": "Después de agree, believe, think, say, una oración completa se introduce con **that**.",
+    "trap": "Lo que sigue está completo: that. Le falta sujeto u objeto: what.",
+    "hint": "Después de 'agree' viene una oración completa (birds evolved...). ¿Qué palabra introduce una oración completa después de un verbo como agree, say, think?"
+  },
+  {
+    "id": "S7",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "Inversión",
+    "prompt": "Rarely _____ snow in Miami.",
+    "options": [
+      {
+        "text": "there is",
+        "note": "Orden normal, no permitido después de Rarely al inicio."
+      },
+      {
+        "text": "is there",
+        "note": ""
+      },
+      {
+        "text": "there has",
+        "note": "'there has snow' no existe; sería 'there has been'."
+      },
+      {
+        "text": "it is",
+        "note": "'it is snow' significa 'eso es nieve'."
+      }
+    ],
+    "answer": 1,
+    "why": "**Rarely** al inicio exige inversión: 'there is' se convierte en 'is there'.",
+    "trap": "Misma familia que Not only: palabras negativas al inicio invierten.",
+    "hint": "'Rarely' al inicio es una palabra **negativa**. Igual que con Not only, el orden se invierte: verbo antes del sujeto."
+  },
+  {
+    "id": "S8",
+    "section": "structure",
+    "level": "normal",
+    "part": "Structure",
+    "topic": "Cláusula reducida",
+    "prompt": "The book _____ on the table belongs to my teacher.",
+    "options": [
+      {
+        "text": "lies",
+        "note": "Dos verbos conjugados sin conector (lies... belongs)."
+      },
+      {
+        "text": "lying",
+        "note": ""
+      },
+      {
+        "text": "is lying",
+        "note": "'is lying' y 'belongs' compiten como verbo principal."
+      },
+      {
+        "text": "it lies",
+        "note": "Agrega sujeto y verbo."
+      }
+    ],
+    "answer": 1,
+    "why": "El verbo principal es **belongs**. El hueco describe al libro: the book that is lying → the book **lying**.",
+    "trap": "Cuenta los verbos conjugados: una cláusula, un verbo. Si el principal ya está, el hueco va con -ing o participio.",
+    "hint": "La oración ya tiene verbo principal: 'belongs'. Lo que falta solo describe al libro. ¿El libro **hace** la acción de estar sobre la mesa? Busca una forma sin verbo conjugado."
+  },
+  {
+    "id": "S9",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Pronombre relativo",
+    "prompt": "Penguins are birds _____ cannot fly.",
+    "options": [
+      {
+        "text": "they",
+        "note": "Crea dos oraciones sin conector."
+      },
+      {
+        "text": "who",
+        "note": "'who' es para personas."
+      },
+      {
+        "text": "that",
+        "note": ""
+      },
+      {
+        "text": "what",
+        "note": "'what' nunca va justo después de un sustantivo."
+      }
+    ],
+    "answer": 2,
+    "why": "Cláusula relativa que describe 'birds' (animales): **that** o which.",
+    "trap": "who = personas; which / that = cosas y animales.",
+    "hint": "Necesitas una palabra que conecte 'birds' con 'cannot fly'. Penguins/birds son animales, no personas."
+  },
+  {
+    "id": "S10",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Superlativo",
+    "prompt": "Mount Everest is _____ mountain in the world.",
+    "options": [
+      {
+        "text": "higher",
+        "note": "Comparativo: es para comparar dos cosas."
+      },
+      {
+        "text": "the highest",
+        "note": ""
+      },
+      {
+        "text": "the most high",
+        "note": "Adjetivo corto: highest, no 'most high'."
+      },
+      {
+        "text": "highest",
+        "note": "Falta 'the'."
+      }
+    ],
+    "answer": 1,
+    "why": "Uno contra todos ('in the world') = **superlativo**: the + -est.",
+    "trap": "'in the world', 'of all', 'ever' = superlativo con the.",
+    "hint": "'in the world' compara con TODAS las montañas. ¿Comparativo o superlativo?"
+  },
+  {
+    "id": "S11",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "Frase participial",
+    "prompt": "_____ in 1876, the telephone changed the way people communicate.",
+    "options": [
+      {
+        "text": "Invented",
+        "note": ""
+      },
+      {
+        "text": "It was invented",
+        "note": "Oración completa antes de la coma, sin conector."
+      },
+      {
+        "text": "Inventing",
+        "note": "Activo: el teléfono estaría inventando algo."
+      },
+      {
+        "text": "Was invented",
+        "note": "Verbo sin sujeto."
+      }
+    ],
+    "answer": 0,
+    "why": "Frase participial al inicio. El sujeto (the telephone) **fue inventado**: significado pasivo, participio 'Invented'.",
+    "trap": "El sujeto después de la coma hace o recibe la acción de la frase inicial. Si la recibe: -ed.",
+    "hint": "El sujeto después de la coma es 'the telephone'. ¿El teléfono inventó algo o **fue inventado**? La frase inicial no lleva sujeto propio."
+  },
+  {
+    "id": "S12",
+    "section": "structure",
+    "level": "normal",
+    "part": "Structure",
+    "topic": "Tercer condicional",
+    "prompt": "If the students had studied more, they _____ the test.",
+    "options": [
+      {
+        "text": "would pass",
+        "note": "Segundo condicional; no combina con 'had studied'."
+      },
+      {
+        "text": "will pass",
+        "note": "Primer condicional; situación real o futura."
+      },
+      {
+        "text": "would have passed",
+        "note": ""
+      },
+      {
+        "text": "had passed",
+        "note": "'had passed' va en la parte del if, no en el resultado."
+      }
+    ],
+    "answer": 2,
+    "why": "Pasado irreal: **If + had + participio, would have + participio**.",
+    "trap": "had studied → would have passed. Memoriza las parejas de condicionales.",
+    "hint": "La primera parte usa 'had studied' (pasado que no ocurrió). Recuerda la pareja del tercer condicional: If + had + participio → **would have + participio**."
+  },
+  {
+    "id": "S13",
+    "section": "structure",
+    "level": "normal",
+    "part": "Structure",
+    "topic": "Despite vs although",
+    "prompt": "Despite _____, the team finished the project on time.",
+    "options": [
+      {
+        "text": "it rained",
+        "note": "Es una cláusula; necesitaría 'Although it rained'."
+      },
+      {
+        "text": "the rain",
+        "note": ""
+      },
+      {
+        "text": "of the rain",
+        "note": "'Despite of' es un error clásico; es 'despite' o 'in spite of'."
+      },
+      {
+        "text": "although rain",
+        "note": "Mezcla dos conectores."
+      }
+    ],
+    "answer": 1,
+    "why": "**Despite** va seguido de sustantivo o de -ing, nunca de una cláusula.",
+    "trap": "Despite / in spite of + sustantivo. Although / though + cláusula.",
+    "hint": "Después de 'Despite' solo puede ir un **sustantivo** o una forma -ing, nunca sujeto + verbo. Revisa qué opción no tiene verbo conjugado."
+  },
+  {
+    "id": "S14",
+    "section": "structure",
+    "level": "normal",
+    "part": "Structure",
+    "topic": "Which con comas",
+    "prompt": "The museum, _____ opened in 1990, attracts thousands of visitors every year.",
+    "options": [
+      {
+        "text": "that",
+        "note": "'that' no se usa entre comas."
+      },
+      {
+        "text": "which",
+        "note": ""
+      },
+      {
+        "text": "it",
+        "note": "Crea otra oración dentro de la oración."
+      },
+      {
+        "text": "what",
+        "note": "'what' no describe un sustantivo."
+      }
+    ],
+    "answer": 1,
+    "why": "Con comas es una cláusula **no restrictiva** (información extra). Se usa which, nunca that.",
+    "trap": "Coma + that = casi siempre incorrecto en el TOEFL.",
+    "hint": "Hay comas alrededor de la frase y se refiere a un museo (una cosa). Además, dentro de las comas falta el sujeto de 'opened'."
+  },
+  {
+    "id": "S15",
+    "section": "structure",
+    "level": "normal",
+    "part": "Structure",
+    "topic": "Paralelismo",
+    "prompt": "Honey is sweet, thick, and _____.",
+    "options": [
+      {
+        "text": "it lasts long",
+        "note": "Cláusula completa en una lista de adjetivos."
+      },
+      {
+        "text": "long-lasting",
+        "note": ""
+      },
+      {
+        "text": "lasting for long time",
+        "note": "Frase verbal y además falta 'a' (for a long time)."
+      },
+      {
+        "text": "lasts a long time",
+        "note": "Verbo en una lista de adjetivos."
+      }
+    ],
+    "answer": 1,
+    "why": "**Paralelismo**: en una lista, todo tiene la misma forma. sweet y thick son adjetivos, entonces long-lasting.",
+    "trap": "En listas con 'and', iguala la forma: adjetivo, adjetivo, adjetivo.",
+    "hint": "Mira la lista: sweet, thick, and ___. Las dos primeras son **adjetivos**. En una lista, todo debe tener la misma forma."
+  },
+  {
+    "id": "S16",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "There is / there are",
+    "prompt": "_____ many types of trees in the Amazon rainforest.",
+    "options": [
+      {
+        "text": "There are",
+        "note": ""
+      },
+      {
+        "text": "It is",
+        "note": "'It is' no expresa existencia y además es singular."
+      },
+      {
+        "text": "They are",
+        "note": "'They' no tiene a qué referirse; para decir que algo existe se usa 'there'."
+      },
+      {
+        "text": "Have",
+        "note": "'Have' necesita sujeto."
+      }
+    ],
+    "answer": 0,
+    "why": "Para decir que algo **existe** se usa there is / there are. 'many types' es plural, por eso es **There are**.",
+    "trap": "Existencia = there + be. El verbo concuerda con lo que viene después.",
+    "hint": "La oración dice que algo **existe** en la selva. Mira si lo que sigue (many types) es singular o plural."
+  },
+  {
+    "id": "S17",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Presente simple",
+    "prompt": "The sun _____ in the east.",
+    "options": [
+      {
+        "text": "rise",
+        "note": "Falta la -s de tercera persona (the sun = it)."
+      },
+      {
+        "text": "rising",
+        "note": "Una forma -ing sola no es verbo principal."
+      },
+      {
+        "text": "rises",
+        "note": ""
+      },
+      {
+        "text": "is rise",
+        "note": "'is' + forma base no existe."
+      }
+    ],
+    "answer": 2,
+    "why": "Es un hecho general: presente simple. Con un sujeto singular (the sun) el verbo lleva **-s**.",
+    "trap": "Hechos y verdades generales = presente simple.",
+    "hint": "Es un hecho general (el sol siempre sale por el este). El sujeto 'the sun' equivale a **it**: ¿qué le pasa al verbo con it?"
+  },
+  {
+    "id": "S18",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "Inversión de lugar",
+    "prompt": "In the middle of the lake _____ a small island.",
+    "options": [
+      {
+        "text": "there",
+        "note": "Falta el verbo."
+      },
+      {
+        "text": "is",
+        "note": ""
+      },
+      {
+        "text": "it is",
+        "note": "'it' no tiene referente y sobra."
+      },
+      {
+        "text": "has",
+        "note": "'has' necesitaría un sujeto antes."
+      }
+    ],
+    "answer": 1,
+    "why": "Cuando una oración empieza con una **frase de lugar**, el verbo puede ir antes del sujeto: In the middle of the lake **is** a small island.",
+    "trap": "Frase de lugar al inicio + verbo + sujeto: 'On the hill stands a castle'.",
+    "hint": "La oración empieza con un **lugar** (In the middle of the lake) y el sujeto 'a small island' va al final. Solo falta el verbo."
+  },
+  {
+    "id": "S19",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Comparativo",
+    "prompt": "The Amazon River carries more water _____ any other river in the world.",
+    "options": [
+      {
+        "text": "that",
+        "note": "'that' no se usa en comparaciones."
+      },
+      {
+        "text": "as",
+        "note": "'as' va en 'as much as', no con 'more'."
+      },
+      {
+        "text": "then",
+        "note": "'then' significa 'luego', no 'que'."
+      },
+      {
+        "text": "than",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "Comparativo: **more ... than**.",
+    "trap": "than (comparación) vs then (tiempo). Se confunden al leer rápido.",
+    "hint": "Busca la palabra 'more' antes del espacio. ¿Con qué palabra hace pareja 'more' en una comparación?"
+  },
+  {
+    "id": "S20",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "Cláusula sustantiva",
+    "prompt": "_____ the Pacific is the largest ocean on Earth is well known.",
+    "options": [
+      {
+        "text": "That",
+        "note": ""
+      },
+      {
+        "text": "What",
+        "note": "A la cláusula no le falta nada; 'what' se usa cuando falta sujeto u objeto."
+      },
+      {
+        "text": "It",
+        "note": "Crea dos verbos 'is' sin conector."
+      },
+      {
+        "text": "Because",
+        "note": "Una cláusula con 'because' no puede ser sujeto."
+      }
+    ],
+    "answer": 0,
+    "why": "Toda la frase 'That the Pacific is the largest ocean' es el **sujeto** del verbo 'is well known'. Una oración completa usada como sujeto empieza con **That**.",
+    "trap": "Dos verbos conjugados (is ... is) = necesitas un conector como that.",
+    "hint": "El espacio inicia una idea completa que funciona como **sujeto** de 'is well known'. ¿Qué palabra convierte una oración en sujeto?"
+  },
+  {
+    "id": "S21",
+    "section": "structure",
+    "level": "normal",
+    "part": "Structure",
+    "topic": "Comparativo",
+    "prompt": "Water boils at 100 degrees Celsius at sea level, but in the mountains it boils at a _____ temperature.",
+    "options": [
+      {
+        "text": "low",
+        "note": "El contexto compara dos lugares: necesitas comparativo."
+      },
+      {
+        "text": "lower",
+        "note": ""
+      },
+      {
+        "text": "lowest",
+        "note": "Superlativo; solo hay dos situaciones."
+      },
+      {
+        "text": "more low",
+        "note": "low es corto: lower."
+      }
+    ],
+    "answer": 1,
+    "why": "Se comparan dos situaciones (nivel del mar vs. montañas): **comparativo** lower.",
+    "trap": "Dos cosas comparadas = -er / more. Tres o más = -est / most.",
+    "hint": "'but' indica contraste: a nivel del mar 100 grados, PERO en las montañas... Piensa si es más alto o más bajo, y fíjate que antes va 'a'."
+  },
+  {
+    "id": "S22",
+    "section": "structure",
+    "level": "normal",
+    "part": "Structure",
+    "topic": "Used to",
+    "prompt": "When we were children, my sister and I _____ to the beach every summer.",
+    "options": [
+      {
+        "text": "use to go",
+        "note": "En oraciones afirmativas en pasado es 'used to'."
+      },
+      {
+        "text": "are used to going",
+        "note": "'be used to' significa 'estar acostumbrado', y está en presente."
+      },
+      {
+        "text": "used to go",
+        "note": ""
+      },
+      {
+        "text": "used going",
+        "note": "Después de 'used to' va la forma base."
+      }
+    ],
+    "answer": 2,
+    "why": "**used to + verbo base** = hábito en el pasado que ya no ocurre.",
+    "trap": "used to go (hábito pasado) vs be used to going (estar acostumbrado).",
+    "hint": "'When we were children' + 'every summer' = un **hábito del pasado** que ya no ocurre."
+  },
+  {
+    "id": "S23",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "Condicional invertido",
+    "prompt": "Had the scientists known about the risks, they _____ the experiment differently.",
+    "options": [
+      {
+        "text": "would have designed",
+        "note": ""
+      },
+      {
+        "text": "would design",
+        "note": "'Had known' es tercer condicional: el resultado lleva 'would have'."
+      },
+      {
+        "text": "will design",
+        "note": "Futuro real; no combina."
+      },
+      {
+        "text": "had designed",
+        "note": "El resultado no va en past perfect."
+      }
+    ],
+    "answer": 0,
+    "why": "'Had the scientists known' = **If the scientists had known** (inversión). Tercer condicional: would have + participio.",
+    "trap": "Had / Were / Should al inicio sin 'if' = condicional invertido.",
+    "hint": "La oración empieza con 'Had' sin 'If'. Es un condicional de pasado invertido. ¿Qué forma va en la segunda parte del tercer condicional?"
+  },
+  {
+    "id": "S24",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "Condicional invertido",
+    "prompt": "_____ you need more information, please contact the main office.",
+    "options": [
+      {
+        "text": "Had",
+        "note": "'Had you need' no es gramatical."
+      },
+      {
+        "text": "Should",
+        "note": ""
+      },
+      {
+        "text": "Were",
+        "note": "'Were you need' no es gramatical."
+      },
+      {
+        "text": "Did",
+        "note": "'Did you need' sería una pregunta."
+      }
+    ],
+    "answer": 1,
+    "why": "**Should you need** = If you need. Es una forma formal de condicional, muy usada en avisos.",
+    "trap": "Should + sujeto + verbo base al inicio = if.",
+    "hint": "La segunda parte da una instrucción para el futuro. El espacio reemplaza a 'If you need...'. ¿Qué modal puede **abrir** una condición sin 'if'?"
+  },
+  {
+    "id": "S25",
+    "section": "structure",
+    "level": "normal",
+    "part": "Structure",
+    "topic": "Cláusula reducida",
+    "prompt": "The Great Wall of China, _____ thousands of kilometers, was built over many centuries.",
+    "options": [
+      {
+        "text": "it stretches",
+        "note": "Crea otra oración dentro de la oración."
+      },
+      {
+        "text": "stretches",
+        "note": "Segundo verbo conjugado; ya está 'was built'."
+      },
+      {
+        "text": "which stretching",
+        "note": "'which' necesita verbo conjugado: 'which stretches'."
+      },
+      {
+        "text": "stretching",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "Entre comas va una descripción reducida: which stretches → **stretching**. El verbo principal es 'was built'.",
+    "trap": "Si entre comas no hay pronombre relativo, el verbo va en -ing o participio.",
+    "hint": "La oración ya tiene su verbo principal: 'was built'. Entre comas solo va una descripción de la muralla, **sin verbo conjugado**."
+  },
+  {
+    "id": "S26",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Preposiciones",
+    "prompt": "She is very interested _____ ancient history.",
+    "options": [
+      {
+        "text": "in",
+        "note": ""
+      },
+      {
+        "text": "on",
+        "note": "No se combina con 'interested'."
+      },
+      {
+        "text": "at",
+        "note": "'good at', no 'interested at'."
+      },
+      {
+        "text": "for",
+        "note": "No se combina con 'interested'."
+      }
+    ],
+    "answer": 0,
+    "why": "La combinación fija es **interested in**.",
+    "trap": "Memoriza adjetivo + preposición: interested in, good at, afraid of, famous for.",
+    "hint": "Es una preposición fija que se aprende de memoria con 'interested'."
+  },
+  {
+    "id": "S27",
+    "section": "structure",
+    "level": "normal",
+    "part": "Structure",
+    "topic": "Fewer vs less",
+    "prompt": "The museum has _____ paintings than the gallery across the street.",
+    "options": [
+      {
+        "text": "less",
+        "note": "'less' es para incontables (less water)."
+      },
+      {
+        "text": "few",
+        "note": "Falta el comparativo antes de 'than'."
+      },
+      {
+        "text": "fewer",
+        "note": ""
+      },
+      {
+        "text": "fewest",
+        "note": "Superlativo; aquí se comparan dos lugares."
+      }
+    ],
+    "answer": 2,
+    "why": "paintings es **contable** y hay comparación (than): **fewer**.",
+    "trap": "fewer + contables; less + incontables.",
+    "hint": "'paintings' se puede contar (one painting, two paintings). ¿Fewer o less?"
+  },
+  {
+    "id": "S28",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "Inversión",
+    "prompt": "Not until the invention of the printing press _____ widely available in Europe.",
+    "options": [
+      {
+        "text": "books became",
+        "note": "Después de 'Not until' al inicio se invierte."
+      },
+      {
+        "text": "did books become",
+        "note": ""
+      },
+      {
+        "text": "books did become",
+        "note": "El auxiliar va antes del sujeto."
+      },
+      {
+        "text": "becoming books",
+        "note": "No tiene verbo conjugado."
+      }
+    ],
+    "answer": 1,
+    "why": "**Not until** al inicio provoca inversión en la cláusula principal: did + sujeto + verbo.",
+    "trap": "Not until, Only after, Only when, Never, Rarely = inversión.",
+    "hint": "'Not until' al inicio provoca **inversión**: auxiliar + sujeto + verbo, como en una pregunta."
+  },
+  {
+    "id": "S29",
+    "section": "structure",
+    "level": "normal",
+    "part": "Structure",
+    "topic": "Verbo + objeto + to",
+    "prompt": "The professor asked the students _____ their essays by Friday.",
+    "options": [
+      {
+        "text": "to submit",
+        "note": ""
+      },
+      {
+        "text": "submit",
+        "note": "Después de 'ask someone' va 'to + verbo'."
+      },
+      {
+        "text": "submitting",
+        "note": "No se usa -ing después de 'ask someone'."
+      },
+      {
+        "text": "that submit",
+        "note": "Falta sujeto en la cláusula."
+      }
+    ],
+    "answer": 0,
+    "why": "Estructura: **ask + persona + to + verbo**.",
+    "trap": "ask, tell, want, allow, expect + persona + to.",
+    "hint": "Estructura: **ask + persona + ___ + verbo**. ¿Qué palabra va entre la persona y el verbo?"
+  },
+  {
+    "id": "S30",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "It was not until",
+    "prompt": "It was not until 1969 _____ humans walked on the Moon.",
+    "options": [
+      {
+        "text": "when",
+        "note": "La estructura fija usa 'that'."
+      },
+      {
+        "text": "which",
+        "note": "'which' necesitaría un sustantivo antes."
+      },
+      {
+        "text": "so",
+        "note": "'so' indica consecuencia."
+      },
+      {
+        "text": "that",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "Estructura fija: **It was not until + tiempo + that + cláusula**.",
+    "trap": "It is / was ... that: estructura de énfasis. Siempre 'that'.",
+    "hint": "'It was not until 1969 ___ humans walked...'. Esta estructura tiene una palabra fija que conecta las dos partes."
+  },
+  {
+    "id": "S31",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Incontables",
+    "prompt": "There _____ a lot of traffic in the city this morning.",
+    "options": [
+      {
+        "text": "were",
+        "note": "traffic es incontable: singular."
+      },
+      {
+        "text": "have",
+        "note": "Con 'there' se usa 'be' para existencia."
+      },
+      {
+        "text": "was",
+        "note": ""
+      },
+      {
+        "text": "had",
+        "note": "Con 'there' se usa 'be' para existencia."
+      }
+    ],
+    "answer": 2,
+    "why": "**traffic** es incontable, así que el verbo va en singular: there **was**.",
+    "trap": "Incontables comunes: traffic, information, advice, furniture, homework, money.",
+    "hint": "'traffic' ¿se puede contar? Si es incontable, el verbo va en singular. Además, 'this morning' ya pasó."
+  },
+  {
+    "id": "S32",
+    "section": "structure",
+    "level": "normal",
+    "part": "Structure",
+    "topic": "Gerundio como sujeto",
+    "prompt": "_____ is a common way to reduce stress.",
+    "options": [
+      {
+        "text": "Exercising regularly",
+        "note": ""
+      },
+      {
+        "text": "Exercise regular",
+        "note": "'regular' es adjetivo; con un verbo va el adverbio 'regularly'."
+      },
+      {
+        "text": "To exercising",
+        "note": "'To' + -ing no es gramatical aquí."
+      },
+      {
+        "text": "Regularly exercises",
+        "note": "Verbo conjugado sin sujeto."
+      }
+    ],
+    "answer": 0,
+    "why": "El sujeto puede ser un **gerundio** (-ing): 'Exercising regularly is...'.",
+    "trap": "Si el hueco es el sujeto y hay acción, piensa en -ing.",
+    "hint": "Falta el **sujeto** de 'is'. Una acción como sujeto se expresa con una forma especial del verbo."
+  },
+  {
+    "id": "S33",
+    "section": "structure",
+    "level": "normal",
+    "part": "Structure",
+    "topic": "Comparación con números",
+    "prompt": "Coast redwoods, the tallest trees on Earth, can grow _____ 100 meters tall.",
+    "options": [
+      {
+        "text": "most than",
+        "note": "No existe."
+      },
+      {
+        "text": "more than",
+        "note": ""
+      },
+      {
+        "text": "more as",
+        "note": "Se usa 'than', no 'as'."
+      },
+      {
+        "text": "the most",
+        "note": "Superlativo; aquí se compara con una cifra."
+      }
+    ],
+    "answer": 1,
+    "why": "Con cifras: **more than** 100 meters.",
+    "trap": "more than / less than + número.",
+    "hint": "Se compara con un número (100 meters). ¿Cómo se dice 'más de' + número en inglés?"
+  },
+  {
+    "id": "S34",
+    "section": "structure",
+    "level": "normal",
+    "part": "Structure",
+    "topic": "Relativo de lugar",
+    "prompt": "The city _____ I was born is near the mountains.",
+    "options": [
+      {
+        "text": "which",
+        "note": "'which' necesitaría preposición: 'in which'."
+      },
+      {
+        "text": "when",
+        "note": "'when' es para tiempo."
+      },
+      {
+        "text": "where",
+        "note": ""
+      },
+      {
+        "text": "what",
+        "note": "'what' no va después de un sustantivo."
+      }
+    ],
+    "answer": 2,
+    "why": "Para un **lugar** donde ocurre algo: where (= in which).",
+    "trap": "where = lugar, when = tiempo, whose = posesión.",
+    "hint": "Después del espacio hay sujeto + verbo completo (I was born). El espacio se refiere a un **lugar** (the city)."
+  },
+  {
+    "id": "S35",
+    "section": "structure",
+    "level": "normal",
+    "part": "Structure",
+    "topic": "Conectores",
+    "prompt": "Dolphins are mammals, _____ they must come to the surface to breathe air.",
+    "options": [
+      {
+        "text": "but",
+        "note": "No hay contraste."
+      },
+      {
+        "text": "because of",
+        "note": "Va con sustantivo, no con cláusula."
+      },
+      {
+        "text": "although",
+        "note": "No hay contraste."
+      },
+      {
+        "text": "so",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "La segunda parte es una **consecuencia** de la primera: so.",
+    "trap": "Lee la relación lógica: causa, consecuencia o contraste.",
+    "hint": "Primera idea: son mamíferos. Segunda idea: deben salir a respirar. ¿La segunda es causa o **consecuencia** de la primera?"
+  },
+  {
+    "id": "S36",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "Inversión con so",
+    "prompt": "So strong _____ that several trees fell in the park.",
+    "options": [
+      {
+        "text": "the wind was",
+        "note": "Con 'So + adjetivo' al inicio se invierte."
+      },
+      {
+        "text": "was the wind",
+        "note": ""
+      },
+      {
+        "text": "the wind",
+        "note": "Falta el verbo."
+      },
+      {
+        "text": "it was wind",
+        "note": "'it' sobra y falta 'the'."
+      }
+    ],
+    "answer": 1,
+    "why": "**So + adjetivo** al inicio: verbo antes del sujeto (So strong was the wind that...).",
+    "trap": "Forma normal: The wind was so strong that... Invertida: So strong was the wind that...",
+    "hint": "La oración empieza con 'So strong'. Cuando so + adjetivo abre la oración, el verbo va **antes** del sujeto."
+  },
+  {
+    "id": "S37",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Presente perfecto",
+    "prompt": "I have never _____ such a beautiful sunset.",
+    "options": [
+      {
+        "text": "seen",
+        "note": ""
+      },
+      {
+        "text": "saw",
+        "note": "Después de 'have' va el participio, no el pasado."
+      },
+      {
+        "text": "see",
+        "note": "Forma base; 'have' pide participio."
+      },
+      {
+        "text": "seeing",
+        "note": "'have seeing' no existe."
+      }
+    ],
+    "answer": 0,
+    "why": "Presente perfecto: **have + participio** (see, saw, seen).",
+    "trap": "have / has / had + participio (tercera columna).",
+    "hint": "Después de 'have never' va un **participio** (tercera columna). ¿Cuál es el participio de see?"
+  },
+  {
+    "id": "S38",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "Infinitivo pasivo",
+    "prompt": "The bridge _____ next year will connect the two islands.",
+    "options": [
+      {
+        "text": "built",
+        "note": "Indica pasado, pero el puente se construirá el próximo año."
+      },
+      {
+        "text": "building",
+        "note": "Activo: el puente estaría construyendo algo."
+      },
+      {
+        "text": "to be built",
+        "note": ""
+      },
+      {
+        "text": "is built",
+        "note": "Segundo verbo conjugado; el principal es 'will connect'."
+      }
+    ],
+    "answer": 2,
+    "why": "Para algo que **se va a construir**: infinitivo pasivo 'to be built'. El verbo principal es 'will connect'.",
+    "trap": "Mira las pistas de tiempo (next year) y quién hace la acción.",
+    "hint": "El puente todavía no existe (next year) y no se construye solo: alguien lo construirá. Busca una forma **pasiva y futura** que describa al puente."
+  },
+  {
+    "id": "S39",
+    "section": "structure",
+    "level": "normal",
+    "part": "Structure",
+    "topic": "Neither ... nor",
+    "prompt": "Neither the teacher nor the students _____ the answer.",
+    "options": [
+      {
+        "text": "know",
+        "note": ""
+      },
+      {
+        "text": "knows",
+        "note": "Con neither...nor el verbo concuerda con el sujeto más cercano (students)."
+      },
+      {
+        "text": "knowing",
+        "note": "No es verbo conjugado."
+      },
+      {
+        "text": "is knowing",
+        "note": "know no se usa en progresivo."
+      }
+    ],
+    "answer": 0,
+    "why": "Con **neither ... nor** y **either ... or**, el verbo concuerda con el sujeto más cercano: students → **know**.",
+    "trap": "Regla de proximidad: mira el sustantivo justo antes del verbo.",
+    "hint": "Con neither ... nor, el verbo concuerda con el sustantivo **más cercano**. ¿Cuál está más cerca del espacio?"
+  },
+  {
+    "id": "S40",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Adverbios",
+    "prompt": "She speaks English very _____.",
+    "options": [
+      {
+        "text": "good",
+        "note": "'good' es adjetivo; para describir un verbo va un adverbio."
+      },
+      {
+        "text": "goodly",
+        "note": "No existe."
+      },
+      {
+        "text": "better than",
+        "note": "Falta el término de comparación."
+      },
+      {
+        "text": "well",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "Para describir **cómo** se hace una acción se usa un adverbio: well.",
+    "trap": "good (adjetivo) vs well (adverbio).",
+    "hint": "El espacio describe **cómo habla** (un verbo). ¿Adjetivo o adverbio?"
+  },
+  {
+    "id": "S41",
+    "section": "structure",
+    "level": "normal",
+    "part": "Structure",
+    "topic": "Not only ... but also",
+    "prompt": "Not only is the Sahara extremely hot, _____ it is also very dry.",
+    "options": [
+      {
+        "text": "and",
+        "note": "La pareja fija es 'not only ... but also'."
+      },
+      {
+        "text": "but",
+        "note": ""
+      },
+      {
+        "text": "so",
+        "note": "No es consecuencia."
+      },
+      {
+        "text": "or",
+        "note": "No es alternativa."
+      }
+    ],
+    "answer": 1,
+    "why": "Pareja fija: **not only ... but (also)**.",
+    "trap": "Parejas: both...and, either...or, neither...nor, not only...but also.",
+    "hint": "La oración empieza con 'Not only'. ¿Con qué palabra hace pareja siempre?"
+  },
+  {
+    "id": "S42",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "Concordancia",
+    "prompt": "_____ of the planets in our solar system has its own unique characteristics.",
+    "options": [
+      {
+        "text": "All",
+        "note": "'All of the planets' pediría 'have their'."
+      },
+      {
+        "text": "Most",
+        "note": "'Most of the planets' pediría 'have'."
+      },
+      {
+        "text": "Each",
+        "note": ""
+      },
+      {
+        "text": "Many",
+        "note": "'Many of the planets' pediría 'have'."
+      }
+    ],
+    "answer": 2,
+    "why": "El verbo es **has** y el posesivo **its** (singulares). Solo **Each** es singular.",
+    "trap": "Usa el verbo para elegir el sujeto: has / its = singular.",
+    "hint": "El verbo es 'has' (singular) y luego 'its'. Necesitas una palabra que tome **cada planeta uno por uno**."
+  },
+  {
+    "id": "S43",
+    "section": "structure",
+    "level": "normal",
+    "part": "Structure",
+    "topic": "Make + base",
+    "prompt": "The teacher made the students _____ the chapter again.",
+    "options": [
+      {
+        "text": "read",
+        "note": ""
+      },
+      {
+        "text": "to read",
+        "note": "Con 'make' en activa no se usa 'to'."
+      },
+      {
+        "text": "reading",
+        "note": "No va -ing después de 'make someone'."
+      },
+      {
+        "text": "reads",
+        "note": "No se conjuga."
+      }
+    ],
+    "answer": 0,
+    "why": "**make / let / have + persona + verbo base**.",
+    "trap": "make, let, have = sin 'to'. Pero en pasiva: 'They were made to read'.",
+    "hint": "Estructura: **make + persona + verbo**. Después de make (obligar), ¿el verbo lleva 'to'?"
+  },
+  {
+    "id": "S44",
+    "section": "structure",
+    "level": "normal",
+    "part": "Structure",
+    "topic": "Cláusula adverbial",
+    "prompt": "Although _____ very small, the hummingbird can fly backward.",
+    "options": [
+      {
+        "text": "it",
+        "note": "Falta el verbo."
+      },
+      {
+        "text": "is",
+        "note": "Falta el sujeto."
+      },
+      {
+        "text": "it is",
+        "note": ""
+      },
+      {
+        "text": "being",
+        "note": "'Although being' no es la forma correcta."
+      }
+    ],
+    "answer": 2,
+    "why": "'Although' introduce una cláusula completa: sujeto + verbo (**it is**).",
+    "trap": "Although + sujeto + verbo. Revisa que no falte ninguno de los dos.",
+    "hint": "'Although' introduce una oración completa: necesita **sujeto + verbo**. Revisa qué opción tiene los dos."
+  },
+  {
+    "id": "S45",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Much vs many",
+    "prompt": "How _____ does it cost to fly to Cancún?",
+    "options": [
+      {
+        "text": "much",
+        "note": ""
+      },
+      {
+        "text": "many",
+        "note": "'many' es para contables."
+      },
+      {
+        "text": "long",
+        "note": "Pregunta por tiempo, no por precio."
+      },
+      {
+        "text": "more",
+        "note": "No forma la pregunta de precio."
+      }
+    ],
+    "answer": 0,
+    "why": "Para preguntar por **precio**: How much.",
+    "trap": "How much (precio, incontables) / How many (contables).",
+    "hint": "Se pregunta por el **precio**. El dinero en general es incontable."
+  },
+  {
+    "id": "S46",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "Doble comparativo",
+    "prompt": "The more carefully you read the question, _____ mistakes you will make.",
+    "options": [
+      {
+        "text": "fewer",
+        "note": "Falta 'the'."
+      },
+      {
+        "text": "the less",
+        "note": "mistakes es contable: fewer."
+      },
+      {
+        "text": "the more few",
+        "note": "No existe."
+      },
+      {
+        "text": "the fewer",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "Doble comparativo **the ..., the ...** + mistakes contable = **the fewer**.",
+    "trap": "Dos reglas a la vez: 'the' en ambas partes y fewer con contables.",
+    "hint": "Otra vez 'The more...'. La segunda parte también empieza con 'the' + comparativo. 'mistakes' es contable."
+  },
+  {
+    "id": "S47",
+    "section": "structure",
+    "level": "normal",
+    "part": "Structure",
+    "topic": "Comparativo",
+    "prompt": "Light travels _____ than sound.",
+    "options": [
+      {
+        "text": "more fast",
+        "note": "fast es corto: faster."
+      },
+      {
+        "text": "much faster",
+        "note": ""
+      },
+      {
+        "text": "much fast",
+        "note": "Falta el comparativo."
+      },
+      {
+        "text": "fastest",
+        "note": "Superlativo con 'than' no es correcto."
+      }
+    ],
+    "answer": 1,
+    "why": "Comparativo de fast = **faster**. 'much' lo intensifica (mucho más rápido).",
+    "trap": "much / far / a lot + comparativo para intensificar.",
+    "hint": "Hay 'than' después del espacio: necesitas un **comparativo**. ¿Puedes intensificarlo?"
+  },
+  {
+    "id": "S48",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "Inversión",
+    "prompt": "Only after the storm had passed _____ to leave the building.",
+    "options": [
+      {
+        "text": "the people were allowed",
+        "note": "Después de 'Only after...' al inicio se invierte."
+      },
+      {
+        "text": "were the people allowed",
+        "note": ""
+      },
+      {
+        "text": "the people allowed",
+        "note": "Cambia el sentido (activa) y no invierte."
+      },
+      {
+        "text": "allowed the people",
+        "note": "No tiene verbo auxiliar."
+      }
+    ],
+    "answer": 1,
+    "why": "**Only after** al inicio: inversión en la cláusula principal (were the people allowed).",
+    "trap": "Only + tiempo al inicio = orden de pregunta.",
+    "hint": "'Only after...' al inicio provoca **inversión**: el auxiliar va antes del sujeto."
+  },
+  {
+    "id": "S49",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "Cláusula sustantiva",
+    "prompt": "_____ the universe began is one of the biggest questions in science.",
+    "options": [
+      {
+        "text": "How",
+        "note": ""
+      },
+      {
+        "text": "That how",
+        "note": "Dos conectores juntos."
+      },
+      {
+        "text": "It",
+        "note": "Crea dos verbos sin conector."
+      },
+      {
+        "text": "Because",
+        "note": "Una cláusula con 'because' no puede ser sujeto."
+      }
+    ],
+    "answer": 0,
+    "why": "'How the universe began' es el **sujeto** de 'is'. Una pregunta indirecta puede funcionar como sujeto, con orden normal (sujeto + verbo).",
+    "trap": "Pregunta indirecta: how / why / where + sujeto + verbo (sin invertir).",
+    "hint": "El espacio inicia una idea que es **sujeto** de 'is one of the biggest questions'. Piensa: la pregunta es sobre la **manera** en que empezó el universo."
+  },
+  {
+    "id": "S50",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Futuro planeado",
+    "prompt": "Maria _____ to Canada next month; she already bought her ticket.",
+    "options": [
+      {
+        "text": "traveled",
+        "note": "Pasado; 'next month' es futuro."
+      },
+      {
+        "text": "has traveled",
+        "note": "Presente perfecto; no va con 'next month'."
+      },
+      {
+        "text": "is going to travel",
+        "note": ""
+      },
+      {
+        "text": "travel",
+        "note": "Falta la -s y no indica futuro."
+      }
+    ],
+    "answer": 2,
+    "why": "'next month' + plan ya decidido (compró el boleto) = **be going to**.",
+    "trap": "Busca las pistas de tiempo: next, yesterday, since, ago.",
+    "hint": "'she already bought her ticket' = es un **plan decidido** antes de hablar."
+  },
+  {
+    "id": "S51",
+    "section": "structure",
+    "level": "normal",
+    "part": "Structure",
+    "topic": "The first + to",
+    "prompt": "Charles Lindbergh was the first person _____ alone and nonstop across the Atlantic.",
+    "options": [
+      {
+        "text": "to fly",
+        "note": ""
+      },
+      {
+        "text": "flew",
+        "note": "Segundo verbo conjugado sin conector."
+      },
+      {
+        "text": "who flying",
+        "note": "'who' necesita verbo conjugado."
+      },
+      {
+        "text": "flying",
+        "note": "Después de 'the first person' se usa 'to + verbo'."
+      }
+    ],
+    "answer": 0,
+    "why": "**the first / the last / the only + sustantivo + to + verbo**.",
+    "trap": "the first person to..., the only one to...",
+    "hint": "'the first person ___ alone' : después de 'the first', 'the last' o 'the only' + persona, ¿qué forma del verbo va?"
+  },
+  {
+    "id": "S52",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "Cláusula relativa",
+    "prompt": "Volcanoes, _____ found on every continent, are openings in the Earth's crust.",
+    "options": [
+      {
+        "text": "are",
+        "note": "Segundo verbo conjugado; el principal es 'are openings'."
+      },
+      {
+        "text": "which are",
+        "note": ""
+      },
+      {
+        "text": "they are",
+        "note": "Crea otra oración sin conector."
+      },
+      {
+        "text": "which they",
+        "note": "Falta el verbo."
+      }
+    ],
+    "answer": 1,
+    "why": "Entre comas: cláusula relativa completa **which are found**. El verbo principal es 'are openings'.",
+    "trap": "Entre comas: which + verbo, o la forma reducida (solo 'found').",
+    "hint": "Entre comas hay que describir a los volcanes, y 'found' es participio. Para una cláusula completa necesitas pronombre relativo + **verbo be**."
+  },
+  {
+    "id": "S53",
+    "section": "structure",
+    "level": "normal",
+    "part": "Structure",
+    "topic": "Cláusula relativa",
+    "prompt": "Students _____ their homework late will lose points.",
+    "options": [
+      {
+        "text": "submit",
+        "note": "Dos verbos conjugados (submit ... will lose)."
+      },
+      {
+        "text": "they submit",
+        "note": "Agrega sujeto y verbo."
+      },
+      {
+        "text": "who submit",
+        "note": ""
+      },
+      {
+        "text": "submits",
+        "note": "Además de sobrar, no concuerda con 'students'."
+      }
+    ],
+    "answer": 2,
+    "why": "La cláusula relativa **who submit** describe a los estudiantes. El verbo principal es 'will lose'.",
+    "trap": "Si ves dos verbos y un solo sujeto, falta el relativo (who, which, that).",
+    "hint": "La oración ya tiene verbo principal (will lose). Falta describir a qué estudiantes nos referimos: pronombre relativo + verbo en **presente plural**."
+  },
+  {
+    "id": "S54",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Because vs because of",
+    "prompt": "We stayed home _____ it was raining.",
+    "options": [
+      {
+        "text": "because",
+        "note": ""
+      },
+      {
+        "text": "because of",
+        "note": "Va con sustantivo: 'because of the rain'."
+      },
+      {
+        "text": "despite",
+        "note": "Contraste y además va con sustantivo."
+      },
+      {
+        "text": "so",
+        "note": "Indica consecuencia; el orden lógico no encaja."
+      }
+    ],
+    "answer": 0,
+    "why": "'it was raining' es una cláusula y es la **causa**: because.",
+    "trap": "because + cláusula; because of + sustantivo.",
+    "hint": "Después del espacio hay sujeto + verbo completo (it was raining). ¿because o because of?"
+  },
+  {
+    "id": "S55",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "Inversión",
+    "prompt": "Seldom _____ such a large crowd at a local football game.",
+    "options": [
+      {
+        "text": "we have seen",
+        "note": "Después de Seldom al inicio se invierte."
+      },
+      {
+        "text": "have we seen",
+        "note": ""
+      },
+      {
+        "text": "we saw",
+        "note": "Orden normal."
+      },
+      {
+        "text": "seeing we",
+        "note": "No tiene verbo conjugado."
+      }
+    ],
+    "answer": 1,
+    "why": "**Seldom** (= rara vez) al inicio exige inversión: have we seen.",
+    "trap": "Seldom, Rarely, Never, Hardly, Little al inicio = orden de pregunta.",
+    "hint": "'Seldom' es negativa. Al inicio provoca **inversión**: auxiliar + sujeto."
+  },
+  {
+    "id": "S56",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "Participio inicial",
+    "prompt": "_____ by the ancient Maya, the calendar was remarkably accurate.",
+    "options": [
+      {
+        "text": "Developed",
+        "note": ""
+      },
+      {
+        "text": "Developing",
+        "note": "Activo: el calendario estaría desarrollando algo."
+      },
+      {
+        "text": "It was developed",
+        "note": "Oración completa antes de la coma, sin conector."
+      },
+      {
+        "text": "Was developed",
+        "note": "Verbo sin sujeto."
+      }
+    ],
+    "answer": 0,
+    "why": "El calendario **fue desarrollado** por los mayas: participio pasado (significado pasivo).",
+    "trap": "by + agente = pista de pasiva.",
+    "hint": "El sujeto después de la coma es 'the calendar'. ¿El calendario desarrolló algo o **fue desarrollado**?"
+  },
+  {
+    "id": "S57",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "Reducción",
+    "prompt": "The saguaro cactus, _____ in the Sonoran Desert, can live for more than 150 years.",
+    "options": [
+      {
+        "text": "is found only",
+        "note": "Segundo verbo conjugado; el principal es 'can live'."
+      },
+      {
+        "text": "found only",
+        "note": ""
+      },
+      {
+        "text": "it is found only",
+        "note": "Crea otra oración."
+      },
+      {
+        "text": "which found only",
+        "note": "Sin 'is', 'which found' significa que el cactus encontró algo."
+      }
+    ],
+    "answer": 1,
+    "why": "Cláusula reducida: which is found only → **found only**.",
+    "trap": "Entre comas + participio = cláusula relativa reducida.",
+    "hint": "La oración ya tiene verbo principal (can live). Entre comas solo va una descripción del cactus, **sin verbo conjugado**."
+  },
+  {
+    "id": "S58",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "Scarcely ... when",
+    "prompt": "Scarcely had the experiment begun _____ the equipment failed.",
+    "options": [
+      {
+        "text": "when",
+        "note": ""
+      },
+      {
+        "text": "than",
+        "note": "'than' va con 'No sooner'."
+      },
+      {
+        "text": "that",
+        "note": "No forma la pareja."
+      },
+      {
+        "text": "then",
+        "note": "No forma la pareja."
+      }
+    ],
+    "answer": 0,
+    "why": "Pareja fija: **Scarcely / Hardly ... when**.",
+    "trap": "Hardly / Scarcely ... when. No sooner ... than.",
+    "hint": "'Scarcely had...' tiene una palabra pareja fija. (Pista: es la misma que con 'Hardly had...')."
+  },
+  {
+    "id": "S59",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "No sooner ... than",
+    "prompt": "No sooner had the concert started _____ it began to rain.",
+    "options": [
+      {
+        "text": "when",
+        "note": "'when' va con Hardly / Scarcely."
+      },
+      {
+        "text": "that",
+        "note": "No forma la pareja."
+      },
+      {
+        "text": "than",
+        "note": ""
+      },
+      {
+        "text": "then",
+        "note": "Error de ortografía frecuente: then ≠ than."
+      }
+    ],
+    "answer": 2,
+    "why": "Pareja fija: **No sooner ... than**.",
+    "trap": "No sooner es comparativo: por eso lleva than.",
+    "hint": "'No sooner had...' tiene una pareja fija. Recuerda que 'sooner' es comparativo."
+  },
+  {
+    "id": "S60",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "Subjuntivo",
+    "prompt": "It is essential that every applicant _____ a copy of the form.",
+    "options": [
+      {
+        "text": "submits",
+        "note": "Con 'It is essential that' se usa la forma base."
+      },
+      {
+        "text": "will submit",
+        "note": "No se usa will."
+      },
+      {
+        "text": "submitted",
+        "note": "No se usa el pasado."
+      },
+      {
+        "text": "submit",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "Después de **It is essential / important / necessary that** el verbo va en forma base (subjuntivo).",
+    "trap": "essential, vital, important, necessary, recommend, suggest + that + verbo base.",
+    "hint": "'It is essential that...' pide el **verbo base** sin -s, aunque el sujeto sea singular. Es el subjuntivo."
+  },
+  {
+    "id": "S61",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "Inversión",
+    "prompt": "Not only _____ the first woman to fly solo across the Atlantic, but she also wrote several books.",
+    "options": [
+      {
+        "text": "was Amelia Earhart",
+        "note": ""
+      },
+      {
+        "text": "Amelia Earhart was",
+        "note": "Sin inversión."
+      },
+      {
+        "text": "Amelia Earhart",
+        "note": "Falta el verbo."
+      },
+      {
+        "text": "was she Amelia Earhart",
+        "note": "Repite el sujeto."
+      }
+    ],
+    "answer": 0,
+    "why": "Not only al inicio: **was + sujeto**.",
+    "trap": "Con el verbo 'be', la inversión es simplemente be + sujeto.",
+    "hint": "'Not only' al inicio = **inversión**. El verbo es 'was' y el sujeto es 'Amelia Earhart'."
+  },
+  {
+    "id": "S62",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "As ... so",
+    "prompt": "_____ the population of Mexico City has grown, so has the demand for water.",
+    "options": [
+      {
+        "text": "Because of",
+        "note": "Va con sustantivo."
+      },
+      {
+        "text": "As",
+        "note": ""
+      },
+      {
+        "text": "Despite",
+        "note": "Va con sustantivo y es contraste."
+      },
+      {
+        "text": "Even",
+        "note": "No es conector de cláusulas."
+      }
+    ],
+    "answer": 1,
+    "why": "**As** = a medida que. 'As X has grown, so has Y' = dos cambios paralelos.",
+    "trap": "As ... so + auxiliar + sujeto = 'a medida que... también'.",
+    "hint": "La segunda parte dice 'so has the demand'. La primera parte necesita una palabra que haga pareja: 'a medida que...'."
+  },
+  {
+    "id": "S63",
+    "section": "structure",
+    "level": "hard",
+    "part": "Structure",
+    "topic": "Along with",
+    "prompt": "The professor, along with her students, _____ to the conference next week.",
+    "options": [
+      {
+        "text": "are going",
+        "note": "'along with her students' no cambia el sujeto."
+      },
+      {
+        "text": "going",
+        "note": "Falta el auxiliar."
+      },
+      {
+        "text": "is going",
+        "note": ""
+      },
+      {
+        "text": "were go",
+        "note": "No es gramatical."
+      }
+    ],
+    "answer": 2,
+    "why": "El sujeto es **The professor** (singular). 'along with...' es información extra.",
+    "trap": "along with, as well as, together with, accompanied by: no cambian el número del sujeto.",
+    "hint": "El sujeto real es 'The professor'. 'along with her students' es información extra entre comas y **no cambia** el número del verbo."
+  },
+  {
+    "id": "S64",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Comparativo",
+    "prompt": "Mount Everest is _____ than Mont Blanc.",
+    "options": [
+      {
+        "text": "higher",
+        "note": ""
+      },
+      {
+        "text": "more high",
+        "note": "Adjetivos cortos (una sílaba) forman el comparativo con -er, no con 'more'."
+      },
+      {
+        "text": "highest",
+        "note": "'highest' es superlativo; con 'than' se usa comparativo."
+      },
+      {
+        "text": "high",
+        "note": "Con 'than' el adjetivo debe ir en comparativo."
+      }
+    ],
+    "answer": 0,
+    "why": "'than' indica comparación entre dos cosas. 'high' es corto: **higher**.",
+    "trap": "than = comparativo (-er o more).",
+    "hint": "Hay 'than' después del espacio. 'high' es un adjetivo corto (una sílaba)."
+  },
+  {
+    "id": "S65",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Superlativo",
+    "prompt": "The Pacific is _____ ocean in the world.",
+    "options": [
+      {
+        "text": "larger",
+        "note": "'in the world' pide superlativo, no comparativo."
+      },
+      {
+        "text": "the largest",
+        "note": ""
+      },
+      {
+        "text": "the most large",
+        "note": "'large' es corto: se dice the largest, no the most large."
+      },
+      {
+        "text": "largest of",
+        "note": "Falta 'the' y sobra 'of'."
+      }
+    ],
+    "answer": 1,
+    "why": "'in the world' compara con todos: superlativo **the largest**.",
+    "trap": "the + -est / the most + in/of el grupo.",
+    "hint": "'in the world' compara con todos los océanos. 'large' es corto."
+  },
+  {
+    "id": "S66",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Pasado simple",
+    "prompt": "Columbus _____ to the Americas in 1492.",
+    "options": [
+      {
+        "text": "sails",
+        "note": "Es presente; 'in 1492' es pasado."
+      },
+      {
+        "text": "sailing",
+        "note": "Una forma -ing sola no funciona como verbo principal."
+      },
+      {
+        "text": "sailed",
+        "note": ""
+      },
+      {
+        "text": "has sailed",
+        "note": "El present perfect no se usa con una fecha terminada como 'in 1492'."
+      }
+    ],
+    "answer": 2,
+    "why": "Una fecha del pasado (in 1492) pide **pasado simple**: sailed.",
+    "trap": "Fecha terminada = pasado simple, nunca present perfect.",
+    "hint": "'in 1492' es una fecha terminada. ¿Qué tiempo verbal va con fechas del pasado?"
+  },
+  {
+    "id": "S67",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Present perfect + since",
+    "prompt": "Scientists _____ this disease since 1990.",
+    "options": [
+      {
+        "text": "study",
+        "note": "Con 'since' se necesita present perfect."
+      },
+      {
+        "text": "studied",
+        "note": "El pasado simple no se usa con 'since'."
+      },
+      {
+        "text": "are study",
+        "note": "'are' + forma base no existe."
+      },
+      {
+        "text": "have studied",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'since 1990' = desde un momento del pasado hasta ahora: **have studied**.",
+    "trap": "since / for + tiempo hasta hoy = have/has + participio.",
+    "hint": "'since 1990' = desde 1990 **hasta hoy**. ¿Qué tiempo conecta pasado con presente?"
+  },
+  {
+    "id": "S68",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Falta el sujeto",
+    "prompt": "_____ is the largest planet in our solar system.",
+    "options": [
+      {
+        "text": "Jupiter",
+        "note": ""
+      },
+      {
+        "text": "It Jupiter",
+        "note": "Dos sujetos juntos: 'It' sobra."
+      },
+      {
+        "text": "Because Jupiter",
+        "note": "'Because' convierte la frase en incompleta (cláusula sin oración principal)."
+      },
+      {
+        "text": "Jupiter which",
+        "note": "'which' abre una cláusula y deja la oración sin verbo principal."
+      }
+    ],
+    "answer": 0,
+    "why": "A la oración le falta solo el **sujeto**. Lo más simple es correcto: Jupiter.",
+    "trap": "Si falta el sujeto, busca un sustantivo solo, sin palabras extra.",
+    "hint": "La oración tiene verbo (is) pero no tiene **sujeto**. Busca la opción más simple: solo un sustantivo."
+  },
+  {
+    "id": "S69",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Falta el verbo",
+    "prompt": "The library _____ at nine o'clock every morning.",
+    "options": [
+      {
+        "text": "opening",
+        "note": "-ing sola no es verbo principal."
+      },
+      {
+        "text": "opens",
+        "note": ""
+      },
+      {
+        "text": "to open",
+        "note": "Un infinitivo no puede ser el verbo principal."
+      },
+      {
+        "text": "open",
+        "note": "Falta la -s: the library = it."
+      }
+    ],
+    "answer": 1,
+    "why": "Falta el verbo principal. Hábito = presente simple, y con 'the library' (it) lleva **-s**.",
+    "trap": "Revisa que la oración tenga sujeto + verbo conjugado.",
+    "hint": "La oración no tiene verbo principal. Es un hábito (every morning) y el sujeto es singular."
+  },
+  {
+    "id": "S70",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Voz pasiva",
+    "prompt": "English _____ in many countries around the world.",
+    "options": [
+      {
+        "text": "speaks",
+        "note": "El idioma no habla; la gente lo habla. Se necesita pasiva."
+      },
+      {
+        "text": "is speaking",
+        "note": "Activa progresiva: diría que el inglés está hablando."
+      },
+      {
+        "text": "is spoken",
+        "note": ""
+      },
+      {
+        "text": "spoken",
+        "note": "Falta el verbo 'be' (is)."
+      }
+    ],
+    "answer": 2,
+    "why": "El inglés **recibe** la acción: voz pasiva = be + participio: **is spoken**.",
+    "trap": "Si el sujeto no hace la acción, usa be + participio.",
+    "hint": "¿El inglés habla, o **la gente lo habla**? Si el sujeto recibe la acción, es pasiva."
+  },
+  {
+    "id": "S71",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Preposiciones de tiempo",
+    "prompt": "The meeting starts _____ 3 p.m.",
+    "options": [
+      {
+        "text": "at",
+        "note": ""
+      },
+      {
+        "text": "in",
+        "note": "'in' es para meses, años y partes del día (in the morning)."
+      },
+      {
+        "text": "on",
+        "note": "'on' es para días y fechas (on Monday)."
+      },
+      {
+        "text": "for",
+        "note": "'for' indica duración, no la hora."
+      }
+    ],
+    "answer": 0,
+    "why": "Con una **hora exacta** se usa **at**.",
+    "trap": "at + hora, on + día, in + mes/año.",
+    "hint": "'3 p.m.' es una **hora exacta**. Recuerda: at / on / in."
+  },
+  {
+    "id": "S72",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Artículos a / an",
+    "prompt": "An owl is _____ that hunts at night.",
+    "options": [
+      {
+        "text": "a animal",
+        "note": "Antes de sonido vocal se usa 'an', no 'a'."
+      },
+      {
+        "text": "animal",
+        "note": "Un sustantivo contable singular necesita artículo."
+      },
+      {
+        "text": "animals",
+        "note": "'An owl is' es singular; no puede ser plural."
+      },
+      {
+        "text": "an animal",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'animal' empieza con sonido de vocal: **an animal**.",
+    "trap": "a + sonido consonante, an + sonido vocal (an hour, a university).",
+    "hint": "'animal' empieza con sonido de **vocal**. Además, un sustantivo contable singular necesita artículo."
+  },
+  {
+    "id": "S73",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Gerundio después de verbo",
+    "prompt": "Many people enjoy _____ in the ocean.",
+    "options": [
+      {
+        "text": "to swim",
+        "note": "'enjoy' no va seguido de infinitivo."
+      },
+      {
+        "text": "swimming",
+        "note": ""
+      },
+      {
+        "text": "swim",
+        "note": "Después de 'enjoy' no va la forma base."
+      },
+      {
+        "text": "swam",
+        "note": "No puede haber dos verbos conjugados juntos."
+      }
+    ],
+    "answer": 1,
+    "why": "**enjoy** siempre va con **-ing**: enjoy swimming.",
+    "trap": "enjoy, finish, avoid, mind + -ing.",
+    "hint": "Algunos verbos siempre van con -ing y otros con to. **enjoy** es de los primeros."
+  },
+  {
+    "id": "S74",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Infinitivo después de verbo",
+    "prompt": "The students want _____ more about space.",
+    "options": [
+      {
+        "text": "to learn",
+        "note": ""
+      },
+      {
+        "text": "learning",
+        "note": "'want' no va con -ing."
+      },
+      {
+        "text": "learn",
+        "note": "Falta 'to'."
+      },
+      {
+        "text": "learned",
+        "note": "No puede haber dos verbos conjugados juntos."
+      }
+    ],
+    "answer": 0,
+    "why": "**want** va seguido de **to + verbo**: want to learn.",
+    "trap": "want, need, decide, hope + to + verbo.",
+    "hint": "Algunos verbos siempre van con to y otros con -ing. **want** es de los primeros."
+  },
+  {
+    "id": "S75",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Adjetivo vs adverbio",
+    "prompt": "The cheetah runs very _____.",
+    "options": [
+      {
+        "text": "quick",
+        "note": "'quick' es adjetivo; para describir cómo corre se necesita adverbio."
+      },
+      {
+        "text": "quickness",
+        "note": "Es un sustantivo."
+      },
+      {
+        "text": "quickly",
+        "note": ""
+      },
+      {
+        "text": "more quick",
+        "note": "Es una forma incorrecta de comparativo y además es adjetivo."
+      }
+    ],
+    "answer": 2,
+    "why": "Describe **cómo** corre (un verbo): se usa adverbio, **quickly**.",
+    "trap": "Verbo + adverbio (-ly). Sustantivo + adjetivo.",
+    "hint": "El espacio describe **cómo corre** (un verbo). ¿Adjetivo o adverbio?"
+  },
+  {
+    "id": "S76",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Much / many",
+    "prompt": "There isn't _____ water in the desert.",
+    "options": [
+      {
+        "text": "many",
+        "note": "'many' es para contables plurales; 'water' es incontable."
+      },
+      {
+        "text": "much",
+        "note": ""
+      },
+      {
+        "text": "a few",
+        "note": "'a few' es para contables plurales."
+      },
+      {
+        "text": "several",
+        "note": "'several' es para contables plurales."
+      }
+    ],
+    "answer": 1,
+    "why": "'water' es **incontable**: se usa **much**.",
+    "trap": "much + incontable, many + plural contable.",
+    "hint": "'water' no se puede contar (no dices 'two waters'). ¿much o many?"
+  },
+  {
+    "id": "S77",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Because / because of",
+    "prompt": "The game was canceled _____ the rain.",
+    "options": [
+      {
+        "text": "because",
+        "note": "'because' necesita sujeto + verbo después (because it rained)."
+      },
+      {
+        "text": "so",
+        "note": "'so' indica consecuencia, no causa."
+      },
+      {
+        "text": "although",
+        "note": "'although' indica contraste y necesita sujeto + verbo."
+      },
+      {
+        "text": "because of",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "Después viene solo un sustantivo (the rain): **because of**.",
+    "trap": "because + oración, because of + sustantivo.",
+    "hint": "Después del espacio solo hay un **sustantivo** (the rain), sin verbo."
+  },
+  {
+    "id": "S78",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Relativo who",
+    "prompt": "A dentist is a person _____ takes care of teeth.",
+    "options": [
+      {
+        "text": "who",
+        "note": ""
+      },
+      {
+        "text": "which",
+        "note": "'which' es para cosas o animales, no personas."
+      },
+      {
+        "text": "what",
+        "note": "'what' no funciona como pronombre relativo después de un sustantivo."
+      },
+      {
+        "text": "whom",
+        "note": "'whom' es objeto; aquí hace falta un sujeto para 'takes'."
+      }
+    ],
+    "answer": 0,
+    "why": "Se refiere a una **persona** y es sujeto de 'takes': **who**.",
+    "trap": "who = personas, which = cosas, that = ambos.",
+    "hint": "Se refiere a 'a person' y es el sujeto de 'takes'. ¿Qué relativo es para personas?"
+  },
+  {
+    "id": "S79",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Relativo that / which",
+    "prompt": "Paris is a city _____ attracts millions of visitors.",
+    "options": [
+      {
+        "text": "who",
+        "note": "'who' es para personas."
+      },
+      {
+        "text": "where",
+        "note": "'where' necesita sujeto después (where people live)."
+      },
+      {
+        "text": "that",
+        "note": ""
+      },
+      {
+        "text": "what",
+        "note": "'what' no se usa después de un sustantivo."
+      }
+    ],
+    "answer": 2,
+    "why": "Se refiere a una cosa (a city) y es sujeto de 'attracts': **that** (o which).",
+    "trap": "where + sujeto + verbo; that/which + verbo directo.",
+    "hint": "Se refiere a 'a city' (una cosa) y va seguido directamente de un verbo (attracts)."
+  },
+  {
+    "id": "S80",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Conectores",
+    "prompt": "The test was difficult, _____ she passed it.",
+    "options": [
+      {
+        "text": "because",
+        "note": "No es una causa: lo difícil no explica que aprobara."
+      },
+      {
+        "text": "but",
+        "note": ""
+      },
+      {
+        "text": "so",
+        "note": "'so' indica consecuencia; aprobar no es consecuencia de que fuera difícil."
+      },
+      {
+        "text": "or",
+        "note": "'or' presenta alternativas."
+      }
+    ],
+    "answer": 1,
+    "why": "Las dos ideas se **contrastan**: difícil, pero aprobó. **but**.",
+    "trap": "Contraste = but / although. Causa = because. Resultado = so.",
+    "hint": "Primera idea: el examen fue difícil. Segunda: ella lo aprobó. ¿Es causa, consecuencia o **contraste**?"
+  },
+  {
+    "id": "S81",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Futuro will",
+    "prompt": "Tomorrow the weather _____ cold.",
+    "options": [
+      {
+        "text": "will be",
+        "note": ""
+      },
+      {
+        "text": "was",
+        "note": "'Tomorrow' es futuro, no pasado."
+      },
+      {
+        "text": "be",
+        "note": "Falta un auxiliar."
+      },
+      {
+        "text": "is being",
+        "note": "Forma rara para el clima y no expresa futuro aquí."
+      }
+    ],
+    "answer": 0,
+    "why": "'Tomorrow' pide futuro: **will be**.",
+    "trap": "will + forma base, sin -s ni to.",
+    "hint": "'Tomorrow' = **futuro**."
+  },
+  {
+    "id": "S82",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Presente continuo",
+    "prompt": "Look! The children _____ in the park.",
+    "options": [
+      {
+        "text": "plays",
+        "note": "Sujeto plural no lleva -s, y 'Look!' indica algo que pasa ahora."
+      },
+      {
+        "text": "played",
+        "note": "'Look!' indica ahora, no pasado."
+      },
+      {
+        "text": "play",
+        "note": "Presente simple = hábito; 'Look!' indica que está pasando ahora."
+      },
+      {
+        "text": "are playing",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'Look!' = está pasando **en este momento**: presente continuo **are playing**.",
+    "trap": "now, look, listen = be + -ing.",
+    "hint": "'Look!' = algo está pasando **en este momento**. El sujeto es plural."
+  },
+  {
+    "id": "S83",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Plurales irregulares",
+    "prompt": "The dentist checked all of my _____.",
+    "options": [
+      {
+        "text": "tooth",
+        "note": "'all of my' pide plural."
+      },
+      {
+        "text": "tooths",
+        "note": "El plural de tooth es irregular."
+      },
+      {
+        "text": "teeth",
+        "note": ""
+      },
+      {
+        "text": "teeths",
+        "note": "'teeth' ya es plural; no lleva -s."
+      }
+    ],
+    "answer": 2,
+    "why": "tooth → **teeth** (plural irregular).",
+    "trap": "man/men, child/children, foot/feet, tooth/teeth, mouse/mice.",
+    "hint": "'all of my ___' pide plural. Cuidado: el plural de tooth es **irregular**."
+  },
+  {
+    "id": "S84",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Its / it's",
+    "prompt": "The company changed _____ name last year.",
+    "options": [
+      {
+        "text": "its",
+        "note": ""
+      },
+      {
+        "text": "it's",
+        "note": "it's = it is. 'changed it is name' no tiene sentido."
+      },
+      {
+        "text": "it",
+        "note": "Se necesita un posesivo antes de 'name'."
+      },
+      {
+        "text": "its'",
+        "note": "Esta forma no existe."
+      }
+    ],
+    "answer": 0,
+    "why": "Se necesita el **posesivo** de 'the company': **its** (sin apóstrofo).",
+    "trap": "its = de él/ella (cosa). it's = it is.",
+    "hint": "Necesitas un **posesivo** (el nombre de la compañía). Recuerda que it's = it is."
+  },
+  {
+    "id": "S85",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Too + adjetivo",
+    "prompt": "The box is too heavy _____.",
+    "options": [
+      {
+        "text": "for carry",
+        "note": "Después de 'for' iría un sustantivo o -ing, y aquí no tiene sentido."
+      },
+      {
+        "text": "to carry",
+        "note": ""
+      },
+      {
+        "text": "carrying",
+        "note": "Después de 'too + adjetivo' se usa to + verbo."
+      },
+      {
+        "text": "carry",
+        "note": "Falta 'to'."
+      }
+    ],
+    "answer": 1,
+    "why": "Estructura **too + adjetivo + to + verbo**: too heavy to carry.",
+    "trap": "too ... to = demasiado ... para.",
+    "hint": "Estructura fija: **too + adjetivo + ___ + verbo** (demasiado pesada para...)."
+  },
+  {
+    "id": "S86",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Modales",
+    "prompt": "Penguins cannot _____.",
+    "options": [
+      {
+        "text": "flying",
+        "note": "Después de un modal no va -ing."
+      },
+      {
+        "text": "to fly",
+        "note": "Después de un modal no va 'to'."
+      },
+      {
+        "text": "flies",
+        "note": "Después de un modal no va -s."
+      },
+      {
+        "text": "fly",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "Después de un **modal** (can, cannot, must, should) va el verbo en **forma base**.",
+    "trap": "modal + verbo base, siempre.",
+    "hint": "Después de un **modal** (can, cannot, must) el verbo va siempre en una sola forma."
+  },
+  {
+    "id": "S87",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Pasado de be",
+    "prompt": "The first computers _____ very large.",
+    "options": [
+      {
+        "text": "was",
+        "note": "'computers' es plural."
+      },
+      {
+        "text": "been",
+        "note": "'been' necesita have/has antes."
+      },
+      {
+        "text": "were",
+        "note": ""
+      },
+      {
+        "text": "being",
+        "note": "-ing solo no es verbo principal."
+      }
+    ],
+    "answer": 2,
+    "why": "Hablamos del pasado y el sujeto es **plural**: **were**.",
+    "trap": "was = singular, were = plural (y you).",
+    "hint": "Es pasado y 'computers' es **plural**."
+  },
+  {
+    "id": "S88",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Both ... and",
+    "prompt": "Both lions _____ tigers are big cats.",
+    "options": [
+      {
+        "text": "and",
+        "note": ""
+      },
+      {
+        "text": "or",
+        "note": "'or' va con either, no con both."
+      },
+      {
+        "text": "nor",
+        "note": "'nor' va con neither."
+      },
+      {
+        "text": "but",
+        "note": "'but' no forma pareja con both."
+      }
+    ],
+    "answer": 0,
+    "why": "**both** siempre va con **and**.",
+    "trap": "both...and, either...or, neither...nor.",
+    "hint": "La oración empieza con **Both**. ¿Cuál es su pareja?"
+  },
+  {
+    "id": "S89",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Either ... or",
+    "prompt": "You can pay either in cash _____ by card.",
+    "options": [
+      {
+        "text": "and",
+        "note": "'and' va con both."
+      },
+      {
+        "text": "or",
+        "note": ""
+      },
+      {
+        "text": "nor",
+        "note": "'nor' va con neither."
+      },
+      {
+        "text": "also",
+        "note": "'also' no forma pareja con either."
+      }
+    ],
+    "answer": 1,
+    "why": "**either** siempre va con **or**.",
+    "trap": "Busca la palabra pareja: either → or.",
+    "hint": "Busca la palabra **either** antes del espacio. ¿Cuál es su pareja?"
+  },
+  {
+    "id": "S90",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Concordancia sujeto-verbo",
+    "prompt": "Bees _____ honey from flower nectar.",
+    "options": [
+      {
+        "text": "makes",
+        "note": "'Bees' es plural: no lleva -s."
+      },
+      {
+        "text": "making",
+        "note": "-ing sola no es verbo principal."
+      },
+      {
+        "text": "to make",
+        "note": "El infinitivo no es verbo principal."
+      },
+      {
+        "text": "make",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "Sujeto plural (bees) + presente simple = verbo **sin -s**: make.",
+    "trap": "La -s es solo para he/she/it.",
+    "hint": "'Bees' es **plural**. ¿Lleva -s el verbo en presente con sujetos plurales?"
+  },
+  {
+    "id": "S91",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Each + singular",
+    "prompt": "Each student _____ a book.",
+    "options": [
+      {
+        "text": "has",
+        "note": ""
+      },
+      {
+        "text": "have",
+        "note": "'each' es singular."
+      },
+      {
+        "text": "having",
+        "note": "-ing sola no es verbo principal."
+      },
+      {
+        "text": "are having",
+        "note": "'each' es singular y 'have' de posesión no se usa en continuo."
+      }
+    ],
+    "answer": 0,
+    "why": "**each** y **every** van con verbo **singular**: has.",
+    "trap": "each / every / everyone = singular.",
+    "hint": "'Each' siempre es **singular**."
+  },
+  {
+    "id": "S92",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Preposiciones de tiempo",
+    "prompt": "My birthday is _____ July.",
+    "options": [
+      {
+        "text": "on",
+        "note": "'on' es para días y fechas (on July 5th)."
+      },
+      {
+        "text": "at",
+        "note": "'at' es para horas."
+      },
+      {
+        "text": "in",
+        "note": ""
+      },
+      {
+        "text": "by",
+        "note": "'by' significa 'a más tardar'."
+      }
+    ],
+    "answer": 2,
+    "why": "Con **meses** se usa **in**: in July.",
+    "trap": "in July, on July 5th, at 5 o'clock.",
+    "hint": "'July' es un **mes**. Recuerda: at + hora, on + día, in + ___."
+  },
+  {
+    "id": "S93",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Present perfect",
+    "prompt": "I have never _____ to Japan.",
+    "options": [
+      {
+        "text": "went",
+        "note": "'went' es pasado simple; después de 'have' va participio."
+      },
+      {
+        "text": "been",
+        "note": ""
+      },
+      {
+        "text": "go",
+        "note": "Después de 'have' va participio, no forma base."
+      },
+      {
+        "text": "being",
+        "note": "Después de 'have' no va -ing."
+      }
+    ],
+    "answer": 1,
+    "why": "have + **participio**: have been. 'been to' = haber visitado un lugar.",
+    "trap": "have/has + participio (been, gone, seen, eaten).",
+    "hint": "Después de 'have' va un **participio**. 'have ___ to Japan' = haber visitado."
+  },
+  {
+    "id": "S94",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Used to",
+    "prompt": "Before computers, people _____ write letters by hand.",
+    "options": [
+      {
+        "text": "use to",
+        "note": "En afirmativo se escribe 'used to'."
+      },
+      {
+        "text": "using to",
+        "note": "Esta forma no existe."
+      },
+      {
+        "text": "were use",
+        "note": "Esta forma no existe."
+      },
+      {
+        "text": "used to",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "Hábito del pasado que ya no existe: **used to + verbo base**.",
+    "trap": "used to + base = antes sí, ahora no.",
+    "hint": "'Before computers' = antes, pero **ya no**. Es un hábito del pasado."
+  },
+  {
+    "id": "S95",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "There was / were",
+    "prompt": "_____ a big storm last night.",
+    "options": [
+      {
+        "text": "There was",
+        "note": ""
+      },
+      {
+        "text": "There were",
+        "note": "'a big storm' es singular."
+      },
+      {
+        "text": "It had",
+        "note": "Para decir que algo existió se usa 'there', no 'it had'."
+      },
+      {
+        "text": "Was",
+        "note": "Falta 'there'."
+      }
+    ],
+    "answer": 0,
+    "why": "Existencia en el pasado con sustantivo singular: **There was**.",
+    "trap": "there was + singular, there were + plural.",
+    "hint": "Algo **existió** anoche y 'a big storm' es singular."
+  },
+  {
+    "id": "S96",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "So ... that",
+    "prompt": "The water was so cold _____ nobody went swimming.",
+    "options": [
+      {
+        "text": "than",
+        "note": "'than' es para comparativos."
+      },
+      {
+        "text": "as",
+        "note": "'as' va en as ... as."
+      },
+      {
+        "text": "that",
+        "note": ""
+      },
+      {
+        "text": "then",
+        "note": "'then' significa 'entonces/después'."
+      }
+    ],
+    "answer": 2,
+    "why": "Estructura **so + adjetivo + that** + resultado.",
+    "trap": "so ... that = tan ... que.",
+    "hint": "Busca 'so' antes del adjetivo. ¿Con qué palabra hace pareja para dar el resultado?"
+  },
+  {
+    "id": "S97",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "As ... as",
+    "prompt": "Lucy is as tall _____ her brother.",
+    "options": [
+      {
+        "text": "than",
+        "note": "'than' va con comparativo (taller than)."
+      },
+      {
+        "text": "as",
+        "note": ""
+      },
+      {
+        "text": "like",
+        "note": "'like' no forma pareja con as."
+      },
+      {
+        "text": "so",
+        "note": "'so' no forma pareja con as aquí."
+      }
+    ],
+    "answer": 1,
+    "why": "Igualdad: **as + adjetivo + as**.",
+    "trap": "as tall as (igual), taller than (más).",
+    "hint": "Busca 'as' antes del adjetivo. Es una comparación de **igualdad**."
+  },
+  {
+    "id": "S98",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Gerundio como sujeto",
+    "prompt": "_____ every day is good for your health.",
+    "options": [
+      {
+        "text": "Walking",
+        "note": ""
+      },
+      {
+        "text": "Walk",
+        "note": "La forma base no funciona como sujeto aquí."
+      },
+      {
+        "text": "Walks",
+        "note": "Es verbo conjugado o plural; no sirve como sujeto."
+      },
+      {
+        "text": "To walking",
+        "note": "'to' + -ing no existe en este caso."
+      }
+    ],
+    "answer": 0,
+    "why": "Una **acción como sujeto** se expresa con **-ing**: Walking every day is...",
+    "trap": "Acción como sujeto = verbo + -ing (singular).",
+    "hint": "Falta el **sujeto** de 'is'. Una acción como sujeto usa una forma especial del verbo."
+  },
+  {
+    "id": "S99",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Pasado continuo",
+    "prompt": "While I _____ dinner, the phone rang.",
+    "options": [
+      {
+        "text": "cook",
+        "note": "Es presente; 'rang' es pasado."
+      },
+      {
+        "text": "am cooking",
+        "note": "Es presente continuo; la historia está en pasado."
+      },
+      {
+        "text": "cooks",
+        "note": "Con 'I' no va -s, y es presente."
+      },
+      {
+        "text": "was cooking",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "Una acción **en progreso** en el pasado, interrumpida por otra: **was cooking**.",
+    "trap": "while + was/were + -ing; when + pasado simple.",
+    "hint": "'While' = **mientras**: una acción larga en progreso que es interrumpida (the phone rang)."
+  },
+  {
+    "id": "S100",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Primer condicional",
+    "prompt": "If it rains tomorrow, we _____ at home.",
+    "options": [
+      {
+        "text": "stayed",
+        "note": "Es pasado; la situación es futura."
+      },
+      {
+        "text": "will stay",
+        "note": ""
+      },
+      {
+        "text": "would stayed",
+        "note": "Después de 'would' va forma base, y no es el condicional correcto."
+      },
+      {
+        "text": "staying",
+        "note": "-ing sola no es verbo principal."
+      }
+    ],
+    "answer": 1,
+    "why": "Primer condicional: **If + presente, will + verbo base**.",
+    "trap": "If + presente → will. Nunca 'will' después de if.",
+    "hint": "'If it rains tomorrow' = condición real en el **futuro**. ¿Qué va en la otra parte?"
+  },
+  {
+    "id": "S101",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Interested in",
+    "prompt": "Many children are interested _____ dinosaurs.",
+    "options": [
+      {
+        "text": "in",
+        "note": ""
+      },
+      {
+        "text": "on",
+        "note": "Se dice interested in, no on."
+      },
+      {
+        "text": "at",
+        "note": "'at' va con good at, no interested."
+      },
+      {
+        "text": "for",
+        "note": "Se dice interested in, no for."
+      }
+    ],
+    "answer": 0,
+    "why": "La preposición fija es **interested in**.",
+    "trap": "interested in, good at, afraid of, famous for.",
+    "hint": "Preposición fija con **interested**."
+  },
+  {
+    "id": "S102",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Aposición",
+    "prompt": "_____, the capital of Japan, is a very large city.",
+    "options": [
+      {
+        "text": "Tokyo is",
+        "note": "Si pones 'is' aquí, la oración tendría dos verbos 'is'."
+      },
+      {
+        "text": "Because Tokyo",
+        "note": "'Because' deja la oración incompleta."
+      },
+      {
+        "text": "Tokyo",
+        "note": ""
+      },
+      {
+        "text": "It is Tokyo",
+        "note": "Sobran 'It is'; la oración ya tiene su verbo."
+      }
+    ],
+    "answer": 2,
+    "why": "'the capital of Japan' solo describe al sujeto. Falta solo el sujeto: **Tokyo**.",
+    "trap": "Ignora lo que está entre comas para encontrar sujeto y verbo.",
+    "hint": "'the capital of Japan' entre comas solo describe. La oración ya tiene verbo (is). ¿Qué falta?"
+  },
+  {
+    "id": "S103",
+    "section": "structure",
+    "level": "easy",
+    "part": "Structure",
+    "topic": "Adjetivo vs adverbio",
+    "prompt": "She is a _____ teacher.",
+    "options": [
+      {
+        "text": "well",
+        "note": "'well' es adverbio; antes de un sustantivo va adjetivo."
+      },
+      {
+        "text": "good",
+        "note": ""
+      },
+      {
+        "text": "goodly",
+        "note": "Forma muy rara con otro significado."
+      },
+      {
+        "text": "goods",
+        "note": "'goods' es un sustantivo (mercancías)."
+      }
+    ],
+    "answer": 1,
+    "why": "Antes de un **sustantivo** (teacher) va un **adjetivo**: good.",
+    "trap": "good = adjetivo, well = adverbio.",
+    "hint": "El espacio va antes de un **sustantivo** (teacher). ¿Adjetivo o adverbio?"
+  },
+  {
+    "id": "XS1",
+    "section": "structure",
+    "level": "exam",
+    "part": "Structure",
+    "topic": "Sujeto faltante",
+    "prompt": "_____ of the Great Lakes, Lake Superior holds more water than the other four combined.",
+    "options": [
+      {
+        "text": "The largest",
+        "note": ""
+      },
+      {
+        "text": "It is the largest",
+        "note": "Crea una segunda oración pegada con coma: dos verbos (is, holds) sin conector."
+      },
+      {
+        "text": "Because the largest",
+        "note": "'Because' necesita sujeto y verbo después."
+      },
+      {
+        "text": "Being largest",
+        "note": "Falta 'the' con el superlativo y suena incompleto."
+      }
+    ],
+    "answer": 0,
+    "why": "Al inicio va una frase que describe a Lake Superior, **sin verbo**: 'The largest of the Great Lakes'. El verbo principal ya está: holds.",
+    "trap": "Si la oración ya tiene sujeto y verbo, el hueco no puede traer otro verbo conjugado.",
+    "hint": "Cuenta los verbos: ¿cuál es el verbo principal de Lake Superior? Si ya está, el hueco no lleva verbo."
+  },
+  {
+    "id": "XS2",
+    "section": "structure",
+    "level": "exam",
+    "part": "Structure",
+    "topic": "Verbo principal",
+    "prompt": "Glaciers _____ when more snow falls in winter than melts in summer.",
+    "options": [
+      {
+        "text": "form",
+        "note": ""
+      },
+      {
+        "text": "forming",
+        "note": "Una forma -ing sola no puede ser el verbo principal."
+      },
+      {
+        "text": "which form",
+        "note": "Con 'which' la oración se queda sin verbo principal."
+      },
+      {
+        "text": "are formed it",
+        "note": "'it' sobra: ya hay sujeto (Glaciers)."
+      }
+    ],
+    "answer": 0,
+    "why": "'Glaciers' necesita su verbo principal: **form**. Lo que sigue (when...) es una cláusula secundaria.",
+    "trap": "Sujeto + hueco + when... = casi siempre falta el verbo principal.",
+    "hint": "Glaciers es el sujeto. ¿Dónde está su verbo? 'falls' y 'melts' pertenecen a la parte de when."
+  },
+  {
+    "id": "XS3",
+    "section": "structure",
+    "level": "exam",
+    "part": "Structure",
+    "topic": "Orden de palabras",
+    "prompt": "Hummingbirds are the only birds _____ backward.",
+    "options": [
+      {
+        "text": "can fly that",
+        "note": "El relativo 'that' va antes del verbo."
+      },
+      {
+        "text": "that fly can",
+        "note": "Orden imposible: el modal va antes del verbo."
+      },
+      {
+        "text": "that can fly",
+        "note": ""
+      },
+      {
+        "text": "they can fly",
+        "note": "Dos oraciones sin conector."
+      }
+    ],
+    "answer": 2,
+    "why": "Cláusula relativa: **that + can + fly**. En el ITP las cuatro opciones suelen tener las mismas palabras en distinto orden.",
+    "trap": "Cuando las opciones son las mismas palabras reordenadas, busca el orden normal: relativo + modal + verbo.",
+    "hint": "Las cuatro opciones usan casi las mismas palabras. Elige el orden normal: that + modal + verbo."
+  },
+  {
+    "id": "XS4",
+    "section": "structure",
+    "level": "exam",
+    "part": "Structure",
+    "topic": "There is",
+    "prompt": "In the deepest parts of the ocean, _____ almost no light from the Sun.",
+    "options": [
+      {
+        "text": "it is",
+        "note": "'it' no tiene a qué referirse; para existencia se usa there."
+      },
+      {
+        "text": "there is",
+        "note": ""
+      },
+      {
+        "text": "is",
+        "note": "Falta el sujeto."
+      },
+      {
+        "text": "where is",
+        "note": "'where' convierte todo en cláusula sin verbo principal."
+      }
+    ],
+    "answer": 1,
+    "why": "Para decir que algo existe (o no existe): **there is** almost no light.",
+    "trap": "Existencia = there is/are. 'It is' es la trampa más común.",
+    "hint": "La idea es 'no hay luz'. ¿Cómo se dice 'hay' en inglés?"
+  },
+  {
+    "id": "XS5",
+    "section": "structure",
+    "level": "exam",
+    "part": "Structure",
+    "topic": "Aposición",
+    "prompt": "Sacagawea, _____, guided the Lewis and Clark expedition across the Rocky Mountains.",
+    "options": [
+      {
+        "text": "was a young Shoshone woman",
+        "note": "Daría dos verbos (was, guided) sin conector."
+      },
+      {
+        "text": "who a young Shoshone woman",
+        "note": "'who' necesita verbo: who was..."
+      },
+      {
+        "text": "she was a young Shoshone woman",
+        "note": "Oración dentro de la oración."
+      },
+      {
+        "text": "a young Shoshone woman",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "Entre comas va una **aposición**: solo un sustantivo que describe a Sacagawea. El verbo principal es guided.",
+    "trap": "Sujeto, ____, verbo: el hueco entre comas casi siempre es un sustantivo sin verbo.",
+    "hint": "El verbo principal es 'guided'. Lo que va entre comas solo describe a Sacagawea."
+  },
+  {
+    "id": "XS6",
+    "section": "structure",
+    "level": "exam",
+    "part": "Structure",
+    "topic": "Participio inicial",
+    "prompt": "_____ in 1869, the transcontinental railroad reduced the trip across the United States from months to about a week.",
+    "options": [
+      {
+        "text": "Completing",
+        "note": "Activo: diría que el ferrocarril completó algo."
+      },
+      {
+        "text": "Completed",
+        "note": ""
+      },
+      {
+        "text": "It was completed",
+        "note": "Dos oraciones unidas solo con coma."
+      },
+      {
+        "text": "When completing",
+        "note": "También activo; el ferrocarril no completa nada."
+      }
+    ],
+    "answer": 1,
+    "why": "El ferrocarril **fue completado** (pasiva): participio **Completed**. Describe al sujeto the railroad.",
+    "trap": "Frase inicial sin sujeto: decide activo (-ing) o pasivo (participio) según el sujeto principal.",
+    "hint": "¿El ferrocarril completó algo o fue completado? Eso decide entre -ing y -ed."
+  },
+  {
+    "id": "XS7",
+    "section": "structure",
+    "level": "exam",
+    "part": "Structure",
+    "topic": "Comparación con than",
+    "prompt": "Sound travels faster through water _____ through air.",
+    "options": [
+      {
+        "text": "than it does",
+        "note": ""
+      },
+      {
+        "text": "than does it",
+        "note": "Inversión incorrecta aquí."
+      },
+      {
+        "text": "as it does",
+        "note": "Con 'faster' se usa than, no as."
+      },
+      {
+        "text": "than it",
+        "note": "Falta el verbo auxiliar (does)."
+      }
+    ],
+    "answer": 0,
+    "why": "Comparativo (faster) + **than**, y el verbo se repite con does: than it does through air.",
+    "trap": "faster/more... siempre con than. 'as' es para as...as.",
+    "hint": "'faster' es comparativo: ¿than o as? Luego revisa que la segunda parte tenga verbo."
+  },
+  {
+    "id": "XS8",
+    "section": "structure",
+    "level": "exam",
+    "part": "Structure",
+    "topic": "Conector de resultado",
+    "prompt": "Pure gold is very soft, _____ it is usually mixed with other metals to make jewelry.",
+    "options": [
+      {
+        "text": "or",
+        "note": "'or' presenta alternativa, no resultado."
+      },
+      {
+        "text": "that",
+        "note": "'that' no une dos oraciones completas así."
+      },
+      {
+        "text": "so",
+        "note": ""
+      },
+      {
+        "text": "whether",
+        "note": "'whether' introduce duda."
+      }
+    ],
+    "answer": 2,
+    "why": "La segunda parte es **resultado** de la primera (es blando, por eso se mezcla): **so**.",
+    "trap": "Causa, so + resultado. Lee la relación lógica entre las dos ideas.",
+    "hint": "¿La segunda idea es una consecuencia de la primera? Busca el conector de resultado."
+  },
+  {
+    "id": "XS9",
+    "section": "structure",
+    "level": "exam",
+    "part": "Structure",
+    "topic": "Sustantivo como sujeto",
+    "prompt": "_____ of new medicines often takes more than ten years.",
+    "options": [
+      {
+        "text": "To develop",
+        "note": "'To develop of' es imposible."
+      },
+      {
+        "text": "It develops",
+        "note": "Dos sujetos y 'of' sin sentido."
+      },
+      {
+        "text": "Developed",
+        "note": "Participio: no puede ser sujeto."
+      },
+      {
+        "text": "The development",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "El sujeto debe ser un sustantivo: **The development of** new medicines takes...",
+    "trap": "Antes de 'of' normalmente va un sustantivo, no un verbo.",
+    "hint": "Después del hueco viene 'of'. ¿Qué tipo de palabra va antes de 'of'?"
+  },
+  {
+    "id": "XS10",
+    "section": "structure",
+    "level": "exam",
+    "part": "Structure",
+    "topic": "That of",
+    "prompt": "The climate of Seattle is milder than _____ of Chicago.",
+    "options": [
+      {
+        "text": "that",
+        "note": ""
+      },
+      {
+        "text": "those",
+        "note": "'climate' es singular."
+      },
+      {
+        "text": "it",
+        "note": "'it of Chicago' no existe."
+      },
+      {
+        "text": "the one is",
+        "note": "Agrega un verbo que sobra."
+      }
+    ],
+    "answer": 0,
+    "why": "Para no repetir 'the climate' se usa **that of**. Singular → that; plural → those.",
+    "trap": "Comparaciones: compara lo mismo con lo mismo (clima con clima), no clima con ciudad.",
+    "hint": "Se compara el clima de Seattle con el clima de Chicago. ¿Qué palabra reemplaza 'the climate'?"
+  },
+  {
+    "id": "XS11",
+    "section": "structure",
+    "level": "exam",
+    "part": "Structure",
+    "topic": "Inversión con only",
+    "prompt": "Only after the invention of the telescope _____ observe the moons of Jupiter.",
+    "options": [
+      {
+        "text": "astronomers were able to",
+        "note": "Falta la inversión obligatoria."
+      },
+      {
+        "text": "were astronomers able to",
+        "note": ""
+      },
+      {
+        "text": "astronomers able to",
+        "note": "Falta el verbo."
+      },
+      {
+        "text": "were able astronomers to",
+        "note": "Orden imposible."
+      }
+    ],
+    "answer": 1,
+    "why": "'Only after...' al inicio exige **inversión**: verbo + sujeto → were astronomers able to.",
+    "trap": "Only/Not until/Hardly/Never/Seldom al inicio = orden de pregunta.",
+    "hint": "La oración empieza con 'Only after'. Eso obliga a un orden especial."
+  },
+  {
+    "id": "XS12",
+    "section": "structure",
+    "level": "exam",
+    "part": "Structure",
+    "topic": "Whose",
+    "prompt": "Emily Dickinson, _____ poems were mostly published after her death, wrote nearly 1,800 poems.",
+    "options": [
+      {
+        "text": "who",
+        "note": "'who poems' no tiene sentido."
+      },
+      {
+        "text": "which",
+        "note": "'which' es para cosas y no indica posesión."
+      },
+      {
+        "text": "whose",
+        "note": ""
+      },
+      {
+        "text": "her",
+        "note": "Crearía otra oración sin conector."
+      }
+    ],
+    "answer": 2,
+    "why": "Los poemas **de ella**: posesión → **whose** poems.",
+    "trap": "Relativo + sustantivo directamente después = whose.",
+    "hint": "Después del hueco viene un sustantivo (poems) que le pertenece a ella."
+  },
+  {
+    "id": "XS13",
+    "section": "structure",
+    "level": "exam",
+    "part": "Structure",
+    "topic": "Because of",
+    "prompt": "Many early settlers on the Great Plains built houses of sod _____ the shortage of trees.",
+    "options": [
+      {
+        "text": "because of",
+        "note": ""
+      },
+      {
+        "text": "because",
+        "note": "Después de 'because' va sujeto + verbo."
+      },
+      {
+        "text": "since",
+        "note": "Igual que because: necesita oración."
+      },
+      {
+        "text": "so that",
+        "note": "Indica propósito y necesita oración."
+      }
+    ],
+    "answer": 0,
+    "why": "Después viene solo un sustantivo (the shortage): **because of** + sustantivo.",
+    "trap": "because + oración / because of + sustantivo. Mira lo que sigue al hueco.",
+    "hint": "Mira lo que viene después del hueco: ¿es una oración con verbo o solo un sustantivo?"
+  },
+  {
+    "id": "XS14",
+    "section": "structure",
+    "level": "exam",
+    "part": "Structure",
+    "topic": "Paralelismo",
+    "prompt": "Bats use echolocation to find food, _____, and to communicate with one another.",
+    "options": [
+      {
+        "text": "avoiding obstacles",
+        "note": "Rompe el paralelismo (to find, to communicate)."
+      },
+      {
+        "text": "they avoid obstacles",
+        "note": "Oración completa en una lista."
+      },
+      {
+        "text": "obstacles are avoided",
+        "note": "Cambia a pasiva en medio de la lista."
+      },
+      {
+        "text": "to avoid obstacles",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "Lista paralela: to find, **to avoid**, to communicate. Todos con la misma forma.",
+    "trap": "En listas (A, B, and C) todos los elementos tienen la misma forma.",
+    "hint": "Es una lista de tres cosas. Mira la forma de la primera y la última."
+  },
+  {
+    "id": "XS15",
+    "section": "structure",
+    "level": "exam",
+    "part": "Structure",
+    "topic": "It + adjetivo",
+    "prompt": "_____ to predict exactly when a volcano will erupt.",
+    "options": [
+      {
+        "text": "Difficult is",
+        "note": "Orden imposible en inglés."
+      },
+      {
+        "text": "It is difficult",
+        "note": ""
+      },
+      {
+        "text": "It difficult",
+        "note": "Falta el verbo is."
+      },
+      {
+        "text": "That is difficult",
+        "note": "'That' no anticipa el infinitivo."
+      }
+    ],
+    "answer": 1,
+    "why": "Sujeto vacío **It** + is + adjetivo + to: It is difficult to predict...",
+    "trap": "It is + adjetivo + to + verbo. El inglés siempre necesita sujeto.",
+    "hint": "El inglés siempre necesita sujeto y verbo. ¿Cuál opción tiene los dos?"
+  },
+  {
+    "id": "XS16",
+    "section": "structure",
+    "level": "exam",
+    "part": "Structure",
+    "topic": "Subjuntivo",
+    "prompt": "The law requires that every new building _____ able to withstand strong earthquakes.",
+    "options": [
+      {
+        "text": "is",
+        "note": "Requires that pide forma base."
+      },
+      {
+        "text": "will be",
+        "note": "No se usa futuro aquí."
+      },
+      {
+        "text": "be",
+        "note": ""
+      },
+      {
+        "text": "being",
+        "note": "No es verbo conjugado."
+      }
+    ],
+    "answer": 2,
+    "why": "Después de require/insist/recommend that va el **verbo base**: that every building **be** able.",
+    "trap": "require/suggest/insist that + verbo base, aunque el sujeto sea singular.",
+    "hint": "'requires that...' es una de esas expresiones que usan la forma base del verbo."
+  },
+  {
+    "id": "XS17",
+    "section": "structure",
+    "level": "exam",
+    "part": "Structure",
+    "topic": "Participio reducido",
+    "prompt": "Penicillin, _____ by Alexander Fleming in 1928, was the first widely used antibiotic.",
+    "options": [
+      {
+        "text": "discovered",
+        "note": ""
+      },
+      {
+        "text": "was discovered",
+        "note": "Dos verbos conjugados: was discovered y was."
+      },
+      {
+        "text": "which discovered",
+        "note": "Activo: diría que la penicilina descubrió algo."
+      },
+      {
+        "text": "it was discovered",
+        "note": "Oración dentro de la oración."
+      }
+    ],
+    "answer": 0,
+    "why": "Cláusula reducida: (which was) **discovered** by Fleming. El verbo principal es 'was the first'.",
+    "trap": "Entre comas + by... = participio pasado.",
+    "hint": "El verbo principal ya está (was the first). Lo de entre comas describe, no lleva verbo conjugado."
+  },
+  {
+    "id": "XS18",
+    "section": "structure",
+    "level": "exam",
+    "part": "Structure",
+    "topic": "Not until",
+    "prompt": "Not until the twentieth century _____ that some stars are billions of years old.",
+    "options": [
+      {
+        "text": "scientists realized",
+        "note": "Falta la inversión."
+      },
+      {
+        "text": "scientists did realize",
+        "note": "Orden normal, no invertido."
+      },
+      {
+        "text": "realized scientists",
+        "note": "Inversión sin auxiliar: incorrecta."
+      },
+      {
+        "text": "did scientists realize",
+        "note": ""
+      }
+    ],
+    "answer": 3,
+    "why": "'Not until' al inicio: auxiliar + sujeto + verbo base → **did scientists realize**.",
+    "trap": "Inversión en pasado simple = did + sujeto + verbo base.",
+    "hint": "'Not until' al inicio exige orden de pregunta. ¿Cómo se pregunta en pasado?"
+  },
+  {
+    "id": "XS19",
+    "section": "structure",
+    "level": "exam",
+    "part": "Structure",
+    "topic": "Most / almost",
+    "prompt": "_____ of the energy used in the United States comes from fossil fuels.",
+    "options": [
+      {
+        "text": "Almost",
+        "note": "'Almost' es adverbio; necesita 'almost all'."
+      },
+      {
+        "text": "Most",
+        "note": ""
+      },
+      {
+        "text": "The most",
+        "note": "'The most' es superlativo, no 'la mayoría'."
+      },
+      {
+        "text": "Mostly",
+        "note": "Adverbio: no puede ser sujeto."
+      }
+    ],
+    "answer": 1,
+    "why": "'La mayor parte de' = **Most of**. Sin 'the'.",
+    "trap": "most of = la mayoría. almost = casi. the most = el/la más.",
+    "hint": "Quieres decir 'la mayor parte de'. Tres opciones se parecen; solo una funciona como sujeto."
+  },
+  {
+    "id": "XS20",
+    "section": "structure",
+    "level": "exam",
+    "part": "Structure",
+    "topic": "Adverbio comparativo",
+    "prompt": "The cheetah can accelerate _____ than most sports cars.",
+    "options": [
+      {
+        "text": "more quick",
+        "note": "'accelerate' es verbo: necesita adverbio."
+      },
+      {
+        "text": "most quickly",
+        "note": "Superlativo con than: incorrecto."
+      },
+      {
+        "text": "more quickly",
+        "note": ""
+      },
+      {
+        "text": "quickly",
+        "note": "Falta el comparativo para usar than."
+      }
+    ],
+    "answer": 2,
+    "why": "Describe cómo acelera (verbo) → adverbio; con than → comparativo: **more quickly**.",
+    "trap": "Verbo + adverbio. Than + comparativo.",
+    "hint": "Describe un verbo (accelerate) y hay un 'than'. Necesitas dos cosas a la vez."
+  },
+  {
+    "id": "XS21",
+    "section": "structure",
+    "level": "exam",
+    "part": "Structure",
+    "topic": "Orden con cláusula",
+    "prompt": "Tornadoes _____ air rises rapidly in a violent thunderstorm.",
+    "options": [
+      {
+        "text": "when can form warm",
+        "note": "Orden imposible."
+      },
+      {
+        "text": "can form when warm",
+        "note": ""
+      },
+      {
+        "text": "can form warm when",
+        "note": "'warm' queda suelto."
+      },
+      {
+        "text": "warm can form when",
+        "note": "Orden imposible."
+      }
+    ],
+    "answer": 1,
+    "why": "Sujeto + verbo + cláusula: Tornadoes **can form when warm** air rises.",
+    "trap": "Mismas palabras reordenadas: arma primero sujeto + verbo, luego el conector.",
+    "hint": "Primero arma 'Tornadoes + verbo'. Luego 'when + sujeto + verbo'."
+  },
+  {
+    "id": "XS22",
+    "section": "structure",
+    "level": "exam",
+    "part": "Structure",
+    "topic": "Although + but",
+    "prompt": "Although bamboo looks like a tree, _____ a type of grass.",
+    "options": [
+      {
+        "text": "it is actually",
+        "note": ""
+      },
+      {
+        "text": "but it is actually",
+        "note": "Although y but juntos: doble conector."
+      },
+      {
+        "text": "actually",
+        "note": "Falta sujeto y verbo."
+      },
+      {
+        "text": "is actually",
+        "note": "Falta el sujeto."
+      }
+    ],
+    "answer": 0,
+    "why": "Although ya une las dos partes. La segunda necesita sujeto + verbo: **it is actually**.",
+    "trap": "Although/because + ..., la otra parte NO lleva but/so.",
+    "hint": "La oración ya empieza con 'Although'. ¿Hace falta otro conector?"
+  }
+]

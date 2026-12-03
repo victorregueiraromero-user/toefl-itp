@@ -1,0 +1,1976 @@
+{
+  "id": "E2",
+  "title": "Examen 2",
+  "listening": {
+    "partA": [
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "I hear the new chemistry professor is pretty demanding."
+          },
+          {
+            "speaker": "M",
+            "text": "That's an understatement."
+          }
+        ],
+        "prompt": "What does the man mean?",
+        "options": [
+          "The professor is even more demanding than she says.",
+          "The professor is not very demanding.",
+          "He hasn't met the new professor.",
+          "The woman shouldn't take the class."
+        ],
+        "answer": 0,
+        "why": "'That's an understatement' = te quedas corta. Ella dijo 'pretty demanding'; él dice que es todavía más exigente."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "Do you want to catch a movie tonight?"
+          },
+          {
+            "speaker": "W",
+            "text": "I'd love to, but I'm swamped this week."
+          }
+        ],
+        "prompt": "What does the woman mean?",
+        "options": [
+          "She has too much work to go.",
+          "She would rather go swimming.",
+          "She will meet the man after the movie.",
+          "She has already seen the movie."
+        ],
+        "answer": 0,
+        "why": "'swamped' = muy ocupada, con muchísimo trabajo. La trampa 'swimming' suena parecido a 'swamped'. En el ITP, las palabras que suenan parecido casi siempre son trampa."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "I've had it with this printer. It jams every single time I use it."
+          },
+          {
+            "speaker": "M",
+            "text": "Why don't you take it back? It's still under warranty."
+          }
+        ],
+        "prompt": "What does the man suggest the woman do?",
+        "options": [
+          "Return the printer to the store",
+          "Buy a more expensive printer",
+          "Repair the printer herself",
+          "Use his printer instead"
+        ],
+        "answer": 0,
+        "why": "'take it back' = devolverlo. 'under warranty' = con garantía. 'I've had it with...' = estoy harta de..."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "Did you remember to mail the scholarship application?"
+          },
+          {
+            "speaker": "W",
+            "text": "Oh no. It completely slipped my mind."
+          }
+        ],
+        "prompt": "What does the woman mean?",
+        "options": [
+          "She forgot to mail it.",
+          "She slipped on the way to the post office.",
+          "She mailed it yesterday.",
+          "She lost the application."
+        ],
+        "answer": 0,
+        "why": "'It slipped my mind' = se me olvidó. 'slipped' (resbalar) es la trampa literal."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "Are you coming to the department picnic on Saturday?"
+          },
+          {
+            "speaker": "M",
+            "text": "It depends. I might have to fill in for someone at work."
+          }
+        ],
+        "prompt": "What does the man mean?",
+        "options": [
+          "He may have to work in place of a coworker.",
+          "He will fill the picnic basket.",
+          "His coworker is coming to the picnic.",
+          "He doesn't enjoy picnics."
+        ],
+        "answer": 0,
+        "why": "'fill in for someone' = reemplazar a alguien. Si tiene que cubrir un turno, quizás no vaya. 'fill the basket' usa 'fill' de forma literal."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "Was the history test as hard as you expected?"
+          },
+          {
+            "speaker": "W",
+            "text": "Harder, if anything."
+          }
+        ],
+        "prompt": "What does the woman mean?",
+        "options": [
+          "It was even harder than she expected.",
+          "It was easier than she expected.",
+          "She didn't take the test.",
+          "She thinks nothing on the test was hard."
+        ],
+        "answer": 0,
+        "why": "'Harder, if anything' = si acaso, más difícil. 'if anything' refuerza lo que va antes. La trampa 'nothing was hard' juega con 'anything'."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "Let's get something to eat after class."
+          },
+          {
+            "speaker": "M",
+            "text": "Sounds good. It's on me this time."
+          }
+        ],
+        "prompt": "What does the man mean?",
+        "options": [
+          "He will pay for the meal.",
+          "The woman should pay this time.",
+          "He has already eaten.",
+          "He will bring food from home."
+        ],
+        "answer": 0,
+        "why": "'It's on me' = yo invito. 'this time' sugiere que la vez pasada pagó ella."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "I can't afford the textbook for this course. It's over two hundred dollars."
+          },
+          {
+            "speaker": "W",
+            "text": "Have you checked whether the bookstore has any used copies?"
+          }
+        ],
+        "prompt": "What does the woman suggest?",
+        "options": [
+          "Looking for a less expensive copy",
+          "Borrowing her textbook",
+          "Dropping the course",
+          "Asking the professor for a free copy"
+        ],
+        "answer": 0,
+        "why": "'used copies' = de segunda mano, más baratos. La pregunta 'Have you checked...?' es una sugerencia."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "I'm thinking of taking a year off before graduate school."
+          },
+          {
+            "speaker": "M",
+            "text": "Have you really thought it through? It can be hard to go back once you stop."
+          }
+        ],
+        "prompt": "What does the man imply?",
+        "options": [
+          "The woman should consider her plan more carefully.",
+          "He thinks a year off is a great idea.",
+          "Graduate school is too expensive.",
+          "He also plans to take a year off."
+        ],
+        "answer": 0,
+        "why": "'Have you really thought it through?' = ¿lo pensaste bien? Expresa duda. Luego da la razón: es difícil regresar."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "Our papers are due Monday, aren't they?"
+          },
+          {
+            "speaker": "W",
+            "text": "Didn't you see the e-mail? Professor Lewis gave us another week."
+          }
+        ],
+        "prompt": "What does the woman mean?",
+        "options": [
+          "The deadline has been extended.",
+          "The papers are still due on Monday.",
+          "Professor Lewis will be away for a week.",
+          "She hasn't received any e-mail."
+        ],
+        "answer": 0,
+        "why": "'gave us another week' = nos dio una semana más: la fecha se extendió. 'Didn't you...?' expresa sorpresa de que él no lo sepa."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "Is the swimming pool open today?"
+          },
+          {
+            "speaker": "M",
+            "text": "Not that I know of. They're cleaning it this week."
+          }
+        ],
+        "prompt": "What does the man mean?",
+        "options": [
+          "He believes the pool is closed.",
+          "He knows the pool is open.",
+          "He is going to clean the pool.",
+          "He doesn't know where the pool is."
+        ],
+        "answer": 0,
+        "why": "'Not that I know of' = que yo sepa, no. Además da la razón: lo están limpiando."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "I've been working on this calculus problem for an hour."
+          },
+          {
+            "speaker": "W",
+            "text": "Let me take a look. I took that course last year."
+          }
+        ],
+        "prompt": "What does the woman imply?",
+        "options": [
+          "She may be able to help him.",
+          "She thinks the problem is impossible.",
+          "She failed the course last year.",
+          "She wants him to look at her notes."
+        ],
+        "answer": 0,
+        "why": "Ofrece ayuda ('Let me take a look') y da la razón: ya tomó ese curso. 'look at her notes' cambia quién mira qué."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "I'd love to go to the conference in Hawaii this summer."
+          },
+          {
+            "speaker": "M",
+            "text": "So would I, but the plane ticket alone costs an arm and a leg."
+          }
+        ],
+        "prompt": "What does the man mean?",
+        "options": [
+          "The trip would be very expensive.",
+          "He was injured on a plane.",
+          "He is going to the conference.",
+          "The conference is too long."
+        ],
+        "answer": 0,
+        "why": "'So would I' = a mí también me gustaría. 'costs an arm and a leg' = cuesta un ojo de la cara. La trampa 'injured' viene de 'arm and leg'."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "You should join the hiking club. They go out every weekend."
+          },
+          {
+            "speaker": "W",
+            "text": "I'm not really much of an outdoors person."
+          }
+        ],
+        "prompt": "What does the woman imply?",
+        "options": [
+          "She isn't very interested in joining.",
+          "She goes hiking every weekend.",
+          "She is already a member of the club.",
+          "She can't go out this weekend."
+        ],
+        "answer": 0,
+        "why": "'not much of an outdoors person' = no me gustan mucho las actividades al aire libre. Es un rechazo indirecto."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "Should I buy this laptop now, or wait a little?"
+          },
+          {
+            "speaker": "M",
+            "text": "Why don't you sleep on it? The sale goes until Friday."
+          }
+        ],
+        "prompt": "What does the man suggest?",
+        "options": [
+          "Taking time before deciding",
+          "Buying the laptop immediately",
+          "Waiting until after Friday",
+          "Getting some rest"
+        ],
+        "answer": 0,
+        "why": "'sleep on it' = consultarlo con la almohada, pensarlo con calma. 'Getting some rest' es la trampa literal. 'after Friday' es demasiado tarde: la oferta termina el viernes."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "Has Dr. Ramirez graded our lab reports yet?"
+          },
+          {
+            "speaker": "W",
+            "text": "I doubt it. She's been at a conference all week."
+          }
+        ],
+        "prompt": "What does the woman imply?",
+        "options": [
+          "The reports probably haven't been graded.",
+          "Dr. Ramirez graded them at the conference.",
+          "The man should go to the conference.",
+          "The reports were due last week."
+        ],
+        "answer": 0,
+        "why": "'I doubt it' + estuvo fuera toda la semana = probablemente no los ha calificado."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "No sooner had I sat down to take the test than the fire alarm went off."
+          },
+          {
+            "speaker": "M",
+            "text": "Was it a drill, or a real fire?"
+          }
+        ],
+        "prompt": "What does the woman mean?",
+        "options": [
+          "The alarm rang just after she sat down.",
+          "She sat down after the alarm stopped.",
+          "She left before the test started.",
+          "She was not able to find a seat."
+        ],
+        "answer": 0,
+        "why": "'No sooner... than' = apenas... cuando. Primero se sentó e inmediatamente sonó la alarma. Es una estructura que el ITP usa en Listening y en Structure."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "Are you still planning to rent the apartment on Elm Street?"
+          },
+          {
+            "speaker": "W",
+            "text": "No. The deal fell through at the last minute."
+          }
+        ],
+        "prompt": "What does the woman mean?",
+        "options": [
+          "The arrangement did not work out.",
+          "She has already moved in.",
+          "She fell on the street.",
+          "She is still deciding."
+        ],
+        "answer": 0,
+        "why": "'fell through' = no se concretó, se cayó el trato. 'fell on the street' es la trampa literal."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "Let's touch base before the budget meeting tomorrow."
+          },
+          {
+            "speaker": "M",
+            "text": "Good idea. How about nine o'clock in my office?"
+          }
+        ],
+        "prompt": "What will the speakers probably do?",
+        "options": [
+          "Talk to each other before the meeting",
+          "Play baseball tomorrow",
+          "Cancel the budget meeting",
+          "Meet at nine in the evening"
+        ],
+        "answer": 0,
+        "why": "'touch base' = ponerse en contacto, hablar brevemente. 'baseball' viene de 'base'."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "I missed the midterm because I was in the hospital."
+          },
+          {
+            "speaker": "W",
+            "text": "You should ask Professor Chen if you can make it up."
+          }
+        ],
+        "prompt": "What does the woman suggest?",
+        "options": [
+          "Taking the exam at another time",
+          "Making up an excuse",
+          "Returning to the hospital",
+          "Dropping the course"
+        ],
+        "answer": 0,
+        "why": "'make up an exam' = presentar el examen en otra fecha. 'make up an excuse' = inventar una excusa: mismo verbo, otro sentido."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "Why don't you drop by my office this afternoon?"
+          },
+          {
+            "speaker": "M",
+            "text": "I would, but I've got a lab until five."
+          }
+        ],
+        "prompt": "What does the man mean?",
+        "options": [
+          "He can't visit her office this afternoon.",
+          "He dropped something in her office.",
+          "He will stop by after lunch.",
+          "He works in a lab near her office."
+        ],
+        "answer": 0,
+        "why": "'I would, but...' = me gustaría, pero... Tiene laboratorio toda la tarde. 'drop by' = pasar a visitar, no 'dejar caer'."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "I ran out of paper right in the middle of printing my essay."
+          },
+          {
+            "speaker": "W",
+            "text": "There's a whole package in the bottom drawer."
+          }
+        ],
+        "prompt": "What does the woman imply?",
+        "options": [
+          "The man can get more paper from the drawer.",
+          "She will print the essay for him.",
+          "He should run to the store.",
+          "The printer is broken."
+        ],
+        "answer": 0,
+        "why": "'ran out of' = se le acabó. Ella le dice dónde hay más. 'run to the store' juega con 'ran'."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "I stayed up all night studying, and I still don't understand this chapter."
+          },
+          {
+            "speaker": "M",
+            "text": "What's the use of staying up if you're too tired to think?"
+          }
+        ],
+        "prompt": "What does the man imply?",
+        "options": [
+          "Staying up all night isn't helpful.",
+          "The woman should study more at night.",
+          "He wants to use her notes.",
+          "He didn't understand the chapter either."
+        ],
+        "answer": 0,
+        "why": "'What's the use of...?' = ¿de qué sirve...? Es una pregunta retórica: significa que no sirve."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "How was the camping trip?"
+          },
+          {
+            "speaker": "W",
+            "text": "It rained the whole weekend, and then the tent started leaking. That was the last straw."
+          }
+        ],
+        "prompt": "What can be inferred about the woman?",
+        "options": [
+          "She didn't enjoy the trip.",
+          "She enjoyed the trip in spite of the rain.",
+          "She bought a new tent.",
+          "The trip was canceled because of the rain."
+        ],
+        "answer": 0,
+        "why": "'the last straw' = la gota que derramó el vaso. Una cosa mala tras otra: no lo disfrutó."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "Did you hear? Jim got the research scholarship."
+          },
+          {
+            "speaker": "M",
+            "text": "I'm not surprised. He's been working toward it for years."
+          }
+        ],
+        "prompt": "What does the man mean?",
+        "options": [
+          "He expected Jim to get it.",
+          "He is surprised by the news.",
+          "He also received a scholarship.",
+          "Jim didn't work very hard."
+        ],
+        "answer": 0,
+        "why": "'I'm not surprised' = no me sorprende: lo esperaba. La negación confunde: muchos eligen 'surprised' porque oyen esa palabra."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "Good morning. I'd like to open a checking account."
+          },
+          {
+            "speaker": "W",
+            "text": "Certainly. I'll just need to see two forms of identification."
+          }
+        ],
+        "prompt": "Where does this conversation probably take place?",
+        "options": [
+          "At a bank",
+          "At a post office",
+          "At a library",
+          "At a police station"
+        ],
+        "answer": 0,
+        "why": "'checking account' = cuenta de cheques. Es vocabulario de banco. 'identification' aparece también en la policía: es la trampa."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "This bus is late again. I'm going to miss my class."
+          },
+          {
+            "speaker": "M",
+            "text": "Hang in there. The schedule says it should be here any minute."
+          }
+        ],
+        "prompt": "What does the man mean?",
+        "options": [
+          "The woman should be patient.",
+          "The woman should hold on to the rail.",
+          "The bus isn't coming today.",
+          "They should walk to class."
+        ],
+        "answer": 0,
+        "why": "'Hang in there' = aguanta, ten paciencia. 'any minute' = en cualquier momento. 'hold on to the rail' es la trampa literal de 'hang'."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "Isn't that Professor Hart? I thought she was on leave this semester."
+          },
+          {
+            "speaker": "W",
+            "text": "She is. She's just here to pick up some books from her office."
+          }
+        ],
+        "prompt": "What does the woman say about Professor Hart?",
+        "options": [
+          "She isn't teaching this semester.",
+          "She is teaching a new course.",
+          "She left her books in the classroom.",
+          "She will return from leave next week."
+        ],
+        "answer": 0,
+        "why": "'She is' = sí está de licencia. Solo vino por unos libros. 'on leave' = de licencia, sin dar clases."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "Do you want me to turn down the music?"
+          },
+          {
+            "speaker": "M",
+            "text": "Would you? I'm trying to finish this reading."
+          }
+        ],
+        "prompt": "What does the man mean?",
+        "options": [
+          "He wants the music to be quieter.",
+          "He wants her to reject an offer.",
+          "He'd like to listen to the music.",
+          "He has finished the reading."
+        ],
+        "answer": 0,
+        "why": "'Would you?' = ¿lo harías? Es un sí. 'turn down the music' = bajar el volumen. 'turn down an offer' = rechazar una oferta: mismo verbo, otro sentido."
+      },
+      {
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "Can you look into why my registration was canceled?"
+          },
+          {
+            "speaker": "W",
+            "text": "I'll check, but it's usually because of an unpaid fee."
+          }
+        ],
+        "prompt": "What does the woman imply?",
+        "options": [
+          "The man may owe money to the university.",
+          "The registration office made a mistake.",
+          "The man should register for fewer courses.",
+          "She will pay the fee for him."
+        ],
+        "answer": 0,
+        "why": "'it's usually because of an unpaid fee' = normalmente pasa por una cuota sin pagar. 'look into' = investigar."
+      }
+    ],
+    "partB": [
+      {
+        "intro": "Questions 31 through 34. Listen to a conversation between a student and an adviser in the study abroad office.",
+        "lines": [
+          {
+            "speaker": "M",
+            "text": "Hi, I made an appointment to talk about studying in Spain next spring."
+          },
+          {
+            "speaker": "W",
+            "text": "Yes, come in. You're Kevin, right? I see you're a business major. Have you chosen a program?"
+          },
+          {
+            "speaker": "M",
+            "text": "I'm looking at the one in Salamanca. The language classes look great, but I'm worried about falling behind in my major."
+          },
+          {
+            "speaker": "W",
+            "text": "That's a common concern. The good news is that we have an agreement with the University of Salamanca, so credits from approved courses transfer automatically."
+          },
+          {
+            "speaker": "M",
+            "text": "How do I know which courses are approved?"
+          },
+          {
+            "speaker": "W",
+            "text": "There's a list on our website. If you want to take a course that isn't on the list, you'll need to get it approved by your department before you leave. Bring the course description and the syllabus to your department chair."
+          },
+          {
+            "speaker": "M",
+            "text": "Not after I get back?"
+          },
+          {
+            "speaker": "W",
+            "text": "Definitely not. Students who wait often find out the course doesn't count, and then they've lost a whole semester of credit."
+          },
+          {
+            "speaker": "M",
+            "text": "That would be a disaster. What about cost? Is it more expensive than staying here?"
+          },
+          {
+            "speaker": "W",
+            "text": "Tuition is the same, and your financial aid still applies. Housing is actually a bit cheaper, because most students live with local families. The main extra cost is the airfare."
+          },
+          {
+            "speaker": "M",
+            "text": "Living with a family would help my Spanish, too. When's the application deadline?"
+          },
+          {
+            "speaker": "W",
+            "text": "October fifteenth. But I'd submit it well before then if I were you. The program fills up fast."
+          }
+        ],
+        "questions": [
+          {
+            "prompt": "Why did the man go to see the woman?",
+            "options": [
+              "To get information about studying abroad",
+              "To change his major",
+              "To apply for financial aid",
+              "To sign up for a Spanish course"
+            ],
+            "answer": 0,
+            "why": "Primera línea: 'to talk about studying in Spain next spring'. La ayuda financiera es un detalle que aparece después."
+          },
+          {
+            "prompt": "What does the woman say about courses that are not on the approved list?",
+            "options": [
+              "They must be approved before the student leaves.",
+              "They can never be taken abroad.",
+              "They are approved automatically when the student returns.",
+              "They cost more than approved courses."
+            ],
+            "answer": 0,
+            "why": "'you'll need to get it approved by your department before you leave'. Ella insiste: 'Definitely not' después. 'automatically' se dice de los cursos aprobados, no de estos."
+          },
+          {
+            "prompt": "According to the woman, why is housing cheaper in the program?",
+            "options": [
+              "Most students live with local families.",
+              "The university pays for student housing.",
+              "Students share large apartments.",
+              "Rent is lower in the spring."
+            ],
+            "answer": 0,
+            "why": "'Housing is actually a bit cheaper, because most students live with local families'. En preguntas 'why', busca 'because'."
+          },
+          {
+            "prompt": "What does the woman recommend about the application?",
+            "options": [
+              "Submitting it before the deadline",
+              "Waiting until October fifteenth",
+              "Asking the department chair to submit it",
+              "Applying to a different program"
+            ],
+            "answer": 0,
+            "why": "'I'd submit it well before then if I were you' = yo lo mandaría mucho antes. 'If I were you' = consejo. La fecha es el límite, no el día recomendado."
+          }
+        ]
+      },
+      {
+        "intro": "Questions 35 through 38. Listen to a conversation between two students.",
+        "lines": [
+          {
+            "speaker": "W",
+            "text": "Did you notice the new green bins in the dining hall?"
+          },
+          {
+            "speaker": "M",
+            "text": "I did, but I wasn't sure what they were for. I just threw my napkins in the regular trash."
+          },
+          {
+            "speaker": "W",
+            "text": "Actually, napkins can go in the green bins. They're part of the new composting program. Food scraps and paper napkins go in green. Plastic, and anything with a coating, goes in the regular trash."
+          },
+          {
+            "speaker": "M",
+            "text": "Who's running it? The dining service?"
+          },
+          {
+            "speaker": "W",
+            "text": "It started with the environmental club. We did a study last fall and found that almost forty percent of what the dining hall throws away is food. We presented the results to the administration, and they agreed to try composting for one semester."
+          },
+          {
+            "speaker": "M",
+            "text": "Only one semester?"
+          },
+          {
+            "speaker": "W",
+            "text": "It's a trial. If we can show that people sort their waste correctly, the university will make it permanent. That's why we're putting up signs and having volunteers stand by the bins during lunch for the first few weeks."
+          },
+          {
+            "speaker": "M",
+            "text": "And what happens to the compost?"
+          },
+          {
+            "speaker": "W",
+            "text": "It goes to the university farm, where it's used to fertilize the vegetable gardens. Some of those vegetables end up back in the dining hall."
+          },
+          {
+            "speaker": "M",
+            "text": "That's pretty neat. Do you need more volunteers?"
+          },
+          {
+            "speaker": "W",
+            "text": "We do. Can you do Tuesdays at noon?"
+          },
+          {
+            "speaker": "M",
+            "text": "I have a class until twelve fifteen, but I could come right after that."
+          }
+        ],
+        "questions": [
+          {
+            "prompt": "What is the conversation mainly about?",
+            "options": [
+              "A new program for collecting food waste",
+              "A job opening in the dining hall",
+              "Growing vegetables in the dormitories",
+              "The cost of meals on campus"
+            ],
+            "answer": 0,
+            "why": "La conversación explica los contenedores verdes, quién empezó el programa y cómo funciona. La granja y las verduras son un detalle."
+          },
+          {
+            "prompt": "What did the environmental club's study find?",
+            "options": [
+              "A large part of the dining hall's waste was food.",
+              "Most students don't eat in the dining hall.",
+              "The dining hall used too many napkins.",
+              "Plastic waste was decreasing."
+            ],
+            "answer": 0,
+            "why": "'almost forty percent of what the dining hall throws away is food'. forty percent = a large part."
+          },
+          {
+            "prompt": "Why will volunteers stand by the bins?",
+            "options": [
+              "To help people sort their waste correctly",
+              "To count how many students eat lunch",
+              "To give away vegetables from the farm",
+              "To collect money for the club"
+            ],
+            "answer": 0,
+            "why": "'If we can show that people sort their waste correctly... That's why we're... having volunteers stand by the bins'. 'That's why' conecta la causa con los voluntarios."
+          },
+          {
+            "prompt": "What will the man probably do on Tuesdays?",
+            "options": [
+              "Volunteer after his class ends",
+              "Volunteer at exactly twelve o'clock",
+              "Work at the university farm",
+              "Skip his class to volunteer"
+            ],
+            "answer": 0,
+            "why": "'I have a class until twelve fifteen, but I could come right after that'. La trampa 'exactly twelve' es lo que ella pidió, no lo que él puede."
+          }
+        ]
+      }
+    ],
+    "partC": [
+      {
+        "intro": "Questions 39 through 42. Listen to part of a lecture in a biology class.",
+        "lines": [
+          {
+            "speaker": "P",
+            "text": "Most bats hunt at night, and many of them catch flying insects in complete darkness. How do they do it? In the 1790s, the Italian scientist Lazzaro Spallanzani found that bats that couldn't see were still able to fly around obstacles, but bats whose ears were plugged crashed into things. He concluded that bats somehow used their hearing to find their way, but he couldn't explain how, because the sounds involved were beyond the range of human hearing. It wasn't until the late 1930s that an American student named Donald Griffin, using a newly developed detector, showed that bats produce high-frequency calls and listen to the echoes. He called this echolocation. Here's how it works. A bat produces a short call, usually through its mouth, but in some species through its nose. When the sound strikes an object, part of it bounces back. By measuring how long it takes the echo to return, the bat can judge distance, and by comparing the echo in each ear, it can judge direction. As a bat closes in on an insect, it calls faster and faster, up to two hundred times a second, which gives it more frequent updates on the insect's position. Interestingly, some moths have developed defenses. Certain moths can hear bat calls, and they dive toward the ground when a bat approaches. Others produce clicking sounds of their own, which may confuse the bat or warn it that they taste bad."
+          }
+        ],
+        "questions": [
+          {
+            "prompt": "What is the lecture mainly about?",
+            "options": [
+              "How bats use sound to locate objects",
+              "Why bats are active at night",
+              "The career of Donald Griffin",
+              "How moths find food"
+            ],
+            "answer": 0,
+            "why": "La pregunta inicial ('How do they do it?') y la explicación de la ecolocalización son el centro. Griffin y las polillas son partes de la historia."
+          },
+          {
+            "prompt": "What did Spallanzani's experiments show?",
+            "options": [
+              "Bats depended on hearing to avoid obstacles.",
+              "Bats could see in the dark.",
+              "Bats produce high-frequency calls.",
+              "Bats use their noses to find insects."
+            ],
+            "answer": 0,
+            "why": "Los murciélagos sin vista volaban bien; con los oídos tapados chocaban. Las llamadas de alta frecuencia las demostró Griffin, no Spallanzani: trampa de persona equivocada."
+          },
+          {
+            "prompt": "Why does a bat call more rapidly as it gets closer to an insect?",
+            "options": [
+              "To get more frequent information about the insect's position",
+              "To frighten the insect",
+              "To communicate with other bats",
+              "To make its echoes louder"
+            ],
+            "answer": 0,
+            "why": "'which gives it more frequent updates on the insect's position'. updates = information."
+          },
+          {
+            "prompt": "According to the professor, what do some moths do to defend themselves?",
+            "options": [
+              "Produce clicking sounds",
+              "Fly higher when they hear a bat",
+              "Hide among leaves",
+              "Give off bright light"
+            ],
+            "answer": 0,
+            "why": "'Others produce clicking sounds of their own'. Las polillas bajan hacia el suelo ('dive toward the ground'), no suben: la segunda opción cambia la dirección."
+          }
+        ]
+      },
+      {
+        "intro": "Questions 43 through 46. Listen to part of a lecture in an architecture class.",
+        "lines": [
+          {
+            "speaker": "P",
+            "text": "When we think about what made the skyscraper possible, we usually think of steel. And it's true that steel frames, which carry the weight of a building so that the walls don't have to, were essential. But there's another invention that was just as important, and that's the safe passenger elevator. Before the 1850s, buildings rarely rose above five or six stories. People simply weren't willing to climb more stairs than that, and the upper floors were the least desirable, and the cheapest, to rent. Lifting platforms did exist, but they were used mainly for freight, because if the rope broke, the platform fell. In 1854, at an exhibition in New York, a mechanic named Elisha Otis demonstrated a solution. He stood on a platform raised high above the crowd and ordered the rope to be cut. Instead of falling, the platform dropped only a few inches and stopped. Otis had installed a spring mechanism that, when the rope lost tension, pushed metal arms into notches along the sides of the shaft. The first passenger elevator using his safety brake was installed in a New York store in 1857. The effect on cities was dramatic. Once elevators were reliable, the upper floors of a building became the most valuable, offering light, quiet, and views. That reversed the economics of tall buildings and encouraged developers to build higher and higher."
+          }
+        ],
+        "questions": [
+          {
+            "prompt": "What is the main purpose of the lecture?",
+            "options": [
+              "To explain why the safety elevator was important for tall buildings",
+              "To describe how steel frames are built",
+              "To tell the life story of Elisha Otis",
+              "To compare buildings in different cities"
+            ],
+            "answer": 0,
+            "why": "El profesor dice que además del acero, el elevador seguro fue 'just as important'. Esa es la tesis. El acero solo se menciona para introducir la idea."
+          },
+          {
+            "prompt": "According to the professor, why were buildings rarely taller than six stories before the 1850s?",
+            "options": [
+              "People did not want to climb that many stairs.",
+              "Laws did not allow taller buildings.",
+              "The upper floors were too expensive to rent.",
+              "Freight elevators were too slow."
+            ],
+            "answer": 0,
+            "why": "'People simply weren't willing to climb more stairs than that'. Los pisos altos eran los MÁS BARATOS, no los más caros: la tercera opción invierte el dato."
+          },
+          {
+            "prompt": "What happened during Otis's demonstration?",
+            "options": [
+              "The platform stopped shortly after the rope was cut.",
+              "The rope broke by accident.",
+              "The platform fell to the ground.",
+              "Otis climbed the stairs to the top of the platform."
+            ],
+            "answer": 0,
+            "why": "'Instead of falling, the platform dropped only a few inches and stopped'. 'Instead of falling' elimina la opción de la caída."
+          },
+          {
+            "prompt": "According to the professor, how did reliable elevators change the value of upper floors?",
+            "options": [
+              "Upper floors became the most desirable.",
+              "Upper floors became cheaper.",
+              "Upper floors were used only for freight.",
+              "All floors became equally valuable."
+            ],
+            "answer": 0,
+            "why": "'the upper floors of a building became the most valuable, offering light, quiet, and views'. 'reversed' = se invirtió lo que pasaba antes."
+          }
+        ]
+      },
+      {
+        "intro": "Questions 47 through 50. Listen to part of a lecture in an oceanography class.",
+        "lines": [
+          {
+            "speaker": "P",
+            "text": "Off the east coast of North America flows one of the most powerful currents in the world's oceans: the Gulf Stream. It carries warm water from the Gulf of Mexico northward along the coast and then northeast across the Atlantic. At its strongest, it moves more than one hundred times as much water as all the world's rivers combined. Sailors have known about the current for centuries. In the 1760s, Benjamin Franklin, who was then in charge of the colonial postal service, wondered why mail ships from England took about two weeks longer to reach America than merchant ships did. A ship captain from New England told him that the merchant captains knew to avoid the Gulf Stream when sailing west, while the mail ship captains sailed directly against it. Franklin had the current mapped and published the chart, although British captains largely ignored it at first. Today we know that the Gulf Stream is driven mainly by winds and by the rotation of the Earth, and that it plays a major role in climate. The heat it transports helps keep parts of western Europe much milder than other places at the same latitude. Some scientists have raised concerns that, as melting ice adds fresh water to the North Atlantic, the larger circulation system that the Gulf Stream is part of could slow down. If that happened, it could affect weather patterns on both sides of the ocean, although how quickly, and how much, is still being debated."
+          }
+        ],
+        "questions": [
+          {
+            "prompt": "What is the lecture mainly about?",
+            "options": [
+              "An ocean current and its effects",
+              "The history of the colonial postal service",
+              "How ships were built in the 1700s",
+              "Why winters in Europe are so cold"
+            ],
+            "answer": 0,
+            "why": "La charla presenta la Corriente del Golfo, su historia y su efecto en el clima. Franklin y el correo son un ejemplo histórico. Europa tiene inviernos más SUAVES, no más fríos."
+          },
+          {
+            "prompt": "Why did mail ships take longer to cross the Atlantic than merchant ships?",
+            "options": [
+              "They sailed against the current.",
+              "They carried heavier cargo.",
+              "They stopped at more ports.",
+              "They took a more northern route."
+            ],
+            "answer": 0,
+            "why": "'the mail ship captains sailed directly against it'. Ir contra la corriente los hacía más lentos."
+          },
+          {
+            "prompt": "What does the professor say about Franklin's chart?",
+            "options": [
+              "Many British captains ignored it at first.",
+              "It was drawn by a merchant captain.",
+              "It showed the current flowing south.",
+              "It was used only by the postal service."
+            ],
+            "answer": 0,
+            "why": "'British captains largely ignored it at first'. El capitán le dio la información, pero Franklin mandó hacer el mapa."
+          },
+          {
+            "prompt": "What concern does the professor mention at the end of the lecture?",
+            "options": [
+              "Fresh water from melting ice could weaken the circulation.",
+              "The Gulf Stream is getting warmer every year.",
+              "Ships may no longer be able to cross the Atlantic.",
+              "Rivers are adding too much salt to the ocean."
+            ],
+            "answer": 0,
+            "why": "'as melting ice adds fresh water to the North Atlantic, the larger circulation system... could slow down'. slow down = weaken. Los ríos solo aparecen en una comparación al principio."
+          }
+        ]
+      }
+    ]
+  },
+  "structure": [
+    {
+      "prompt": "_____ the Earth's atmosphere, most meteors burn up before reaching the ground.",
+      "options": [
+        "Upon entering",
+        "They enter",
+        "When enter",
+        "Entered"
+      ],
+      "answer": 0,
+      "why": "La oración ya tiene sujeto y verbo (most meteors burn up). Falta una frase sin verbo conjugado: **Upon entering** = al entrar. 'They enter' crearía dos oraciones sin conector."
+    },
+    {
+      "prompt": "Not until the 1950s _____ common in American homes.",
+      "options": [
+        "were televisions",
+        "televisions were",
+        "televisions have been",
+        "did televisions"
+      ],
+      "answer": 0,
+      "why": "'Not until' al inicio exige inversión: verbo + sujeto. Con el verbo be: **were televisions**. 'did televisions' no tiene verbo principal."
+    },
+    {
+      "prompt": "_____ is called a herbivore.",
+      "options": [
+        "An animal that eats only plants",
+        "An animal eats only plants",
+        "That an animal eats only plants",
+        "Eating only plants an animal"
+      ],
+      "answer": 0,
+      "why": "Falta el sujeto de 'is called'. Un sustantivo con cláusula relativa: **An animal that eats only plants**. Sin 'that' habría dos verbos sin conector."
+    },
+    {
+      "prompt": "The longer the Moon stays in the Earth's shadow, _____ the eclipse lasts.",
+      "options": [
+        "the longer",
+        "longer",
+        "it is longer",
+        "the long"
+      ],
+      "answer": 0,
+      "why": "Estructura doble: 'The longer..., **the longer**...'. Siempre en pareja y con 'the'."
+    },
+    {
+      "prompt": "Marie Curie, _____, was born in Warsaw.",
+      "options": [
+        "a pioneer in the study of radioactivity",
+        "she was a pioneer in the study of radioactivity",
+        "who a pioneer in the study of radioactivity",
+        "was a pioneer in the study of radioactivity"
+      ],
+      "answer": 0,
+      "why": "Entre comas va una aposición: solo un sustantivo que describe a Marie Curie. La oración ya tiene verbo (was born). 'who' necesitaría verbo (who was)."
+    },
+    {
+      "prompt": "Many desert animals sleep during the day _____ the extreme heat.",
+      "options": [
+        "to avoid",
+        "avoid",
+        "avoided",
+        "they avoid"
+      ],
+      "answer": 0,
+      "why": "Propósito: **to + verbo** = para evitar. 'they avoid' crearía otra oración sin conector."
+    },
+    {
+      "prompt": "Seldom _____ a comet bright enough to see without a telescope.",
+      "options": [
+        "do people see",
+        "people see",
+        "people do see",
+        "see people"
+      ],
+      "answer": 0,
+      "why": "'Seldom' al inicio = inversión con auxiliar: **do people see**."
+    },
+    {
+      "prompt": "_____ by the Wright brothers in 1903, the first powered airplane flew for only twelve seconds.",
+      "options": [
+        "Built",
+        "Building",
+        "It was built",
+        "They built"
+      ],
+      "answer": 0,
+      "why": "El avión fue construido (pasiva): participio **Built**. La frase describe al sujeto 'the first powered airplane'."
+    },
+    {
+      "prompt": "It is important that every student _____ the safety rules before using the laboratory.",
+      "options": [
+        "read",
+        "reads",
+        "reading",
+        "will read"
+      ],
+      "answer": 0,
+      "why": "'It is important that' + subjuntivo: verbo base sin -s, aunque el sujeto sea singular: **read**."
+    },
+    {
+      "prompt": "The Nile is longer _____ in the world.",
+      "options": [
+        "than any other river",
+        "than other river",
+        "that any other river",
+        "than any river other"
+      ],
+      "answer": 0,
+      "why": "Comparativo + **than any other** + sustantivo singular. 'that' es la trampa de sonido parecido."
+    },
+    {
+      "prompt": "So many visitors came to the exhibition _____ the museum extended its hours.",
+      "options": [
+        "that",
+        "than",
+        "as",
+        "so"
+      ],
+      "answer": 0,
+      "why": "'so many ... **that**' + resultado."
+    },
+    {
+      "prompt": "Scientists do not know exactly _____.",
+      "options": [
+        "how many species live in the ocean",
+        "how many species do live in the ocean",
+        "how many do species live in the ocean",
+        "live how many species in the ocean"
+      ],
+      "answer": 0,
+      "why": "Pregunta indirecta: orden normal sujeto + verbo, sin 'do'. **how many species live**."
+    },
+    {
+      "prompt": "Neither the bus nor the trains _____ on time this morning.",
+      "options": [
+        "were",
+        "was",
+        "is",
+        "has been"
+      ],
+      "answer": 0,
+      "why": "Con neither...nor el verbo concuerda con el sustantivo más cercano: 'the trains' (plural) → **were**. Además 'this morning' ya pasó."
+    },
+    {
+      "prompt": "Hardly _____ the stage when the audience began to applaud.",
+      "options": [
+        "had the singer reached",
+        "the singer had reached",
+        "did the singer reached",
+        "the singer reached"
+      ],
+      "answer": 0,
+      "why": "'Hardly' al inicio = inversión: **had the singer reached**. Pareja: Hardly had ... when."
+    },
+    {
+      "prompt": "Copper is used in electrical wires _____ it conducts electricity well.",
+      "options": [
+        "because",
+        "because of",
+        "despite",
+        "so that"
+      ],
+      "answer": 0,
+      "why": "Después viene una oración (it conducts): **because**. 'because of' necesitaría un sustantivo."
+    }
+  ],
+  "written": [
+    {
+      "sentence": "The koala feeds {A:almost} exclusively on eucalyptus leaves, {B:which} {C:are} {D:poison} to most other animals.",
+      "answer": 3,
+      "fix": "poisonous",
+      "why": "Después de 'are' se describe con adjetivo: **poisonous** (venenosas). 'poison' es sustantivo."
+    },
+    {
+      "sentence": "Mount Rushmore {A:took} fourteen years {B:completing}, and {C:its} sculptor died {D:before} the work was finished.",
+      "answer": 1,
+      "fix": "to complete",
+      "why": "take + tiempo + **to + verbo**: took fourteen years to complete."
+    },
+    {
+      "sentence": "Neither snow nor rain {A:has} ever {B:prevent} the mail carriers from {C:completing} {D:their} routes.",
+      "answer": 1,
+      "fix": "prevented",
+      "why": "Present perfect: has + participio → has **prevented**."
+    },
+    {
+      "sentence": "Earthquakes {A:are measured} with an instrument {B:calling} a seismograph, {C:which} records the {D:intensity} of ground motion.",
+      "answer": 1,
+      "fix": "called",
+      "why": "El instrumento **es llamado** sismógrafo (pasiva): an instrument **called**."
+    },
+    {
+      "sentence": "The Arctic tern migrates {A:farther} than {B:any} {C:other} {D:birds}.",
+      "answer": 3,
+      "fix": "bird",
+      "why": "any other + sustantivo **singular**: any other bird."
+    },
+    {
+      "sentence": "Bread rises {A:because} yeast {B:produces} carbon dioxide gas, {C:who} becomes trapped {D:in} the dough.",
+      "answer": 2,
+      "fix": "which",
+      "why": "El gas es una cosa: **which**. 'who' solo para personas."
+    },
+    {
+      "sentence": "{A:Discover} in 1922, the tomb of Tutankhamun {B:contained} more than five thousand {C:objects} {D:made} of gold, wood, and stone.",
+      "answer": 0,
+      "fix": "Discovered",
+      "why": "La tumba **fue descubierta** (pasiva): Discovered in 1922."
+    },
+    {
+      "sentence": "Many early American quilts were made from scraps of cloth {A:that} would otherwise {B:have been} {C:throw} {D:away}.",
+      "answer": 2,
+      "fix": "thrown",
+      "why": "Pasiva: have been + participio → have been **thrown** away."
+    },
+    {
+      "sentence": "Hibernating animals {A:survive} the winter by {B:lowering} their body temperature and {C:to slow} their heart {D:rate}.",
+      "answer": 2,
+      "fix": "slowing",
+      "why": "Paralelismo después de 'by': lowering ... and **slowing**."
+    },
+    {
+      "sentence": "The Grand Canyon is {A:approximately} 446 kilometers long and in some places {B:is} {C:as deeply} {D:as} 1,800 meters.",
+      "answer": 2,
+      "fix": "as deep",
+      "why": "Después de 'is' va un adjetivo: as **deep** as. 'deeply' es adverbio."
+    },
+    {
+      "sentence": "A number of scientists {A:have} questioned {B:whether} the theory {C:are} correct {D:in every case}.",
+      "answer": 2,
+      "fix": "is",
+      "why": "El sujeto de esa cláusula es 'the theory' (singular): the theory **is** correct."
+    },
+    {
+      "sentence": "The violin {A:is played} by drawing a bow across the strings {B:or by pluck} them {C:with} the {D:fingers}.",
+      "answer": 1,
+      "fix": "or by plucking",
+      "why": "Después de la preposición 'by' va -ing, y debe ser paralelo a 'drawing': by **plucking**."
+    },
+    {
+      "sentence": "Despite the fact that bats {A:are} nocturnal, many species {B:of} fruit bats {C:feeds} {D:during} the day.",
+      "answer": 2,
+      "fix": "feed",
+      "why": "El sujeto es 'many species' (plural): **feed**. 'of fruit bats' solo lo describe."
+    },
+    {
+      "sentence": "Ice floats on water {A:because of} it is less dense, {B:which} surprises many people, since most solids are {C:denser} than {D:their} liquid forms.",
+      "answer": 0,
+      "fix": "because",
+      "why": "Después viene una oración (it is less dense): **because**. 'because of' va con sustantivo."
+    },
+    {
+      "sentence": "The human brain {A:consumes} about 20 percent of the body's energy, even {B:though} it {C:account} for only 2 percent of {D:body weight}.",
+      "answer": 2,
+      "fix": "accounts",
+      "why": "'it' (el cerebro) en presente: **accounts**."
+    },
+    {
+      "sentence": "The Wright brothers {A:spent} several years {B:testing} gliders {C:before} {D:attempt} powered flight.",
+      "answer": 3,
+      "fix": "attempting",
+      "why": "Después de la preposición 'before' va -ing: before **attempting**."
+    },
+    {
+      "sentence": "Rubber trees {A:is} native to South America, but {B:most} natural rubber today {C:comes} from {D:Asia}.",
+      "answer": 0,
+      "fix": "are",
+      "why": "'Rubber trees' es plural: **are** native."
+    },
+    {
+      "sentence": "It is estimated that {A:less} than 4,000 tigers {B:remain} in the wild, {C:most} of them {D:in} India.",
+      "answer": 0,
+      "fix": "fewer",
+      "why": "'tigers' es contable: **fewer** than. 'less' es para incontables."
+    },
+    {
+      "sentence": "Benjamin Banneker, a {A:self-taught} mathematician, {B:built} a wooden clock {C:that} kept accurate time for more than forty {D:year}.",
+      "answer": 3,
+      "fix": "years",
+      "why": "'forty' exige plural: forty **years**."
+    },
+    {
+      "sentence": "So {A:intense} is the pressure at the bottom of the ocean {B:that} only a few submarines {C:can} {D:reaching} it.",
+      "answer": 3,
+      "fix": "reach",
+      "why": "Después de un modal (can) va el verbo base: can **reach**."
+    },
+    {
+      "sentence": "The Statue of Liberty {A:was gave} to the United States by the people of France {B:in} 1886 {C:as} a symbol of {D:their} friendship.",
+      "answer": 0,
+      "fix": "was given",
+      "why": "Pasiva: was + participio → was **given**. 'gave' es pasado simple."
+    },
+    {
+      "sentence": "{A:Once} believed to be poisonous, tomatoes {B:are} now one of the most {C:wide} eaten vegetables {D:in} the world.",
+      "answer": 2,
+      "fix": "widely",
+      "why": "Modifica 'eaten' (participio): adverbio **widely**."
+    },
+    {
+      "sentence": "The temperature {A:on} the surface of Venus is {B:enough high} {C:to melt} {D:lead}.",
+      "answer": 1,
+      "fix": "high enough",
+      "why": "'enough' va **después** del adjetivo: high enough."
+    },
+    {
+      "sentence": "Plants that grow in shade {A:usually} have {B:more larger} leaves than plants that grow {C:in} {D:full} sun.",
+      "answer": 1,
+      "fix": "larger",
+      "why": "Doble comparativo: 'larger' ya es comparativo; 'more' sobra."
+    },
+    {
+      "sentence": "{A:During} the nineteenth century, {B:a large} number of immigrants {C:arrived} in New York, {D:most of who} passed through Ellis Island.",
+      "answer": 3,
+      "fix": "most of whom",
+      "why": "Después de una preposición (of) se usa **whom**: most of whom."
+    }
+  ],
+  "reading": [
+    {
+      "title": "The Mill Women of Lowell",
+      "paragraphs": [
+        "In the 1820s, a group of Boston investors built a series of textile mills along the Merrimack River in Massachusetts, and around them grew the city of Lowell, one of the first planned industrial communities in the United States. The founders hoped to avoid the crowded, unhealthy conditions associated with factory towns in England. To operate their machines, they recruited a workforce that was unusual for its time: young, unmarried women from the farms of New England.",
+        "Most of these women were between the ages of fifteen and thirty. They lived in company-owned boardinghouses, where an older woman supervised their behavior and enforced a nightly curfew. They worked about seventy-three hours a week, tending spinning machines and looms in rooms that were hot, noisy, and filled with cotton dust. Nevertheless, for many of them, mill work offered something rarely available to women at the time: a cash wage of their own. Some sent money home to support their families or to pay for a brother's education, while others saved for their own futures.",
+        "The workers also took advantage of the cultural life of the city. They attended public lectures, formed reading groups, and in some cases wrote for a literary magazine, the Lowell Offering, which was produced entirely by women employed in the mills. Visitors from Europe, including the English novelist Charles Dickens, were impressed by what they saw and contrasted it favorably with conditions in British factories.",
+        "This favorable picture did not last. As competition among textile companies intensified in the 1830s and 1840s, mill owners cut wages and required workers to tend more machines at a faster pace. The women responded by organizing. They held strikes in 1834 and 1836 and later petitioned the Massachusetts legislature to limit the workday to ten hours. Although their petitions did not succeed immediately, they marked one of the earliest efforts by American women to organize as workers. By the 1850s, the mills relied increasingly on immigrant families, who were often willing to accept lower pay, and the original system of farm women living in boardinghouses largely came to an end."
+      ],
+      "questions": [
+        {
+          "prompt": "What does the passage mainly discuss?",
+          "options": [
+            "The lives of the early Lowell mill workers and how their situation changed",
+            "The founding of Lowell as one of the first planned industrial communities",
+            "The cultural activities of the women who worked in the Lowell mills",
+            "The early efforts of mill workers to organize and shorten the workday"
+          ],
+          "answer": 0,
+          "why": "Las incorrectas son ciertas, pero cada una resume un solo párrafo (p1, p3, p4). La correcta cubre la vida de las trabajadoras y su cambio."
+        },
+        {
+          "prompt": "According to paragraph 1, the founders of Lowell wanted to",
+          "options": [
+            "avoid the unhealthy conditions of English factory towns",
+            "copy the design of successful factory towns in England",
+            "hire workers who already had experience in factories",
+            "build their mills close to the markets of Boston"
+          ],
+          "answer": 0,
+          "why": "'hoped to avoid the crowded, unhealthy conditions associated with factory towns in England'. La segunda invierte la relación con Inglaterra (evitar, no copiar). Las mujeres venían de granjas, sin experiencia en fábricas.",
+          "paragraph": 1
+        },
+        {
+          "prompt": "The word \"recruited\" in paragraph 1 is closest in meaning to",
+          "options": [
+            "enlisted",
+            "trained",
+            "housed",
+            "organized"
+          ],
+          "answer": 0,
+          "why": "Para operar las máquinas **reclutaron** mujeres jóvenes. 'trained' y 'housed' son cosas que las fábricas también hacían (p2), pero no es lo que significa la palabra.",
+          "paragraph": 1
+        },
+        {
+          "prompt": "According to paragraph 2, all of the following were true of the boardinghouses EXCEPT:",
+          "options": [
+            "The workers' families managed them.",
+            "They belonged to the company.",
+            "Their residents were supervised.",
+            "Their residents had to obey a curfew."
+          ],
+          "answer": 0,
+          "why": "'company-owned' y 'an older woman supervised their behavior': las administraba una supervisora, no las familias. Las otras tres están en el texto.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "The word \"enforced\" in paragraph 2 is closest in meaning to",
+          "options": [
+            "imposed",
+            "announced",
+            "relaxed",
+            "explained"
+          ],
+          "answer": 0,
+          "why": "La supervisora **hacía cumplir** el toque de queda. 'announced' y 'explained' encajan en la oración, pero no implican obligación.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "According to paragraph 2, why was mill work attractive to many women?",
+          "options": [
+            "It gave them income that they controlled themselves.",
+            "It offered shorter hours than farm work did.",
+            "It allowed them to continue their own education.",
+            "It let them live close to their families."
+          ],
+          "answer": 0,
+          "why": "'a cash wage of their own'. La tercera es la trampa: algunas pagaban la educación de un HERMANO; el texto no dice que ellas estudiaran gracias al trabajo. Trabajaban 73 horas, así que la segunda no tiene apoyo.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "Why does the author mention Charles Dickens in paragraph 3?",
+          "options": [
+            "To show that foreign visitors had a favorable view of Lowell",
+            "To give an example of a well-known contributor to the Lowell Offering",
+            "To suggest that British factories were superior to those in Lowell",
+            "To explain how the workers became familiar with European literature"
+          ],
+          "answer": 0,
+          "why": "'were impressed by what they saw and contrasted it favorably with conditions in British factories'. La tercera invierte la comparación. El Offering lo escribían solo trabajadoras.",
+          "paragraph": 3
+        },
+        {
+          "prompt": "The word \"intensified\" in paragraph 4 is closest in meaning to",
+          "options": [
+            "increased",
+            "appeared",
+            "spread",
+            "shifted"
+          ],
+          "answer": 0,
+          "why": "La competencia **aumentó**, y por eso bajaron salarios. 'appeared' es la trampa: la competencia ya existía, solo se hizo más fuerte.",
+          "paragraph": 4
+        },
+        {
+          "prompt": "The word \"they\" in the phrase \"they marked one of the earliest efforts\" in paragraph 4 refers to",
+          "options": [
+            "their petitions",
+            "the women",
+            "the strikes",
+            "mill owners"
+          ],
+          "answer": 0,
+          "why": "'Although their petitions did not succeed immediately, they marked...'. Las huelgas y las mujeres también fueron esfuerzos, pero el sujeto de esa oración son las peticiones.",
+          "paragraph": 4
+        },
+        {
+          "prompt": "It can be inferred from paragraph 4 that mill owners turned to immigrant families partly because",
+          "options": [
+            "doing so allowed them to pay lower wages",
+            "the farm women had stopped organizing",
+            "the legislature had limited the workday to ten hours",
+            "immigrant workers had more experience with looms"
+          ],
+          "answer": 0,
+          "why": "Los dueños ya recortaban salarios, y los inmigrantes 'were often willing to accept lower pay'. La tercera contradice el texto: las peticiones 'did not succeed immediately'.",
+          "paragraph": 4
+        }
+      ]
+    },
+    {
+      "title": "Engineers of the Wetlands",
+      "paragraphs": [
+        "Few animals other than humans alter their surroundings as dramatically as the North American beaver. By cutting down trees and building dams across streams, beavers create ponds that can flood several hectares of land. Ecologists therefore describe the beaver as an \"ecosystem engineer,\" a species that changes the physical environment in ways that affect many other organisms.",
+        "A beaver dam typically begins with branches pushed into the streambed, which are then reinforced with stones, mud, and plant material. Beavers appear to respond to the sound of running water; in experiments, they piled sticks on loudspeakers that played the sound of a leak, even when no water was present. The resulting pond serves the beavers in several ways. It provides deep water in which they can escape from predators, and it allows them to build lodges whose underwater entrances remain usable even when the surface freezes in winter.",
+        "The effects of beaver ponds extend well beyond the beavers themselves. The slowed water deposits sediment, which gradually raises and enriches the stream bottom. Wetlands form around the ponds, providing habitat for fish, amphibians, waterfowl, and insects. Beaver ponds also store water and release it slowly, which can help keep streams flowing during dry summers and reduce the severity of floods downstream. In some areas, dense wetlands created by beavers have even slowed the spread of wildfires.",
+        "Beavers were once found across most of North America, but by 1900 trapping for the fur trade had eliminated them from much of their former range. Their recovery in the twentieth century has been welcomed by many ecologists, though not by everyone. Beaver dams can flood roads and farmland and block drainage pipes, bringing the animals into conflict with property owners. In response, some communities have installed devices that limit the height of beaver ponds without removing the animals, an approach that attempts to preserve their benefits while reducing the damage they cause."
+      ],
+      "questions": [
+        {
+          "prompt": "What is the passage mainly about?",
+          "options": [
+            "How beavers reshape their environment and what effects this has",
+            "The methods beavers use to build their dams and underwater lodges",
+            "The decline and recovery of beaver populations across North America",
+            "The conflicts between beavers and the owners of roads and farmland"
+          ],
+          "answer": 0,
+          "why": "El texto va de 'ecosystem engineer' (p1) a cómo construyen (p2), los efectos en otros seres (p3) y los efectos en las personas (p4). Las incorrectas son detalles de un párrafo."
+        },
+        {
+          "prompt": "The word \"alter\" in paragraph 1 is closest in meaning to",
+          "options": [
+            "modify",
+            "damage",
+            "occupy",
+            "improve"
+          ],
+          "answer": 0,
+          "why": "'alter their surroundings' = **modificar**. 'damage' e 'improve' añaden un juicio, y el texto muestra efectos buenos Y malos. 'alter' es neutral.",
+          "paragraph": 1
+        },
+        {
+          "prompt": "According to paragraph 2, the experiments with loudspeakers suggest that",
+          "options": [
+            "the sound of flowing water seems to prompt beavers to build",
+            "beavers build dams only where water is already present",
+            "beavers use sound to locate other members of their colony",
+            "loud noises cause beavers to abandon their dams"
+          ],
+          "answer": 0,
+          "why": "'Beavers appear to respond to the sound of running water'. La segunda contradice el experimento: apilaban ramas 'even when no water was present'.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "The word \"reinforced\" in paragraph 2 is closest in meaning to",
+          "options": [
+            "strengthened",
+            "covered",
+            "raised",
+            "joined"
+          ],
+          "answer": 0,
+          "why": "Las ramas se **refuerzan** con piedras y lodo. 'covered' y 'joined' describen lo que hace el lodo físicamente, pero el propósito es dar firmeza.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "According to paragraph 2, why is a pond useful to beavers in winter?",
+          "options": [
+            "The entrances to their lodges stay below the ice and can still be used.",
+            "The surface of a deep pond rarely freezes, even in cold weather.",
+            "Predators are unable to reach the lodges by crossing the ice.",
+            "The pond stores food that beavers can reach under the ice."
+          ],
+          "answer": 0,
+          "why": "'underwater entrances remain usable even when the surface freezes'. La superficie SÍ se congela. La comida bajo el hielo suena lógica, pero el texto no la menciona.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "The word \"whose\" in paragraph 2 refers to",
+          "options": [
+            "lodges",
+            "beavers",
+            "predators",
+            "ponds"
+          ],
+          "answer": 0,
+          "why": "'build lodges whose underwater entrances...' = las entradas de las madrigueras. 'whose' va pegado a su referente.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "Paragraph 3 mentions all of the following as effects of beaver ponds EXCEPT",
+          "options": [
+            "more trees along the banks of streams",
+            "new habitat for fish and birds",
+            "more water in streams during dry summers",
+            "less severe flooding downstream"
+          ],
+          "answer": 0,
+          "why": "Hábitat, agua en verano y menos inundaciones están en p3. Los árboles van al revés: los castores los CORTAN (p1).",
+          "paragraph": 3
+        },
+        {
+          "prompt": "Why does the author mention wildfires in paragraph 3?",
+          "options": [
+            "To show that the benefits of beaver ponds can extend to unexpected areas",
+            "To explain why beavers build dams in dry regions",
+            "To point out a danger that threatens beaver habitats",
+            "To suggest that wetlands are common in areas with frequent fires"
+          ],
+          "answer": 0,
+          "why": "'have even slowed the spread of wildfires'. 'even' (incluso) marca un beneficio sorprendente al final de una lista de beneficios.",
+          "paragraph": 3
+        },
+        {
+          "prompt": "The word \"eliminated\" in paragraph 4 is closest in meaning to",
+          "options": [
+            "removed",
+            "reduced",
+            "scattered",
+            "threatened"
+          ],
+          "answer": 0,
+          "why": "La caza los **eliminó** de gran parte de su territorio. 'reduced' es más débil; 'threatened' implica que todavía estaban ahí.",
+          "paragraph": 4
+        },
+        {
+          "prompt": "It can be inferred from paragraph 4 that the devices mentioned in the last sentence",
+          "options": [
+            "let beavers stay while keeping their ponds from flooding",
+            "prevent beavers from building dams near roads and farmland",
+            "encourage beavers to move to other areas",
+            "are designed to increase the depth of beaver ponds"
+          ],
+          "answer": 0,
+          "why": "'limit the height of beaver ponds without removing the animals' y 'preserve their benefits while reducing the damage'. La tercera contradice 'without removing'.",
+          "paragraph": 4
+        }
+      ]
+    },
+    {
+      "title": "Permafrost",
+      "paragraphs": [
+        "Across roughly a quarter of the land in the Northern Hemisphere, the ground a short distance below the surface never thaws. This permanently frozen layer, known as permafrost, is defined as soil or rock that remains at or below 0 degrees Celsius for at least two consecutive years. In parts of Siberia, it extends to depths of more than 1,000 meters, and some of it has been frozen since the last ice age.",
+        "Above the permafrost lies the active layer, which thaws each summer and refreezes each winter. Its thickness ranges from a few centimeters in the coldest regions to several meters farther south. Because water cannot drain downward through the frozen ground beneath it, the active layer often becomes saturated in summer, producing the boggy landscape typical of the Arctic tundra. Building on such ground poses serious challenges. A heated building can thaw the permafrost beneath it and cause the structure to sink unevenly. For this reason, many buildings in northern towns are raised on posts that allow cold air to circulate underneath them.",
+        "Permafrost has attracted growing scientific attention because of what it contains. As plants and animals died over thousands of years, their remains were frozen before they could fully decay. As a result, permafrost holds an enormous quantity of organic carbon, by some estimates nearly twice as much as is currently present in the atmosphere. As long as the ground stays frozen, this carbon remains locked away.",
+        "Rising temperatures in the Arctic, however, are deepening the active layer and causing permafrost to thaw in many areas. When it does, microbes become active and break down the ancient organic matter, releasing carbon dioxide and methane, both of which trap heat in the atmosphere. Scientists are concerned that this could create a feedback loop, in which warming causes thawing, which in turn causes further warming. How large this effect will be remains uncertain, and it is the subject of intensive research."
+      ],
+      "questions": [
+        {
+          "prompt": "What does the passage mainly discuss?",
+          "options": [
+            "What permafrost is and what may happen as it thaws",
+            "The challenges of constructing buildings on frozen ground",
+            "The large amount of carbon stored in Arctic soils",
+            "The difference between permafrost and the active layer"
+          ],
+          "answer": 0,
+          "why": "p1 definición, p2 capa activa, p3 qué contiene, p4 qué pasa si se derrite. Las incorrectas son ciertas pero parciales."
+        },
+        {
+          "prompt": "According to paragraph 1, which of the following is required for ground to be classified as permafrost?",
+          "options": [
+            "It must stay at or below freezing for two years in a row.",
+            "It must extend to a depth of at least 1,000 meters.",
+            "It must have been frozen since the last ice age.",
+            "It must lie directly beneath an active layer."
+          ],
+          "answer": 0,
+          "why": "La definición: 'remains at or below 0 degrees... for at least two consecutive years'. Las otras describen ALGUNOS casos o datos de otro párrafo, no la regla.",
+          "paragraph": 1
+        },
+        {
+          "prompt": "The word \"consecutive\" in paragraph 1 is closest in meaning to",
+          "options": [
+            "successive",
+            "full",
+            "separate",
+            "cold"
+          ],
+          "answer": 0,
+          "why": "'two consecutive years' = dos años **seguidos**. 'full' (completos) encaja en la oración, pero no dice que sean uno tras otro.",
+          "paragraph": 1
+        },
+        {
+          "prompt": "According to paragraph 2, why does the active layer often become very wet in summer?",
+          "options": [
+            "The frozen ground below it prevents water from draining away.",
+            "Melting permafrost beneath it adds water to it each summer.",
+            "It receives more rain than other parts of the Arctic.",
+            "It is thin enough to hold water near the surface."
+          ],
+          "answer": 0,
+          "why": "'Because water cannot drain downward through the frozen ground beneath it'. La segunda es tentadora, pero el permafrost NO se derrite cada verano: es la capa activa la que se descongela.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "The word \"saturated\" in paragraph 2 is closest in meaning to",
+          "options": [
+            "soaked",
+            "softened",
+            "thawed",
+            "unstable"
+          ],
+          "answer": 0,
+          "why": "El agua no puede bajar y el paisaje se vuelve pantanoso: **empapado**. 'thawed' es verdad de la capa activa en verano, pero no es lo que significa la palabra.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "According to paragraph 2, many buildings in northern towns are raised on posts",
+          "options": [
+            "to keep heat from the buildings from thawing the ground",
+            "to keep the buildings above the wet ground of the active layer",
+            "to protect the buildings from flooding in summer",
+            "to allow snow to pass beneath the buildings"
+          ],
+          "answer": 0,
+          "why": "Un edificio con calefacción derrite el suelo y se hunde; los postes dejan pasar aire frío. 'For this reason' conecta el problema con la solución. La segunda suena lógica, pero el texto no la da como razón.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "The word \"their\" in the phrase \"their remains\" in paragraph 3 refers to",
+          "options": [
+            "plants and animals",
+            "thousands of years",
+            "microbes",
+            "the permafrost"
+          ],
+          "answer": 0,
+          "why": "'As plants and animals died..., their remains were frozen'.",
+          "paragraph": 3
+        },
+        {
+          "prompt": "The phrase \"locked away\" in paragraph 3 is closest in meaning to",
+          "options": [
+            "held where it cannot escape",
+            "permanently destroyed",
+            "slowly decaying",
+            "hidden from scientists"
+          ],
+          "answer": 0,
+          "why": "Mientras el suelo esté congelado, el carbono queda **guardado**. 'slowly decaying' contradice p3: los restos se congelaron 'before they could fully decay'.",
+          "paragraph": 3
+        },
+        {
+          "prompt": "According to paragraph 4, what happens when permafrost thaws?",
+          "options": [
+            "Microbes break down old organic material and release gases.",
+            "The active layer becomes thinner and drier.",
+            "Carbon dioxide in the soil is converted into methane.",
+            "Frozen plants begin to grow again."
+          ],
+          "answer": 0,
+          "why": "'microbes become active and break down the ancient organic matter, releasing carbon dioxide and methane'. La capa activa se hace MÁS profunda ('deepening'). La tercera mezcla los dos gases en una relación que el texto no dice.",
+          "paragraph": 4
+        },
+        {
+          "prompt": "Which of the following best describes the \"feedback loop\" mentioned in paragraph 4?",
+          "options": [
+            "A process in which an effect strengthens its own cause",
+            "The yearly cycle of thawing and refreezing in the active layer",
+            "A method of measuring how much carbon thawing releases",
+            "A process in which thawing gradually slows warming"
+          ],
+          "answer": 0,
+          "why": "'warming causes thawing, which in turn causes further warming'. La segunda es un ciclo real del texto (p2), pero no es este. La cuarta invierte el efecto.",
+          "paragraph": 4
+        }
+      ]
+    },
+    {
+      "title": "Sequoyah's Syllabary",
+      "paragraphs": [
+        "Writing systems usually develop gradually over many centuries, the work of countless people whose names are unknown. A rare exception is the system created for the Cherokee language in the early nineteenth century by a man named Sequoyah. Sequoyah, who was born around 1770 in what is now Tennessee, could not read or write in any language. Yet he observed that English-speaking settlers communicated by making marks on paper, and he became convinced that the Cherokee could do the same.",
+        "Sequoyah's first attempt was to create a separate symbol for each word, but he abandoned the idea when he realized that the number of symbols required would be impossibly large. He then turned to a different approach. He noticed that Cherokee words were built from a limited number of repeated syllables, and he set out to identify all of them. After about twelve years of work, he had produced a syllabary of 86 characters, each representing one syllable. Some characters resembled letters of the English alphabet, which Sequoyah had seen in books, but their sounds bore no relation to those of English.",
+        "The syllabary's simplicity proved to be its greatest strength. Because each character always stood for the same sound, a person who already spoke Cherokee could learn to read and write in a matter of weeks. Within a few years of its introduction in 1821, a large proportion of the Cherokee people had become literate, a rate that some historians believe exceeded that of the white settlers around them at the time.",
+        "The syllabary was soon put to practical use. In 1828 the Cherokee Nation began publishing a bilingual newspaper, the Cherokee Phoenix, printed in both English and Cherokee, and the system was used to record laws, letters, and religious texts. Although the forced removal of many Cherokee to the west in the late 1830s caused great hardship, the syllabary survived. It remains in use today in Cherokee schools and publications, and it is even available on computers and mobile phones."
+      ],
+      "questions": [
+        {
+          "prompt": "What does the passage mainly discuss?",
+          "options": [
+            "The creation of the Cherokee syllabary and the reasons for its success",
+            "The reasons most writing systems develop slowly over many centuries",
+            "Sequoyah's observations of the way English speakers communicated",
+            "The uses of Cherokee writing in newspapers, laws, and religious texts"
+          ],
+          "answer": 0,
+          "why": "El texto cuenta cómo se creó el silabario, por qué funcionó y cómo se usó. Las incorrectas son detalles de p1 o p4."
+        },
+        {
+          "prompt": "The word \"countless\" in paragraph 1 is closest in meaning to",
+          "options": [
+            "innumerable",
+            "anonymous",
+            "various",
+            "earlier"
+          ],
+          "answer": 0,
+          "why": "'countless people' = **innumerables**. 'anonymous' es la trampa: la misma oración dice que sus nombres son desconocidos, pero esa es otra idea.",
+          "paragraph": 1
+        },
+        {
+          "prompt": "According to paragraph 1, what makes the Cherokee writing system unusual?",
+          "options": [
+            "It can be credited to one identifiable person.",
+            "It was developed in less time than any other writing system.",
+            "It was adapted directly from the English alphabet.",
+            "It was created by someone who could already write in English."
+          ],
+          "answer": 0,
+          "why": "Es 'a rare exception' a los sistemas creados por muchas personas anónimas. La segunda exagera: el texto no compara con TODOS los sistemas. Sequoyah no sabía escribir en ningún idioma.",
+          "paragraph": 1
+        },
+        {
+          "prompt": "According to paragraph 2, why did Sequoyah abandon his first approach?",
+          "options": [
+            "It would have required an unmanageable number of symbols.",
+            "Cherokee words contained too few different syllables.",
+            "The symbols looked too much like English letters.",
+            "Other Cherokee found the symbols too difficult to learn."
+          ],
+          "answer": 0,
+          "why": "'the number of symbols required would be impossibly large'. La segunda usa una idea del segundo intento (pocas sílabas), que fue una VENTAJA.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "The word \"abandoned\" in paragraph 2 is closest in meaning to",
+          "options": [
+            "gave up",
+            "postponed",
+            "simplified",
+            "reconsidered"
+          ],
+          "answer": 0,
+          "why": "'abandoned the idea' y 'then turned to a different approach' = la **dejó**. 'postponed' implicaría volver a ella; 'simplified' implicaría conservarla con cambios.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "What does the author say about the characters that resembled English letters?",
+          "options": [
+            "Their sounds were unrelated to the sounds of the English letters.",
+            "They were the first characters that Sequoyah created.",
+            "They represented the same sounds that they have in English.",
+            "They were later replaced by new symbols."
+          ],
+          "answer": 0,
+          "why": "'their sounds bore no relation to those of English'. La tercera dice exactamente lo contrario. 'bore no relation' = no tenían relación.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "According to paragraph 3, why could Cherokee speakers learn the syllabary quickly?",
+          "options": [
+            "Each character always represented the same sound.",
+            "The syllabary had fewer characters than the English alphabet.",
+            "Many of the characters looked like familiar English letters.",
+            "The syllabary was taught in Cherokee schools from the start."
+          ],
+          "answer": 0,
+          "why": "'Because each character always stood for the same sound'. Tenía 86 caracteres, MÁS que el alfabeto inglés. Las escuelas aparecen en p4, hoy en día.",
+          "paragraph": 3
+        },
+        {
+          "prompt": "The word \"its\" in the phrase \"its greatest strength\" in paragraph 3 refers to",
+          "options": [
+            "the syllabary",
+            "simplicity",
+            "each character",
+            "the Cherokee language"
+          ],
+          "answer": 0,
+          "why": "'The syllabary's simplicity proved to be its greatest strength' = la mayor fortaleza del silabario.",
+          "paragraph": 3
+        },
+        {
+          "prompt": "It can be inferred from paragraph 3 that",
+          "options": [
+            "literacy spread unusually quickly among Cherokee speakers",
+            "most Cherokee learned to read English before Cherokee",
+            "many white settlers learned the syllabary from the Cherokee",
+            "Sequoyah personally taught most Cherokee to read"
+          ],
+          "answer": 0,
+          "why": "'in a matter of weeks' y 'Within a few years... a large proportion... had become literate'. La tercera mezcla a los colonos, que solo aparecen como comparación.",
+          "paragraph": 3
+        },
+        {
+          "prompt": "Paragraph 4 mentions all of the following uses of the syllabary EXCEPT",
+          "options": [
+            "teaching English to Cherokee children",
+            "printing a newspaper in two languages",
+            "recording the laws of the Cherokee Nation",
+            "writing letters and religious texts"
+          ],
+          "answer": 0,
+          "why": "El periódico, las leyes y las cartas están en p4. El periódico era bilingüe (inglés y cherokee), y esa es la trampa: eso no es enseñar inglés.",
+          "paragraph": 4
+        }
+      ]
+    },
+    {
+      "title": "Selling Winter",
+      "paragraphs": [
+        "Before mechanical refrigeration became widespread, ice was a valuable commodity, and in the nineteenth century New England shipped it around the world. The trade was largely the creation of Frederic Tudor, a Boston merchant who in 1806 sent a cargo of ice cut from a Massachusetts pond to the Caribbean island of Martinique. Many people ridiculed the venture, and it lost money: much of the ice melted, and the island's residents had little idea what to do with what remained.",
+        "Tudor persisted, and over the following decades he solved the problems that had defeated him. He discovered that sawdust, a waste product of lumber mills, was an inexpensive and effective insulator, and he built ice houses in tropical ports so that ice could be stored after it arrived. He also had to create demand. Tudor's agents gave away free samples, showed bartenders how to serve cold drinks, and persuaded hospitals that ice could help treat patients suffering from fever.",
+        "Harvesting methods improved as well. In the 1820s, Tudor's supplier Nathaniel Wyeth introduced a horse-drawn tool that cut the frozen surface of a pond into a grid of uniform blocks. Because the blocks were identical in size, they could be packed tightly together, which reduced melting and made the ice easier to handle. By the 1850s, ice from New England was being shipped as far as India, a voyage of four months, and a substantial amount survived the journey.",
+        "The natural ice industry reached its peak in the late nineteenth century, but its decline had already begun. Mechanical ice-making machines, which could produce ice anywhere and at any time of year, were becoming increasingly reliable. In addition, as cities grew, many of the lakes and rivers from which ice was cut became polluted, raising concerns about the purity of natural ice. By the 1920s, electric refrigerators were entering American homes, and the trade that Tudor had built had virtually disappeared."
+      ],
+      "questions": [
+        {
+          "prompt": "What does the passage mainly discuss?",
+          "options": [
+            "The rise and fall of the trade in natural ice",
+            "Frederic Tudor's methods of creating demand for ice",
+            "Improvements in the harvesting and shipping of ice",
+            "The causes of the decline of the natural ice industry"
+          ],
+          "answer": 0,
+          "why": "p1 el comienzo, p2-p3 cómo creció, p4 cómo desapareció. Las incorrectas son ciertas pero parciales."
+        },
+        {
+          "prompt": "The word \"commodity\" in paragraph 1 is closest in meaning to",
+          "options": [
+            "product",
+            "luxury",
+            "resource",
+            "necessity"
+          ],
+          "answer": 0,
+          "why": "El hielo se enviaba y se vendía: era un **producto**. 'luxury' y 'resource' encajan con 'valuable', pero el contexto es comercial.",
+          "paragraph": 1
+        },
+        {
+          "prompt": "According to paragraph 1, why did Tudor's first shipment lose money?",
+          "options": [
+            "Much of the ice melted, and buyers did not know how to use it.",
+            "The ice was kept in ice houses that were poorly insulated.",
+            "Residents of Martinique preferred to buy ice made on the island.",
+            "The voyage took longer than Tudor had expected."
+          ],
+          "answer": 0,
+          "why": "'much of the ice melted, and the island's residents had little idea what to do with what remained'. Las casas de hielo las construyó DESPUÉS (p2), y por eso no pueden explicar la primera pérdida.",
+          "paragraph": 1
+        },
+        {
+          "prompt": "The word \"ridiculed\" in paragraph 1 is closest in meaning to",
+          "options": [
+            "mocked",
+            "questioned",
+            "opposed",
+            "ignored"
+          ],
+          "answer": 0,
+          "why": "'ridiculed' = se **burlaron**. 'questioned' es la trampa fuerte: quien se burla también duda, pero burlarse es más que dudar.",
+          "paragraph": 1
+        },
+        {
+          "prompt": "The word \"persisted\" in paragraph 2 is closest in meaning to",
+          "options": [
+            "kept trying",
+            "prospered",
+            "adapted",
+            "hesitated"
+          ],
+          "answer": 0,
+          "why": "Después del fracaso, Tudor **siguió intentando**. 'prospered' y 'adapted' describen lo que pasó después, pero no lo que significa la palabra.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "Why does the author mention sawdust in paragraph 2?",
+          "options": [
+            "To identify an inexpensive material that slowed melting",
+            "To give an example of a product that Tudor sold along with ice",
+            "To explain how Tudor kept the cost of his ice houses low",
+            "To show how Tudor helped lumber mills reduce their waste"
+          ],
+          "answer": 0,
+          "why": "'an inexpensive and effective insulator'. insulator = aislante. La tercera mezcla el aserrín con las casas de hielo, que son otra idea de la misma oración.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "According to paragraph 2, Tudor did all of the following to create demand for ice EXCEPT",
+          "options": [
+            "lower the price of ice in tropical ports",
+            "give away free samples to new customers",
+            "show bartenders how to serve cold drinks",
+            "persuade hospitals that ice could treat fever"
+          ],
+          "answer": 0,
+          "why": "Muestras gratis, bartenders y hospitales están en p2. Bajar el precio nunca se menciona, aunque suene lógico.",
+          "paragraph": 2
+        },
+        {
+          "prompt": "According to paragraph 3, why was it an advantage that the blocks were uniform?",
+          "options": [
+            "They could be packed closely together, which reduced melting.",
+            "They could be cut more quickly than irregular blocks.",
+            "They were large enough to survive a four-month voyage.",
+            "They were easier to store in ice houses in tropical ports."
+          ],
+          "answer": 0,
+          "why": "'Because the blocks were identical in size, they could be packed tightly together, which reduced melting'. La segunda es razonable, pero el texto no habla de velocidad.",
+          "paragraph": 3
+        },
+        {
+          "prompt": "The phrase \"from which\" in paragraph 4 refers to",
+          "options": [
+            "lakes and rivers",
+            "cities",
+            "ice-making machines",
+            "homes"
+          ],
+          "answer": 0,
+          "why": "'many of the lakes and rivers from which ice was cut' = de donde se cortaba el hielo.",
+          "paragraph": 4
+        },
+        {
+          "prompt": "According to paragraph 4, which of the following contributed to the decline of the natural ice industry?",
+          "options": [
+            "Concern about whether natural ice was clean",
+            "A shortage of suitable ponds near cities",
+            "The rising cost of shipping ice overseas",
+            "The unreliability of early ice-making machines"
+          ],
+          "answer": 0,
+          "why": "'raising concerns about the purity of natural ice'. La última invierte el dato: las máquinas se volvieron cada vez MÁS confiables.",
+          "paragraph": 4
+        }
+      ]
+    }
+  ]
+}

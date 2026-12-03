@@ -17,7 +17,8 @@ Práctica del TOEFL ITP por sección (Listening, Structure, Written Expression, 
 
 | Archivo | Contenido |
 |---|---|
-| `index.html` | La aplicación y las primeras 54 preguntas |
+| `index.html` | La aplicación (práctica) |
+| `bank-core.js` | Las primeras 54 preguntas y 2 textos |
 | `bank-listening.js` | Listening Part A, B y C |
 | `bank-structure.js` | Structure |
 | `bank-written.js` | Written Expression |
@@ -33,3 +34,16 @@ Práctica del TOEFL ITP por sección (Listening, Structure, Written Expression, 
 | `teach-listening.js` | Pista y explicación paso a paso del profesor (Listening) |
 | `audio/` | Clips de voz del Listening y `manifest.js` |
 | `tools/gen-audio.mjs` | Genera los clips: `TTS_MODULES=<carpeta con kokoro-js> node tools/gen-audio.mjs` (macOS). Correrlo cada vez que cambie un texto del Listening |
+
+## Contenido en JSON y pruebas
+
+`content/` tiene todo el contenido (drill y exámenes) en JSON con un formato uniforme, pensado para la próxima versión de la app. Por ahora los archivos `.js` siguen siendo la fuente: después de cambiar una pregunta, corre `npm run export` para regenerar el JSON.
+
+`npm test` valida el contenido con el esquema de `content/schema.ts`. Revisa que:
+
+- cada pregunta tenga 4 opciones y una sola correcta;
+- cada pregunta de Reading apunte a un texto y párrafo que existen;
+- los exámenes tengan el formato real del TOEFL ITP;
+- cada línea del Listening tenga su audio;
+- el JSON esté al día con los `.js`.
+

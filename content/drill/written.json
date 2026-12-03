@@ -1,0 +1,2320 @@
+[
+  {
+    "id": "W1",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Concordancia",
+    "sentence": "The {A:children} {B:was} playing {C:in} the park {D:yesterday} afternoon.",
+    "answer": 1,
+    "fix": "were",
+    "notes": [
+      "Correcto: plural irregular de child.",
+      "",
+      "Correcto: 'in the park'.",
+      "Correcto."
+    ],
+    "why": "**children** es plural, así que el verbo debe ser **were**.",
+    "trap": "Plurales irregulares: children, people, men, women, feet, teeth. Verbo en plural.",
+    "hint": "Encuentra el sujeto y su verbo. ¿'children' es singular o plural? Revisa si el verbo concuerda."
+  },
+  {
+    "id": "W2",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "for vs since",
+    "sentence": "She {A:has lived} in Mexico City {B:since} {C:five} {D:years}.",
+    "answer": 1,
+    "fix": "for",
+    "notes": [
+      "Correcto: presente perfecto para algo que continúa.",
+      "",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "Con una **duración** (five years) se usa **for**. 'since' va con un punto de inicio (since 2019).",
+    "trap": "for + duración; since + momento.",
+    "hint": "Mira la expresión de tiempo: 'five years' es una **duración**, no un punto de inicio. ¿Qué palabra va con duraciones?"
+  },
+  {
+    "id": "W3",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Superlativo",
+    "sentence": "Elephants {A:are} {B:the most large} land animals {C:on} {D:Earth}.",
+    "answer": 1,
+    "fix": "the largest",
+    "notes": [
+      "Correcto: sujeto plural.",
+      "",
+      "Correcto: 'on Earth'.",
+      "Correcto."
+    ],
+    "why": "large es corto: el superlativo es **the largest**.",
+    "trap": "1 sílaba (o 2 terminadas en -y): -est. 2+ sílabas: most.",
+    "hint": "Revisa el superlativo: ¿'large' es un adjetivo corto o largo? Los cortos no usan 'most'."
+  },
+  {
+    "id": "W4",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "Concordancia",
+    "sentence": "Each of the students {A:have} {B:a} different {C:schedule} {D:this} semester.",
+    "answer": 0,
+    "fix": "has",
+    "notes": [
+      "",
+      "Correcto: 'a different'.",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "El sujeto real es **Each** (singular), no 'students'. Each of + plural lleva verbo singular: **has**.",
+    "trap": "Each, every, one of, either, neither = singular.",
+    "hint": "El sujeto real es **Each**, no 'students'. ¿Each es singular o plural?"
+  },
+  {
+    "id": "W5",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "Forma de palabra",
+    "sentence": "The scientist {A:made} {B:an} important {C:discover} {D:in} 1928.",
+    "answer": 2,
+    "fix": "discovery",
+    "notes": [
+      "Correcto: 'make a discovery'.",
+      "Correcto: 'an' antes de vocal (important).",
+      "",
+      "Correcto: 'in' + año."
+    ],
+    "why": "Después de 'an important' (artículo + adjetivo) necesitas un **sustantivo**: discovery. 'discover' es verbo.",
+    "trap": "Mira lo que va antes: artículo o adjetivo pide sustantivo.",
+    "hint": "Después de 'an important' tiene que venir un **sustantivo**. Revisa si la palabra subrayada es sustantivo o verbo."
+  },
+  {
+    "id": "W6",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "Paralelismo",
+    "sentence": "Bees {A:collect} nectar, {B:make} honey, and {C:pollinating} flowers {D:at the same time}.",
+    "answer": 2,
+    "fix": "pollinate",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "",
+      "Correcto."
+    ],
+    "why": "Paralelismo: collect, make, **pollinate**. Los tres verbos van en la misma forma.",
+    "trap": "En una lista, si dos elementos son iguales y uno es distinto, ese es el error.",
+    "hint": "Es una lista de tres acciones de las abejas. Las tres deben tener la **misma forma**. Compara collect, make y la tercera."
+  },
+  {
+    "id": "W7",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "Conectores dobles",
+    "sentence": "{A:Although} the weather was cold, {B:but} we {C:went} {D:swimming}.",
+    "answer": 1,
+    "fix": "(eliminar 'but')",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto: pasado simple.",
+      "Correcto: 'go swimming'."
+    ],
+    "why": "'Although' ya conecta las dos cláusulas. En inglés no se usa **although... but** juntos (en español coloquial sí: 'aunque... pero').",
+    "trap": "Interferencia del español: although/because + but/so en la misma oración es error.",
+    "hint": "Cuenta los conectores. En inglés no se usan **dos** conectores de contraste para la misma idea."
+  },
+  {
+    "id": "W8",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "One of the + plural",
+    "sentence": "Tokyo is one of the {A:biggest} {B:city} {C:in} the {D:world}.",
+    "answer": 1,
+    "fix": "cities",
+    "notes": [
+      "Correcto: superlativo.",
+      "",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "**one of the** + superlativo + **sustantivo plural**: one of the biggest cities.",
+    "trap": "one of the... siempre termina en plural.",
+    "hint": "'one of the...' siempre va seguido de un sustantivo en **plural**."
+  },
+  {
+    "id": "W9",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Verbo base",
+    "sentence": "My brother {A:doesn't} {B:likes} {C:to} eat {D:vegetables}.",
+    "answer": 1,
+    "fix": "like",
+    "notes": [
+      "Correcto: tercera persona.",
+      "",
+      "Correcto: 'like to eat'.",
+      "Correcto."
+    ],
+    "why": "Después de un auxiliar (doesn't) el verbo va en **forma base**: doesn't like.",
+    "trap": "does / doesn't / did / didn't + verbo sin -s ni -ed.",
+    "hint": "Busca un auxiliar negativo (doesn't). ¿Cómo debe ir el verbo después de doesn't?"
+  },
+  {
+    "id": "W10",
+    "section": "written",
+    "level": "hard",
+    "part": "Written Expression",
+    "topic": "Sujeto oculto",
+    "sentence": "The information {A:in} these books {B:are} {C:very} {D:useful}.",
+    "answer": 1,
+    "fix": "is",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto.",
+      "Correcto: adjetivo después de 'be'."
+    ],
+    "why": "El sujeto es **information** (incontable, singular). 'these books' está dentro de una frase preposicional y no cuenta.",
+    "trap": "Tacha las frases preposicionales (in these books) para encontrar el sujeto real.",
+    "hint": "Tapa 'in these books'. El sujeto real es 'The information'. ¿Es contable o incontable?"
+  },
+  {
+    "id": "W11",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "Gerundio",
+    "sentence": "He {A:enjoys} {B:to read} novels {C:during} his {D:free} time.",
+    "answer": 1,
+    "fix": "reading",
+    "notes": [
+      "Correcto: tercera persona.",
+      "",
+      "Correcto: during + sustantivo.",
+      "Correcto."
+    ],
+    "why": "**enjoy** va seguido de -ing: enjoys reading.",
+    "trap": "enjoy, finish, avoid, mind, suggest, keep + -ing.",
+    "hint": "Revisa qué va después de **enjoy**: ¿to + verbo o -ing?"
+  },
+  {
+    "id": "W12",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Verbo irregular",
+    "sentence": "The museum {A:was} {B:builded} {C:in} the {D:early} 1900s.",
+    "answer": 1,
+    "fix": "built",
+    "notes": [
+      "Correcto: pasiva en pasado.",
+      "",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "build es irregular: build, **built**, built.",
+    "trap": "Repasa la lista de verbos irregulares: aparecen en casi todos los exámenes.",
+    "hint": "Hay un participio subrayado. ¿El verbo 'build' es regular o irregular?"
+  },
+  {
+    "id": "W13",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "There is / are",
+    "sentence": "{A:There} {B:is} many {C:reasons} to learn English {D:today}.",
+    "answer": 1,
+    "fix": "are",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto: plural.",
+      "Correcto."
+    ],
+    "why": "'many reasons' es plural: **There are**.",
+    "trap": "Con there, el verbo concuerda con el sustantivo que sigue.",
+    "hint": "Con 'There', el verbo concuerda con lo que viene **después**: 'many reasons'."
+  },
+  {
+    "id": "W14",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Pasado simple",
+    "sentence": "Yesterday I {A:go} {B:to} the {C:library} {D:with} my friends.",
+    "answer": 0,
+    "fix": "went",
+    "notes": [
+      "",
+      "Correcto.",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "'Yesterday' pide pasado: go → **went**.",
+    "trap": "Busca palabras de tiempo: yesterday, last, ago = pasado.",
+    "hint": "Mira la primera palabra: 'Yesterday'. Revisa el tiempo del verbo."
+  },
+  {
+    "id": "W15",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "The number of",
+    "sentence": "The {A:number} of tourists {B:have} increased {C:greatly} {D:in recent} years.",
+    "answer": 1,
+    "fix": "has",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto: adverbio.",
+      "Correcto."
+    ],
+    "why": "El sujeto es **The number** (singular): has increased.",
+    "trap": "The number of + plural = singular. A number of + plural = plural.",
+    "hint": "El sujeto es 'The number', no 'tourists'. ¿The number es singular o plural?"
+  },
+  {
+    "id": "W16",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "Thousands of",
+    "sentence": "Coral reefs {A:are} home {B:to} {C:thousand} of {D:species}.",
+    "answer": 2,
+    "fix": "thousands",
+    "notes": [
+      "Correcto.",
+      "Correcto: 'home to'.",
+      "",
+      "Correcto: species es igual en singular y plural."
+    ],
+    "why": "Sin número antes, se dice **thousands of** (plural). 'two thousand' sí va en singular.",
+    "trap": "hundreds of, thousands of, millions of (sin número antes).",
+    "hint": "Sin un número antes (two, three), ¿se dice 'thousand of' o con otra forma?"
+  },
+  {
+    "id": "W17",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Comparativo doble",
+    "sentence": "She is {A:more} {B:taller} {C:than} her {D:older} brother.",
+    "answer": 0,
+    "fix": "(eliminar 'more')",
+    "notes": [
+      "",
+      "Correcto por sí solo.",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "'taller' ya es comparativo. **more taller** repite el comparativo.",
+    "trap": "Nunca more + -er ni most + -est.",
+    "hint": "Revisa el comparativo. ¿Se puede usar 'more' y '-er' al mismo tiempo?"
+  },
+  {
+    "id": "W18",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Plural irregular",
+    "sentence": "The {A:childrens} {B:played} {C:happily} {D:in the} garden.",
+    "answer": 0,
+    "fix": "children",
+    "notes": [
+      "",
+      "Correcto.",
+      "Correcto: adverbio.",
+      "Correcto."
+    ],
+    "why": "children ya es plural. **childrens** no existe.",
+    "trap": "children, people, men, women: nunca llevan -s.",
+    "hint": "Revisa los plurales. Algunos plurales son irregulares y **no llevan -s**."
+  },
+  {
+    "id": "W19",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "Concordancia",
+    "sentence": "Mercury is {A:the} planet {B:closest} {C:to} the Sun, and it {D:have} no moons.",
+    "answer": 3,
+    "fix": "has",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "Correcto.",
+      ""
+    ],
+    "why": "'it' es tercera persona singular: it **has**.",
+    "trap": "En oraciones largas, revisa cada verbo con su propio sujeto.",
+    "hint": "La segunda parte tiene su propio sujeto: 'it'. Revisa el verbo que le sigue."
+  },
+  {
+    "id": "W20",
+    "section": "written",
+    "level": "hard",
+    "part": "Written Expression",
+    "topic": "Forma de palabra",
+    "sentence": "The {A:economic} of the region {B:depends} {C:largely} {D:on} tourism.",
+    "answer": 0,
+    "fix": "economy",
+    "notes": [
+      "",
+      "Correcto: singular.",
+      "Correcto: adverbio.",
+      "Correcto: 'depend on'."
+    ],
+    "why": "Después de 'The' y como sujeto se necesita un **sustantivo**: economy. 'economic' es adjetivo.",
+    "trap": "economy (sust.), economic (adj.), economist (persona), economically (adv.).",
+    "hint": "Después de 'The' y antes de 'of' necesitas un **sustantivo**. ¿La palabra subrayada es sustantivo o adjetivo?"
+  },
+  {
+    "id": "W21",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "Adverbio",
+    "sentence": "He drove {A:very} {B:careful} {C:because} the road {D:was} icy.",
+    "answer": 1,
+    "fix": "carefully",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "Describe **cómo** manejó (verbo): adverbio carefully.",
+    "trap": "Verbo + adverbio (-ly). Be / seem / look + adjetivo.",
+    "hint": "Una palabra describe **cómo manejaba** (un verbo). ¿Es adjetivo o adverbio?"
+  },
+  {
+    "id": "W22",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "Incontables",
+    "sentence": "{A:Most} of the {B:water} on Earth {C:are} {D:salty}.",
+    "answer": 2,
+    "fix": "is",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "",
+      "Correcto: adjetivo."
+    ],
+    "why": "water es incontable: Most of the water **is**.",
+    "trap": "Most / some / all of + incontable = singular; + plural = plural.",
+    "hint": "El sujeto es 'Most of the water'. Con 'most of', el verbo concuerda con lo que sigue: water. ¿Contable o incontable?"
+  },
+  {
+    "id": "W23",
+    "section": "written",
+    "level": "hard",
+    "part": "Written Expression",
+    "topic": "Which con comas",
+    "sentence": "The Nile, {A:that} {B:flows} through eleven countries, {C:is} one of the {D:longest} rivers in the world.",
+    "answer": 0,
+    "fix": "which",
+    "notes": [
+      "",
+      "Correcto: concuerda con the Nile.",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "Entre comas (cláusula no restrictiva) se usa **which**, no that.",
+    "trap": "Coma + that = error.",
+    "hint": "Hay comas alrededor de la información sobre el Nilo. Con comas, ¿se puede usar 'that'?"
+  },
+  {
+    "id": "W24",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "Look forward to",
+    "sentence": "I am {A:looking} {B:forward} to {C:see} you {D:next} week.",
+    "answer": 2,
+    "fix": "seeing",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "",
+      "Correcto."
+    ],
+    "why": "En 'look forward to', 'to' es preposición: va seguido de **-ing**.",
+    "trap": "look forward to, be used to, object to + -ing.",
+    "hint": "'look forward to' es una expresión especial: aquí 'to' es preposición. ¿Qué forma del verbo va después de una preposición?"
+  },
+  {
+    "id": "W25",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Plural",
+    "sentence": "She {A:has} {B:two} {C:brother} and {D:one} sister.",
+    "answer": 2,
+    "fix": "brothers",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "",
+      "Correcto."
+    ],
+    "why": "Después de 'two' el sustantivo va en plural: brothers.",
+    "trap": "Número mayor a uno = plural.",
+    "hint": "Revisa el número: 'two' necesita un sustantivo en **plural**."
+  },
+  {
+    "id": "W26",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "Despite",
+    "sentence": "{A:Despite of} the cold, the children {B:played} {C:outside} {D:all} day.",
+    "answer": 0,
+    "fix": "Despite",
+    "notes": [
+      "",
+      "Correcto.",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "Se dice **despite** o **in spite of**, nunca 'despite of'.",
+    "trap": "Error clásico del examen.",
+    "hint": "Revisa 'Despite'. ¿Lleva preposición después o va directo con el sustantivo?"
+  },
+  {
+    "id": "W27",
+    "section": "written",
+    "level": "hard",
+    "part": "Written Expression",
+    "topic": "Subjuntivo",
+    "sentence": "The professor {A:suggested} that each student {B:reads} two articles {C:before} the {D:next} class.",
+    "answer": 1,
+    "fix": "read",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "Después de suggest / recommend / insist **that**, el verbo va en forma base (subjuntivo): each student **read**.",
+    "trap": "suggest, recommend, insist, require that + verbo base (sin -s).",
+    "hint": "'suggested that...' pide una forma especial del verbo (subjuntivo): verbo base **sin -s**."
+  },
+  {
+    "id": "W28",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "Adjetivo vs adverbio",
+    "sentence": "Penguins {A:live} {B:mostly} in the Southern Hemisphere, {C:where} the water is {D:coldly}.",
+    "answer": 3,
+    "fix": "cold",
+    "notes": [
+      "Correcto.",
+      "Correcto: adverbio.",
+      "Correcto: lugar.",
+      ""
+    ],
+    "why": "Después de 'is' (verbo be) va un **adjetivo**: cold.",
+    "trap": "be, seem, become, look, feel + adjetivo.",
+    "hint": "Revisa el final: 'the water is ___'. Después del verbo 'be' se describe el sujeto con un **adjetivo**, no con un adverbio."
+  },
+  {
+    "id": "W29",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Verbo base",
+    "sentence": "We {A:didn't} {B:went} to school {C:on} {D:Monday}.",
+    "answer": 1,
+    "fix": "go",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto: 'on' + día.",
+      "Correcto."
+    ],
+    "why": "Después de didn't, el verbo va en forma base: didn't **go**.",
+    "trap": "did ya marca el pasado; el verbo principal no cambia.",
+    "hint": "Busca el auxiliar negativo 'didn't'. ¿Cómo va el verbo después?"
+  },
+  {
+    "id": "W30",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "A vs an",
+    "sentence": "{A:A} honest person {B:always} {C:tells} the {D:truth}.",
+    "answer": 0,
+    "fix": "An",
+    "notes": [
+      "",
+      "Correcto.",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "'honest' empieza con sonido vocal (la h no suena): **an** honest.",
+    "trap": "Importa el sonido, no la letra: an hour, a university.",
+    "hint": "Revisa el artículo. 'honest' se pronuncia sin h. ¿Su primer sonido es vocal o consonante?"
+  },
+  {
+    "id": "W31",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "Paralelismo",
+    "sentence": "Plants {A:need} sunlight, water, and {B:to have} {C:nutrients} {D:from} the soil.",
+    "answer": 1,
+    "fix": "(eliminar 'to have')",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "Lista de sustantivos: sunlight, water, and **nutrients**. 'to have' rompe el paralelismo.",
+    "trap": "En listas, todos los elementos con la misma forma.",
+    "hint": "Es una lista de lo que necesitan las plantas: sunlight, water, and... Todo debe ser **sustantivo**."
+  },
+  {
+    "id": "W32",
+    "section": "written",
+    "level": "hard",
+    "part": "Written Expression",
+    "topic": "Concordancia",
+    "sentence": "{A:Being} {B:a} small country, Belgium {C:have} {D:three} official languages.",
+    "answer": 2,
+    "fix": "has",
+    "notes": [
+      "Correcto: frase participial.",
+      "Correcto.",
+      "",
+      "Correcto."
+    ],
+    "why": "Belgium es singular: **has**.",
+    "trap": "Una frase larga al inicio puede distraerte del sujeto real.",
+    "hint": "El sujeto es 'Belgium' (un país, singular). Revisa el verbo principal."
+  },
+  {
+    "id": "W33",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "Concordancia en relativas",
+    "sentence": "The {A:students} {B:who} {C:studies} hard {D:usually} pass.",
+    "answer": 2,
+    "fix": "study",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "",
+      "Correcto."
+    ],
+    "why": "'who' se refiere a 'students' (plural): who **study**.",
+    "trap": "El verbo de la relativa concuerda con el sustantivo al que se refiere 'who'.",
+    "hint": "En la cláusula 'who ___ hard', el verbo concuerda con 'students'. ¿Plural o singular?"
+  },
+  {
+    "id": "W34",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "Pronombre extra",
+    "sentence": "This is the {A:most} {B:interesting} book {C:that} I {D:have ever read it}.",
+    "answer": 3,
+    "fix": "have ever read",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "Correcto.",
+      ""
+    ],
+    "why": "'that' ya funciona como objeto de 'read'. El 'it' lo repite.",
+    "trap": "En cláusulas relativas no se repite el objeto con it / them.",
+    "hint": "'that' ya representa al libro. Revisa si hay una palabra que **repite** el objeto al final."
+  },
+  {
+    "id": "W35",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "For vs since",
+    "sentence": "Sharks {A:have} {B:lived} in the oceans {C:since} {D:more than} 400 million years.",
+    "answer": 2,
+    "fix": "for",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "",
+      "Correcto."
+    ],
+    "why": "Duración: **for** more than 400 million years.",
+    "trap": "for + periodo; since + punto de inicio.",
+    "hint": "'more than 400 million years' es una **duración**. ¿since o for?"
+  },
+  {
+    "id": "W36",
+    "section": "written",
+    "level": "hard",
+    "part": "Written Expression",
+    "topic": "Amount vs number",
+    "sentence": "The {A:amount} of {B:people} who {C:use} smartphones {D:has grown}.",
+    "answer": 0,
+    "fix": "number",
+    "notes": [
+      "",
+      "Correcto.",
+      "Correcto.",
+      "Correcto: 'The number' es singular."
+    ],
+    "why": "people es contable: **number**. 'amount' es para incontables.",
+    "trap": "number / many / fewer + contables; amount / much / less + incontables.",
+    "hint": "'people' se puede contar. ¿'amount' es para contables o incontables?"
+  },
+  {
+    "id": "W37",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Concordancia",
+    "sentence": "Every {A:student} {B:must} {C:brings} {D:a} pencil.",
+    "answer": 2,
+    "fix": "bring",
+    "notes": [
+      "Correcto: every + singular.",
+      "Correcto.",
+      "",
+      "Correcto."
+    ],
+    "why": "Después de un modal (must) el verbo va en forma base: must **bring**.",
+    "trap": "can, must, should, will, may + verbo base.",
+    "hint": "Hay un modal (must). ¿Cómo va el verbo después de un modal?"
+  },
+  {
+    "id": "W38",
+    "section": "written",
+    "level": "hard",
+    "part": "Written Expression",
+    "topic": "Tiempos",
+    "sentence": "Hardly {A:had} the movie {B:started} {C:when} the lights {D:goes} out.",
+    "answer": 3,
+    "fix": "went",
+    "notes": [
+      "Correcto: inversión.",
+      "Correcto.",
+      "Correcto: 'Hardly ... when'.",
+      ""
+    ],
+    "why": "Toda la oración está en pasado: the lights **went** out.",
+    "trap": "Revisa que los tiempos verbales sean coherentes en toda la oración.",
+    "hint": "La historia está en pasado (had started). Revisa si todos los verbos están en pasado."
+  },
+  {
+    "id": "W39",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "Was / were",
+    "sentence": "The {A:famous} painter {B:Frida Kahlo} {C:were} born in {D:Coyoacán}.",
+    "answer": 2,
+    "fix": "was",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "",
+      "Correcto."
+    ],
+    "why": "Un solo sujeto (Frida Kahlo): **was**.",
+    "trap": "I / he / she / it + was; you / we / they + were.",
+    "hint": "El sujeto es una sola persona (Frida Kahlo). Revisa el verbo 'be'."
+  },
+  {
+    "id": "W40",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "Let + base",
+    "sentence": "My parents {A:let} me {B:to go} to the concert {C:last} {D:night}.",
+    "answer": 1,
+    "fix": "go",
+    "notes": [
+      "Correcto: let es igual en pasado.",
+      "",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "**let + persona + verbo base**, sin 'to'.",
+    "trap": "let, make, have + verbo base.",
+    "hint": "Estructura: **let + persona + verbo**. ¿Lleva 'to'?"
+  },
+  {
+    "id": "W41",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Much vs many",
+    "sentence": "{A:How} {B:many} money {C:do} you {D:need}?",
+    "answer": 1,
+    "fix": "much",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "money es incontable: How **much**.",
+    "trap": "money es incontable aunque se pueda contar en pesos.",
+    "hint": "'money' es incontable. ¿how many o how much?"
+  },
+  {
+    "id": "W42",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "Adverbio",
+    "sentence": "The {A:heart} {B:pumps} blood {C:through} the body {D:continuous}.",
+    "answer": 3,
+    "fix": "continuously",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "Correcto.",
+      ""
+    ],
+    "why": "Describe cómo bombea (verbo): adverbio **continuously**.",
+    "trap": "Si la palabra describe la acción, va con -ly.",
+    "hint": "Al final, una palabra describe **cómo bombea** el corazón. ¿Adjetivo o adverbio?"
+  },
+  {
+    "id": "W43",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "Infinitivo",
+    "sentence": "{A:Although} he was tired, {B:he} {C:continued} {D:to working}.",
+    "answer": 3,
+    "fix": "to work",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "Correcto.",
+      ""
+    ],
+    "why": "continue + **to work** o continue + **working**, pero nunca 'to working'.",
+    "trap": "'to' + -ing solo después de preposiciones fijas (look forward to).",
+    "hint": "Revisa 'continued to ___'. Después de 'to' (infinitivo) va el verbo base."
+  },
+  {
+    "id": "W44",
+    "section": "written",
+    "level": "hard",
+    "part": "Written Expression",
+    "topic": "Inversión",
+    "sentence": "Rarely {A:we see} {B:such} {C:beautiful} weather {D:in} November.",
+    "answer": 0,
+    "fix": "do we see",
+    "notes": [
+      "",
+      "Correcto.",
+      "Correcto.",
+      "Correcto: in + mes."
+    ],
+    "why": "Rarely al inicio exige inversión: Rarely **do we see**.",
+    "trap": "Si ves Rarely / Never / Seldom al inicio, revisa el orden del verbo.",
+    "hint": "La oración empieza con 'Rarely' (negativa). ¿Qué pasa con el orden sujeto-verbo?"
+  },
+  {
+    "id": "W45",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "Incontables",
+    "sentence": "The {A:informations} on the website {B:was} {C:not} {D:accurate}.",
+    "answer": 0,
+    "fix": "information",
+    "notes": [
+      "",
+      "Correcto: singular.",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "information es incontable: **nunca** lleva -s.",
+    "trap": "information, advice, furniture, equipment, research: sin -s.",
+    "hint": "Busca un sustantivo **incontable** con -s."
+  },
+  {
+    "id": "W46",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Preposiciones de tiempo",
+    "sentence": "She {A:was} {B:born} {C:on} 1998 {D:in} Puebla.",
+    "answer": 2,
+    "fix": "in",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "",
+      "Correcto: in + ciudad."
+    ],
+    "why": "Con años se usa **in**: in 1998.",
+    "trap": "in + año / mes; on + día / fecha; at + hora.",
+    "hint": "'1998' es un año. Recuerda: on + día, in + mes/año."
+  },
+  {
+    "id": "W47",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "Its vs it's",
+    "sentence": "The bird {A:returned} to {B:it's} nest {C:as soon as} the storm {D:ended}.",
+    "answer": 1,
+    "fix": "its",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "Posesivo: **its**. 'it's' = it is.",
+    "trap": "its (de él / de ella, cosa) vs it's (it is).",
+    "hint": "Revisa los posesivos. ¿it's es posesivo o significa 'it is'?"
+  },
+  {
+    "id": "W48",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Concordancia",
+    "sentence": "Spiders are not {A:insects} {B:because} they {C:has} eight legs {D:instead of} six.",
+    "answer": 2,
+    "fix": "have",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "",
+      "Correcto."
+    ],
+    "why": "they = plural: they **have**.",
+    "trap": "has solo con he / she / it.",
+    "hint": "Después de 'because' el sujeto es 'they' (plural). Revisa su verbo."
+  },
+  {
+    "id": "W49",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "Preposición + -ing",
+    "sentence": "Whales {A:communicate} {B:with} each other {C:by} {D:make} sounds.",
+    "answer": 3,
+    "fix": "making",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "Correcto.",
+      ""
+    ],
+    "why": "Después de una **preposición** (by) el verbo va en -ing: by making.",
+    "trap": "by, without, before, after, of + -ing.",
+    "hint": "Después de una **preposición** (by), ¿qué forma tiene el verbo?"
+  },
+  {
+    "id": "W50",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "Primer condicional",
+    "sentence": "If I {A:will have} time {B:tomorrow}, I {C:will} {D:call} you.",
+    "answer": 0,
+    "fix": "have",
+    "notes": [
+      "",
+      "Correcto.",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "En la parte del **if** se usa presente, no will: If I **have** time.",
+    "trap": "If + presente, will + verbo. Nunca will en ambas partes.",
+    "hint": "Primer condicional: revisa la parte con **if**. ¿Se usa 'will' después de if?"
+  },
+  {
+    "id": "W51",
+    "section": "written",
+    "level": "hard",
+    "part": "Written Expression",
+    "topic": "Each of",
+    "sentence": "{A:Each} of the {B:three} candidates {C:were} asked {D:the same} question.",
+    "answer": 2,
+    "fix": "was",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "",
+      "Correcto."
+    ],
+    "why": "El sujeto es **Each** (singular): was asked.",
+    "trap": "Each of the + plural: el verbo va en singular.",
+    "hint": "El sujeto es 'Each', no 'candidates'. ¿Singular o plural?"
+  },
+  {
+    "id": "W52",
+    "section": "written",
+    "level": "normal",
+    "part": "Written Expression",
+    "topic": "-ed vs -ing",
+    "sentence": "He is {A:interesting} {B:in} learning {C:how to} play {D:the} guitar.",
+    "answer": 0,
+    "fix": "interested",
+    "notes": [
+      "",
+      "Correcto: interested in.",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "Para cómo se **siente** una persona: -ed (interested). -ing describe lo que causa el sentimiento (an interesting book).",
+    "trap": "bored / boring, tired / tiring, interested / interesting.",
+    "hint": "¿La persona siente interés o causa interés? Revisa la terminación -ed / -ing."
+  },
+  {
+    "id": "W53",
+    "section": "written",
+    "level": "hard",
+    "part": "Written Expression",
+    "topic": "Sujeto oculto",
+    "sentence": "The {A:population} of the {B:largest} cities {C:are} growing {D:rapidly}.",
+    "answer": 2,
+    "fix": "is",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "",
+      "Correcto."
+    ],
+    "why": "El sujeto es **The population** (singular), no 'cities'.",
+    "trap": "Tacha 'of the largest cities' y lee: The population are growing (mal).",
+    "hint": "Tapa 'of the largest cities'. El sujeto real es 'The population'. ¿Singular o plural?"
+  },
+  {
+    "id": "W54",
+    "section": "written",
+    "level": "hard",
+    "part": "Written Expression",
+    "topic": "Neither ... nor",
+    "sentence": "Neither the manager {A:nor} the employees {B:was} {C:aware} of the {D:problem}.",
+    "answer": 1,
+    "fix": "were",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "Con neither...nor el verbo concuerda con el sujeto más cercano: **the employees were**.",
+    "trap": "Regla de proximidad.",
+    "hint": "Con neither ... nor, el verbo concuerda con el sustantivo **más cercano**: 'the employees'."
+  },
+  {
+    "id": "W55",
+    "section": "written",
+    "level": "hard",
+    "part": "Written Expression",
+    "topic": "Sujeto duplicado",
+    "sentence": "Mount Kilimanjaro, {A:the} highest mountain in Africa, {B:it} {C:is} located in {D:Tanzania}.",
+    "answer": 1,
+    "fix": "(eliminar 'it')",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "El sujeto ya es Mount Kilimanjaro. **it** lo repite.",
+    "trap": "Después de una aposición entre comas, no repitas el sujeto con un pronombre.",
+    "hint": "Encuentra el sujeto: 'Mount Kilimanjaro'. ¿Hay otra palabra que lo **repite**?"
+  },
+  {
+    "id": "W56",
+    "section": "written",
+    "level": "hard",
+    "part": "Written Expression",
+    "topic": "Forma de palabra",
+    "sentence": "The {A:discover} of gold in California in 1848 {B:led} to a {C:rapid} {D:increase} in population.",
+    "answer": 0,
+    "fix": "discovery",
+    "notes": [
+      "",
+      "Correcto: pasado de lead.",
+      "Correcto: adjetivo.",
+      "Correcto: sustantivo."
+    ],
+    "why": "Después de 'The' se necesita un sustantivo: **discovery**.",
+    "trap": "The + ___ + of = sustantivo.",
+    "hint": "Después de 'The' y antes de 'of' necesitas un **sustantivo**. Revisa la forma de la palabra."
+  },
+  {
+    "id": "W57",
+    "section": "written",
+    "level": "hard",
+    "part": "Written Expression",
+    "topic": "Although vs despite",
+    "sentence": "{A:Although} its small size, the hummingbird {B:can} {C:fly} {D:long} distances.",
+    "answer": 0,
+    "fix": "Despite",
+    "notes": [
+      "",
+      "Correcto.",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "'its small size' es un sustantivo, no una cláusula: **Despite** its small size.",
+    "trap": "Although + cláusula; Despite + sustantivo.",
+    "hint": "Después del conector viene solo un sustantivo (its small size), sin verbo. ¿Although acepta eso?"
+  },
+  {
+    "id": "W58",
+    "section": "written",
+    "level": "hard",
+    "part": "Written Expression",
+    "topic": "Forma de palabra",
+    "sentence": "The {A:alike} between the two languages {B:makes} them {C:easy} to {D:learn}.",
+    "answer": 0,
+    "fix": "similarity",
+    "notes": [
+      "",
+      "Correcto: singular.",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "Como sujeto después de 'The' se necesita un sustantivo: **similarity**. 'alike' es adjetivo o adverbio.",
+    "trap": "alike / like / likeness / similarity: revisa la función en la oración.",
+    "hint": "Después de 'The' necesitas un **sustantivo**. ¿La palabra subrayada es sustantivo?"
+  },
+  {
+    "id": "W59",
+    "section": "written",
+    "level": "hard",
+    "part": "Written Expression",
+    "topic": "Subjuntivo negativo",
+    "sentence": "It is recommended that the patient {A:does not} {B:eat} anything {C:before} the {D:surgery}.",
+    "answer": 0,
+    "fix": "not",
+    "notes": [
+      "",
+      "Correcto: forma base.",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "Subjuntivo negativo: **not + verbo base**, sin do / does.",
+    "trap": "recommend that someone not eat (sin does).",
+    "hint": "'It is recommended that...' usa subjuntivo. En negativo es solo 'not' + verbo base, **sin auxiliar**."
+  },
+  {
+    "id": "W60",
+    "section": "written",
+    "level": "hard",
+    "part": "Written Expression",
+    "topic": "Scarcely ... when",
+    "sentence": "Scarcely {A:had} the meeting {B:begun} {C:than} the fire alarm {D:rang}.",
+    "answer": 2,
+    "fix": "when",
+    "notes": [
+      "Correcto: inversión.",
+      "Correcto.",
+      "",
+      "Correcto."
+    ],
+    "why": "Scarcely va con **when**. 'than' solo va con No sooner.",
+    "trap": "Scarcely / Hardly ... when; No sooner ... than.",
+    "hint": "'Scarcely had...' tiene una pareja fija. ¿Es 'than' o es otra?"
+  },
+  {
+    "id": "W61",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Presente simple -s",
+    "sentence": "My brother {A:play} soccer {B:every} Saturday {C:with} his {D:friends}.",
+    "answer": 0,
+    "fix": "plays",
+    "notes": [
+      "",
+      "Correcto: every + singular.",
+      "Correcto.",
+      "Correcto: plural."
+    ],
+    "why": "'My brother' = he: el verbo lleva **-s**: plays.",
+    "trap": "he/she/it en presente = verbo + s.",
+    "hint": "El sujeto es 'My brother' (= he). Revisa la -s del verbo en presente."
+  },
+  {
+    "id": "W62",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "For / since",
+    "sentence": "{A:My} parents {B:have lived} in this {C:house} {D:for} 1998.",
+    "answer": 3,
+    "fix": "since",
+    "notes": [
+      "Correcto.",
+      "Correcto: present perfect.",
+      "Correcto.",
+      ""
+    ],
+    "why": "1998 es un **punto de inicio**: since 1998.",
+    "trap": "since + momento (1998), for + duración (ten years).",
+    "hint": "'1998' es un **punto de inicio**, no una duración. ¿for o since?"
+  },
+  {
+    "id": "W63",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Incontables",
+    "sentence": "There {A:is} {B:a lot of} {C:informations} on {D:the} internet.",
+    "answer": 2,
+    "fix": "information",
+    "notes": [
+      "Correcto: incontable = is.",
+      "Correcto.",
+      "",
+      "Correcto."
+    ],
+    "why": "'information' es **incontable**: nunca lleva -s.",
+    "trap": "information, advice, furniture, homework: sin -s.",
+    "hint": "Busca un sustantivo **incontable** con -s."
+  },
+  {
+    "id": "W64",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Plurales irregulares",
+    "sentence": "The {A:childs} {B:are} playing {C:in} the {D:garden}.",
+    "answer": 0,
+    "fix": "children",
+    "notes": [
+      "",
+      "Correcto: plural.",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "El plural de child es irregular: **children**.",
+    "trap": "child/children, man/men, woman/women.",
+    "hint": "Revisa los plurales irregulares: child, man, woman..."
+  },
+  {
+    "id": "W65",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Doesn't + base",
+    "sentence": "He {A:doesn't} {B:likes} {C:spicy} food {D:at all}.",
+    "answer": 1,
+    "fix": "like",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto: adjetivo.",
+      "Correcto."
+    ],
+    "why": "Después de **doesn't** el verbo va en forma base: doesn't like.",
+    "trap": "La -s ya está en does; el verbo no la repite.",
+    "hint": "Busca 'doesn't'. ¿Cómo va el verbo después?"
+  },
+  {
+    "id": "W66",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Pasado simple",
+    "sentence": "Last summer we {A:visit} {B:our} grandparents {C:in} {D:the} country.",
+    "answer": 0,
+    "fix": "visited",
+    "notes": [
+      "",
+      "Correcto.",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "'Last summer' pide pasado: **visited**.",
+    "trap": "last, ago, yesterday = pasado.",
+    "hint": "'Last summer' = pasado. Revisa el tiempo del verbo."
+  },
+  {
+    "id": "W67",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Superlativo",
+    "sentence": "Mount Everest is {A:the} {B:most high} mountain {C:in} {D:the} world.",
+    "answer": 1,
+    "fix": "highest",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "'high' es corto: superlativo **the highest**.",
+    "trap": "Corto = -est. Largo = the most.",
+    "hint": "Revisa el superlativo. 'high' es corto: ¿lleva 'most'?"
+  },
+  {
+    "id": "W68",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Comparativo",
+    "sentence": "This exam was {A:more easy} {B:than} {C:the} last {D:one}.",
+    "answer": 0,
+    "fix": "easier",
+    "notes": [
+      "",
+      "Correcto.",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "Adjetivos que terminan en -y cambian a **-ier**: easy → easier.",
+    "trap": "easy/easier, happy/happier, busy/busier.",
+    "hint": "Revisa el comparativo. 'easy' termina en -y: ¿se dice 'more easy'?"
+  },
+  {
+    "id": "W69",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Good / well",
+    "sentence": "She {A:speaks} English {B:very} {C:good} {D:now}.",
+    "answer": 2,
+    "fix": "well",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "",
+      "Correcto."
+    ],
+    "why": "Describe **cómo** habla (verbo): adverbio **well**.",
+    "trap": "good = adjetivo, well = adverbio.",
+    "hint": "Una palabra describe **cómo habla** (verbo). ¿good o well?"
+  },
+  {
+    "id": "W70",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Modales",
+    "sentence": "{A:Can} you {B:to help} me {C:with} {D:this}?",
+    "answer": 1,
+    "fix": "help",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "Después de un **modal** (can) no va 'to': can you help.",
+    "trap": "modal + verbo base.",
+    "hint": "Hay un modal (Can). ¿Lleva 'to' el verbo después?"
+  },
+  {
+    "id": "W71",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Artículos a / an",
+    "sentence": "{A:An} university {B:is} a place {C:where} students {D:learn}.",
+    "answer": 0,
+    "fix": "A",
+    "notes": [
+      "",
+      "Correcto.",
+      "Correcto: lugar.",
+      "Correcto."
+    ],
+    "why": "'university' suena /yu/, sonido consonante: **a university**.",
+    "trap": "Cuenta el sonido, no la letra: a university, an hour.",
+    "hint": "Revisa el artículo. 'university' se pronuncia 'yu-niversity'. ¿Sonido vocal o consonante?"
+  },
+  {
+    "id": "W72",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Relativos",
+    "sentence": "The {A:book} {B:who} I {C:read} was {D:interesting}.",
+    "answer": 1,
+    "fix": "that / which",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "'book' es una cosa: **that** o **which**, no who.",
+    "trap": "who solo para personas.",
+    "hint": "Revisa el relativo. 'book' es una cosa, no una persona."
+  },
+  {
+    "id": "W73",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "-ed / -ing",
+    "sentence": "He {A:is} {B:interesting} {C:in} {D:science}.",
+    "answer": 1,
+    "fix": "interested",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto: interested in.",
+      "Correcto."
+    ],
+    "why": "Lo que **siente** una persona = **-ed**: interested.",
+    "trap": "-ed = cómo me siento; -ing = cómo es algo.",
+    "hint": "¿Él siente interés o causa interés? -ed / -ing."
+  },
+  {
+    "id": "W74",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Paralelismo de tiempos",
+    "sentence": "We {A:went} to the beach {B:on} Sunday {C:and} we {D:swim}.",
+    "answer": 3,
+    "fix": "swam",
+    "notes": [
+      "Correcto.",
+      "Correcto: on + día.",
+      "Correcto.",
+      ""
+    ],
+    "why": "La historia está en pasado (went): **swam**.",
+    "trap": "Ideas unidas con 'and' mantienen el mismo tiempo.",
+    "hint": "La historia está en pasado (went). Revisa si todos los verbos siguen en pasado."
+  },
+  {
+    "id": "W75",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Much / many",
+    "sentence": "There {A:isn't} {B:many} {C:milk} in the {D:fridge}.",
+    "answer": 1,
+    "fix": "much",
+    "notes": [
+      "Correcto: incontable.",
+      "",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "'milk' es incontable: **much**.",
+    "trap": "much + incontable, many + plural.",
+    "hint": "'milk' es incontable. ¿much o many?"
+  },
+  {
+    "id": "W76",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Comparativo",
+    "sentence": "My sister {A:is} {B:more tall} {C:than} {D:her} friends.",
+    "answer": 1,
+    "fix": "taller",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "'tall' es corto: **taller**.",
+    "trap": "No mezcles more con -er.",
+    "hint": "Revisa el comparativo. 'tall' es corto."
+  },
+  {
+    "id": "W77",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Was / were",
+    "sentence": "The students {A:was} {B:very} tired {C:after} the {D:long} exam.",
+    "answer": 0,
+    "fix": "were",
+    "notes": [
+      "",
+      "Correcto.",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "'The students' es plural: **were**.",
+    "trap": "was = singular, were = plural.",
+    "hint": "El sujeto 'The students' es plural. Revisa el verbo be."
+  },
+  {
+    "id": "W78",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Gerundio",
+    "sentence": "I {A:enjoy} {B:to read} books {C:before} I {D:sleep}.",
+    "answer": 1,
+    "fix": "reading",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "**enjoy + -ing**: enjoy reading.",
+    "trap": "enjoy, finish, avoid + -ing.",
+    "hint": "¿Qué va después de **enjoy**?"
+  },
+  {
+    "id": "W79",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Preposiciones de tiempo",
+    "sentence": "She {A:arrived} {B:at} the airport {C:in} {D:Monday}.",
+    "answer": 2,
+    "fix": "on",
+    "notes": [
+      "Correcto.",
+      "Correcto: arrive at + lugar.",
+      "",
+      "Correcto."
+    ],
+    "why": "Con **días** se usa **on**: on Monday.",
+    "trap": "on + día, in + mes, at + hora.",
+    "hint": "'Monday' es un día. Recuerda: on + día."
+  },
+  {
+    "id": "W80",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Every + singular",
+    "sentence": "{A:Every} {B:students} in the class {C:has} a {D:computer}.",
+    "answer": 1,
+    "fix": "student",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto: singular.",
+      "Correcto."
+    ],
+    "why": "**every** va con sustantivo **singular**: every student.",
+    "trap": "every / each + singular.",
+    "hint": "'Every' va con sustantivo **singular**."
+  },
+  {
+    "id": "W81",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Presente simple -s",
+    "sentence": "Water {A:boil} {B:at} 100 degrees {C:Celsius} {D:at sea level}.",
+    "answer": 0,
+    "fix": "boils",
+    "notes": [
+      "",
+      "Correcto.",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "'Water' = it: **boils**. Es un hecho general.",
+    "trap": "Incontable = singular = verbo con -s.",
+    "hint": "'Water' = it. Revisa la -s del verbo."
+  },
+  {
+    "id": "W82",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Pasado vs present perfect",
+    "sentence": "{A:Yesterday} I {B:have seen} a {C:very} good {D:movie}.",
+    "answer": 1,
+    "fix": "saw",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "'Yesterday' es un tiempo terminado: pasado simple **saw**.",
+    "trap": "Tiempo terminado = pasado simple, no have + participio.",
+    "hint": "'Yesterday' = tiempo terminado. ¿Se usa have + participio?"
+  },
+  {
+    "id": "W83",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Modales",
+    "sentence": "Penguins {A:can't} {B:flying}, {C:but} they swim {D:very well}.",
+    "answer": 1,
+    "fix": "fly",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto: contraste.",
+      "Correcto: adverbio."
+    ],
+    "why": "Después de **can't** va forma base: can't fly.",
+    "trap": "modal + verbo base.",
+    "hint": "Hay un modal (can't). ¿Cómo va el verbo después?"
+  },
+  {
+    "id": "W84",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Presente simple -s",
+    "sentence": "My mother {A:is} {B:a} nurse {C:and} she {D:work} at night.",
+    "answer": 3,
+    "fix": "works",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "Correcto.",
+      ""
+    ],
+    "why": "'she' necesita **-s**: works.",
+    "trap": "Revisa el verbo después de he/she/it.",
+    "hint": "'she' necesita algo en el verbo en presente."
+  },
+  {
+    "id": "W85",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "So ... that",
+    "sentence": "The weather {A:was} {B:so} cold {C:than} we {D:stayed} home.",
+    "answer": 2,
+    "fix": "that",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "",
+      "Correcto."
+    ],
+    "why": "**so + adjetivo + that**: so cold that.",
+    "trap": "than solo va con comparativos.",
+    "hint": "Busca 'so' + adjetivo. ¿Con qué palabra hace pareja?"
+  },
+  {
+    "id": "W86",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Didn't + base",
+    "sentence": "I {A:didn't} {B:went} to {C:school} {D:yesterday}.",
+    "answer": 1,
+    "fix": "go",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "Después de **didn't** va forma base: didn't go.",
+    "trap": "El pasado ya está en did.",
+    "hint": "Busca 'didn't'. ¿Cómo va el verbo después?"
+  },
+  {
+    "id": "W87",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "This / these",
+    "sentence": "{A:This} shoes {B:are} too {C:small} {D:for} me.",
+    "answer": 0,
+    "fix": "These",
+    "notes": [
+      "",
+      "Correcto: plural.",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "'shoes' es plural: **these**.",
+    "trap": "this/that + singular, these/those + plural.",
+    "hint": "'shoes' es plural. Revisa el demostrativo."
+  },
+  {
+    "id": "W88",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Artículos a / an",
+    "sentence": "He {A:is} {B:a} very {C:kind} and {D:a} honest man.",
+    "answer": 3,
+    "fix": "an",
+    "notes": [
+      "Correcto.",
+      "Correcto: very empieza con consonante.",
+      "Correcto.",
+      ""
+    ],
+    "why": "'honest' empieza con sonido vocal (la h no suena): **an honest**.",
+    "trap": "an hour, an honest; a house, a happy.",
+    "hint": "Revisa los artículos. 'honest' empieza con h muda."
+  },
+  {
+    "id": "W89",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Presente simple -s",
+    "sentence": "The {A:sun} {B:rise} {C:early} {D:in} summer.",
+    "answer": 1,
+    "fix": "rises",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "'The sun' = it: **rises**.",
+    "trap": "Sujeto singular = verbo + s.",
+    "hint": "'The sun' = it. Revisa la -s del verbo."
+  },
+  {
+    "id": "W90",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Sujeto compuesto",
+    "sentence": "Tom and Ana {A:is} {B:my} best {C:friends} {D:at} school.",
+    "answer": 0,
+    "fix": "are",
+    "notes": [
+      "",
+      "Correcto.",
+      "Correcto: plural.",
+      "Correcto."
+    ],
+    "why": "Dos personas unidas con **and** = plural: **are**.",
+    "trap": "A and B = plural.",
+    "hint": "Dos personas unidas con 'and' = plural. Revisa el verbo be."
+  },
+  {
+    "id": "W91",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Pasado continuo",
+    "sentence": "We {A:were} {B:watching} TV {C:when} the lights {D:go} out.",
+    "answer": 3,
+    "fix": "went",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "Correcto.",
+      ""
+    ],
+    "why": "La acción que interrumpe va en pasado simple: **went** out.",
+    "trap": "was/were + -ing ... when + pasado simple.",
+    "hint": "'were watching' = acción en progreso. La que la interrumpe va en pasado simple. Revisa el último verbo."
+  },
+  {
+    "id": "W92",
+    "section": "written",
+    "level": "easy",
+    "part": "Written Expression",
+    "topic": "Incontables",
+    "sentence": "She {A:bought} some new {B:furnitures} {C:for} her {D:house}.",
+    "answer": 1,
+    "fix": "furniture",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "'furniture' es **incontable**: sin -s.",
+    "trap": "furniture, luggage, equipment: siempre singular.",
+    "hint": "Busca un sustantivo **incontable** con -s."
+  },
+  {
+    "id": "XW1",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Forma de palabra",
+    "sentence": "The {A:discovery} of penicillin was one of the {B:most} {C:importance} medical advances {D:of} the twentieth century.",
+    "answer": 2,
+    "fix": "important",
+    "notes": [
+      "Correcto: sustantivo sujeto.",
+      "Correcto: superlativo.",
+      "",
+      "Correcto."
+    ],
+    "why": "Antes del sustantivo 'advances' va un adjetivo: most **important**. 'importance' es sustantivo.",
+    "trap": "most + adjetivo + sustantivo. Revisa terminaciones: -ance/-ence son sustantivos.",
+    "hint": "Antes de 'medical advances' necesitas un adjetivo. Revisa la terminación de cada palabra."
+  },
+  {
+    "id": "XW2",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Plural",
+    "sentence": "Hawaii is made up of {A:eight} main {B:island} and {C:more than} one hundred {D:smaller} ones.",
+    "answer": 1,
+    "fix": "islands",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto.",
+      "Correcto: comparativo."
+    ],
+    "why": "'eight' exige plural: eight main **islands**.",
+    "trap": "Número mayor que uno + sustantivo singular = error típico.",
+    "hint": "Después de un número mayor que uno, ¿singular o plural?"
+  },
+  {
+    "id": "XW3",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Relativo para cosas",
+    "sentence": "A thermostat is {A:a device} {B:who} {C:automatically} controls the temperature of a room {D:or} building.",
+    "answer": 1,
+    "fix": "that / which",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto: adverbio antes del verbo.",
+      "Correcto."
+    ],
+    "why": "Un aparato es una cosa: **that/which**, no who.",
+    "trap": "who = personas. which/that = cosas y animales.",
+    "hint": "¿Un termostato es persona o cosa?"
+  },
+  {
+    "id": "XW4",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Orden de palabras",
+    "sentence": "Penguins have {A:feathers waterproof} that {B:keep} them {C:dry} {D:even in} icy water.",
+    "answer": 0,
+    "fix": "waterproof feathers",
+    "notes": [
+      "",
+      "Correcto: concuerda con feathers.",
+      "Correcto: adjetivo después de keep.",
+      "Correcto."
+    ],
+    "why": "En inglés el adjetivo va antes del sustantivo: **waterproof feathers**.",
+    "trap": "Adjetivo después del sustantivo = error de orden (muy común en el ITP).",
+    "hint": "Lee cada parte subrayada: ¿alguna tiene el adjetivo en el lugar del español?"
+  },
+  {
+    "id": "XW5",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Paralelismo",
+    "sentence": "Earthworms improve soil by {A:breaking down} dead plants, {B:mixing} the layers, and {C:creation} tunnels for air {D:and} water.",
+    "answer": 2,
+    "fix": "creating",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "",
+      "Correcto."
+    ],
+    "why": "Lista paralela: breaking, mixing, **creating**. 'creation' es sustantivo.",
+    "trap": "En listas, todas las partes con la misma forma (-ing, -ing, -ing).",
+    "hint": "Hay una lista de tres acciones. ¿Todas tienen la misma forma?"
+  },
+  {
+    "id": "XW6",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Preposición",
+    "sentence": "The human skeleton {A:consists in} more than two hundred bones {B:that} {C:support} the body and {D:protect} its organs.",
+    "answer": 0,
+    "fix": "consists of",
+    "notes": [
+      "",
+      "Correcto.",
+      "Correcto: plural (bones).",
+      "Correcto: paralelo a support."
+    ],
+    "why": "'Estar formado por' = **consist of**.",
+    "trap": "Verbos con preposición fija: consist of, depend on, result in.",
+    "hint": "Revisa la preposición que acompaña a 'consist'."
+  },
+  {
+    "id": "XW7",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Participio inicial",
+    "sentence": "{A:Building} in the twelfth century, the cathedral {B:still} attracts {C:thousands of} visitors {D:every} year.",
+    "answer": 0,
+    "fix": "Built",
+    "notes": [
+      "",
+      "Correcto.",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "La catedral **fue construida**: pasiva → **Built**.",
+    "trap": "Frase inicial: -ing = el sujeto hace la acción; -ed = la recibe.",
+    "hint": "¿La catedral construyó algo o fue construida?"
+  },
+  {
+    "id": "XW8",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Despite vs although",
+    "sentence": "Many people fear sharks, {A:despite} {B:attacks} on humans {C:are} {D:extremely} rare.",
+    "answer": 0,
+    "fix": "although",
+    "notes": [
+      "",
+      "Correcto.",
+      "Correcto: plural.",
+      "Correcto: adverbio + adjetivo."
+    ],
+    "why": "Después viene una oración (attacks are rare): **although**. 'despite' va con sustantivo.",
+    "trap": "despite + sustantivo / although + oración.",
+    "hint": "Mira lo que sigue a 'despite': ¿hay sujeto y verbo?"
+  },
+  {
+    "id": "XW9",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Preposición sobrante",
+    "sentence": "Some stars are so far away {A:that} their light takes {B:millions of} years {C:to reach} {D:to} Earth.",
+    "answer": 3,
+    "fix": "(quitar 'to')",
+    "notes": [
+      "Correcto: so...that.",
+      "Correcto.",
+      "Correcto.",
+      ""
+    ],
+    "why": "'reach' no lleva preposición: to reach **Earth**.",
+    "trap": "reach, enter, discuss, marry: verbos sin preposición.",
+    "hint": "Uno de los verbos ya no necesita preposición."
+  },
+  {
+    "id": "XW10",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Adverbio",
+    "sentence": "After gold {A:was discovered} in the {B:nearby} hills, the population of the city grew {C:rapid} {D:within} a few years.",
+    "answer": 2,
+    "fix": "rapidly",
+    "notes": [
+      "Correcto: pasiva.",
+      "Correcto.",
+      "",
+      "Correcto."
+    ],
+    "why": "Describe cómo creció (verbo): adverbio **rapidly**.",
+    "trap": "Verbo + adverbio (-ly). Sustantivo + adjetivo.",
+    "hint": "¿La palabra describe un verbo o un sustantivo?"
+  },
+  {
+    "id": "XW11",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Concordancia",
+    "sentence": "Sea otters are {A:among} the few mammals that {B:uses} tools, {C:such as} rocks, to open {D:shellfish}.",
+    "answer": 1,
+    "fix": "use",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "'that' se refiere a 'mammals' (plural): that **use**.",
+    "trap": "El verbo de una relativa concuerda con el sustantivo al que se refiere.",
+    "hint": "¿A qué palabra se refiere 'that'? Revisa si es singular o plural."
+  },
+  {
+    "id": "XW12",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Thousands of",
+    "sentence": "The Amazon River carries more water than {A:any} other river and {B:is} home to {C:thousand} of species {D:of} plants and animals.",
+    "answer": 2,
+    "fix": "thousands",
+    "notes": [
+      "Correcto: any other + singular.",
+      "Correcto.",
+      "",
+      "Correcto."
+    ],
+    "why": "'De miles de' = **thousands of** (plural). 'thousand' sin -s solo va con un número: two thousand.",
+    "trap": "thousands of / millions of + plural. two thousand / three million sin -s.",
+    "hint": "Revisa la cantidad: ¿se dice 'thousand of' o 'thousands of'?"
+  },
+  {
+    "id": "XW13",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Forma de palabra",
+    "sentence": "The {A:invent} of the printing press {B:made} books {C:far} more {D:widely} available.",
+    "answer": 0,
+    "fix": "invention",
+    "notes": [
+      "",
+      "Correcto.",
+      "Correcto: far + comparativo.",
+      "Correcto: adverbio."
+    ],
+    "why": "Después de 'The' y antes de 'of' va un sustantivo: **invention**.",
+    "trap": "The + ___ + of = sustantivo.",
+    "hint": "Entre 'The' y 'of' debe ir un tipo de palabra específico."
+  },
+  {
+    "id": "XW14",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Pronombre",
+    "sentence": "Each of the planets {A:in} our solar system {B:travels} around the Sun in {C:their} own {D:orbit}.",
+    "answer": 2,
+    "fix": "its",
+    "notes": [
+      "Correcto.",
+      "Correcto: each = singular.",
+      "",
+      "Correcto."
+    ],
+    "why": "'Each' es singular: **its** own orbit.",
+    "trap": "Each/every = singular: verbo con -s y pronombre its/his/her.",
+    "hint": "El sujeto real es 'Each'. ¿Singular o plural?"
+  },
+  {
+    "id": "XW15",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Superlativo",
+    "sentence": "No other {A:natural} substance {B:is} as hard as diamond, {C:which} makes it the {D:most hard} material for cutting tools.",
+    "answer": 3,
+    "fix": "hardest",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "Correcto.",
+      ""
+    ],
+    "why": "'hard' es un adjetivo corto: superlativo **the hardest**.",
+    "trap": "Adjetivo de una sílaba: -er/-est, nunca more/most.",
+    "hint": "Revisa cómo se forma el superlativo de un adjetivo corto."
+  },
+  {
+    "id": "XW16",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Gerundio tras preposición",
+    "sentence": "Scientists must {A:identify} the virus that causes a disease {B:before} {C:to develop} a vaccine {D:against} it.",
+    "answer": 2,
+    "fix": "developing",
+    "notes": [
+      "Correcto: modal + base.",
+      "Correcto.",
+      "",
+      "Correcto."
+    ],
+    "why": "'Before' es preposición: va con -ing → before **developing**.",
+    "trap": "Preposición + verbo = -ing (before, after, without, by).",
+    "hint": "'before' es preposición. ¿Qué forma del verbo va después?"
+  },
+  {
+    "id": "XW17",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Like / alike",
+    "sentence": "Crocodiles are cold-blooded, {A:which} means they {B:depend} on the sun {C:for} warmth, {D:alike} other reptiles.",
+    "answer": 3,
+    "fix": "like",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "Correcto.",
+      ""
+    ],
+    "why": "'Como otros reptiles' = **like** other reptiles. 'alike' va al final (they are alike).",
+    "trap": "like + sustantivo / alike al final o después de be.",
+    "hint": "Una palabra se parece a otra pero no se usa antes de un sustantivo."
+  },
+  {
+    "id": "XW18",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Number / amount",
+    "sentence": "The {A:amount} of people who {B:visit} national parks {C:has} grown {D:steadily}.",
+    "answer": 0,
+    "fix": "number",
+    "notes": [
+      "",
+      "Correcto.",
+      "Correcto: the number = singular.",
+      "Correcto: adverbio."
+    ],
+    "why": "'people' es contable: **number**. 'amount' es para incontables (water, money).",
+    "trap": "amount + incontable / number + contable plural.",
+    "hint": "'people' se puede contar. ¿amount o number?"
+  },
+  {
+    "id": "XW19",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Pasiva",
+    "sentence": "Coffee {A:is grow} in more than fifty countries, {B:most of} {C:which} are located {D:near} the equator.",
+    "answer": 0,
+    "fix": "is grown",
+    "notes": [
+      "",
+      "Correcto.",
+      "Correcto: most of which.",
+      "Correcto."
+    ],
+    "why": "Pasiva = be + participio: is **grown**.",
+    "trap": "be + verbo base = error. be + participio (pasiva) o be + -ing.",
+    "hint": "Después de 'is' el verbo no puede ir en forma base."
+  },
+  {
+    "id": "XW20",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Sujeto doble",
+    "sentence": "The Rocky Mountains {A:they} {B:stretch} more than 4,800 kilometers {C:from} Canada {D:to} New Mexico.",
+    "answer": 0,
+    "fix": "(quitar 'they')",
+    "notes": [
+      "",
+      "Correcto.",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "El sujeto ya es 'The Rocky Mountains'; **they** sobra.",
+    "trap": "Sujeto + pronombre (The mountains they...) = error.",
+    "hint": "¿Cuántas veces aparece el sujeto?"
+  },
+  {
+    "id": "XW21",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Forma de palabra",
+    "sentence": "The {A:growth} of cities in the nineteenth century {B:led to} serious problems {C:with} {D:sanitary}.",
+    "answer": 3,
+    "fix": "sanitation",
+    "notes": [
+      "Correcto: sustantivo.",
+      "Correcto.",
+      "Correcto.",
+      ""
+    ],
+    "why": "Después de la preposición 'with' va un sustantivo: **sanitation**.",
+    "trap": "Preposición + sustantivo. 'sanitary' es adjetivo.",
+    "hint": "Después de una preposición va un sustantivo. ¿Lo es la última palabra subrayada?"
+  },
+  {
+    "id": "XW22",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Adverbio",
+    "sentence": "Glass, {A:which} is made {B:mostly} from sand, {C:becomes} soft when it is heated {D:sufficient}.",
+    "answer": 3,
+    "fix": "sufficiently",
+    "notes": [
+      "Correcto.",
+      "Correcto: adverbio.",
+      "Correcto: concuerda con glass.",
+      ""
+    ],
+    "why": "Modifica 'heated' (verbo): adverbio **sufficiently**.",
+    "trap": "Adjetivo donde debería ir adverbio: la trampa más repetida.",
+    "hint": "¿Qué describe la última palabra: un sustantivo o una acción?"
+  },
+  {
+    "id": "XW23",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Concordancia",
+    "sentence": "{A:Every} spring, the river {B:floods} the valley and {C:leave} behind {D:a layer of} rich soil.",
+    "answer": 2,
+    "fix": "leaves",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "",
+      "Correcto."
+    ],
+    "why": "Mismo sujeto (the river) para los dos verbos: floods and **leaves**.",
+    "trap": "Dos verbos unidos con and comparten sujeto: ambos con -s.",
+    "hint": "Hay dos verbos para 'the river'. ¿Los dos concuerdan?"
+  },
+  {
+    "id": "XW24",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "For / since",
+    "sentence": "Scientists have {A:studied} the giant panda {B:since} more than fifty years, {C:but} much about its behavior {D:remains} unknown.",
+    "answer": 1,
+    "fix": "for",
+    "notes": [
+      "Correcto: present perfect.",
+      "",
+      "Correcto.",
+      "Correcto: much = singular."
+    ],
+    "why": "Duración (fifty years) = **for**. 'since' va con un momento (since 1970).",
+    "trap": "for + duración / since + punto en el tiempo.",
+    "hint": "'more than fifty years' es una duración, no una fecha."
+  },
+  {
+    "id": "XW25",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Whose",
+    "sentence": "The Great Wall of China, {A:which} construction {B:began} more than two thousand years ago, {C:stretches} across {D:northern} China.",
+    "answer": 0,
+    "fix": "whose",
+    "notes": [
+      "",
+      "Correcto.",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "La construcción **de la muralla**: posesión → **whose** construction.",
+    "trap": "Relativo + sustantivo = whose.",
+    "hint": "Después del relativo viene un sustantivo (construction) que pertenece a la muralla."
+  },
+  {
+    "id": "XW26",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Lie / lay",
+    "sentence": "Sea turtles return to the beach {A:where} they were born to {B:lie} {C:their} eggs in the {D:sand}.",
+    "answer": 1,
+    "fix": "lay",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "Poner huevos = **lay** eggs (lay tiene objeto). 'lie' = estar acostado.",
+    "trap": "lay + objeto / lie sin objeto.",
+    "hint": "Uno de los verbos se confunde con otro muy parecido."
+  },
+  {
+    "id": "XW27",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Forma de palabra",
+    "sentence": "Honeybees perform a dance to tell {A:other} bees the {B:direct} and distance {C:of} a {D:food source}.",
+    "answer": 1,
+    "fix": "direction",
+    "notes": [
+      "Correcto.",
+      "",
+      "Correcto.",
+      "Correcto."
+    ],
+    "why": "Paralelo con 'distance' (sustantivo): **direction**.",
+    "trap": "the + ___ + and + sustantivo: ambos sustantivos.",
+    "hint": "Se unen dos palabras con 'and'. ¿Son del mismo tipo?"
+  },
+  {
+    "id": "XW28",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Tiempo verbal",
+    "sentence": "The discovery of gold in California {A:brought} {B:tens of thousands of} people to the West {C:in search of} wealth, and the population of San Francisco {D:grows} rapidly in 1849.",
+    "answer": 3,
+    "fix": "grew",
+    "notes": [
+      "Correcto: pasado.",
+      "Correcto.",
+      "Correcto.",
+      ""
+    ],
+    "why": "'In 1849' es pasado: **grew**.",
+    "trap": "Fecha pasada + presente = error.",
+    "hint": "La oración tiene una fecha. ¿Todos los verbos están en el mismo tiempo?"
+  },
+  {
+    "id": "XW29",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Superlativo",
+    "sentence": "Rising nearly 8,850 meters {A:above} sea level, Mount Everest {B:is} the {C:world's} {D:higher} peak.",
+    "answer": 3,
+    "fix": "highest",
+    "notes": [
+      "Correcto.",
+      "Correcto.",
+      "Correcto: posesivo.",
+      ""
+    ],
+    "why": "'the world's ... peak' compara con todos: superlativo **highest**.",
+    "trap": "the + ___ + in/of el grupo = superlativo.",
+    "hint": "Se compara con todas las montañas del mundo."
+  },
+  {
+    "id": "XW30",
+    "section": "written",
+    "level": "exam",
+    "part": "Written Expression",
+    "topic": "Incontables",
+    "sentence": "Archaeologists have found {A:strong} {B:evidence} that early humans {C:used} fire, although {D:there are} little information about how they controlled it.",
+    "answer": 3,
+    "fix": "there is",
+    "notes": [
+      "Correcto.",
+      "Correcto: incontable.",
+      "Correcto.",
+      ""
+    ],
+    "why": "'information' es incontable: **there is** little information.",
+    "trap": "Incontables (evidence, information, research) = singular.",
+    "hint": "¿'information' se puede contar en inglés? Revisa el verbo."
+  }
+]

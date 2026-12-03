@@ -27,12 +27,10 @@ const add = (s, t) => {const v = VOICES[s] || VOICES.N; clips.set(ah(v + "|" + t
 // el narrador de exam.html dice "Question N. <pregunta>": se separa en dos clips
 const addN = t => {const m = t.match(/^(Question \d+\.) (.+)$/); if (m) {add("N", m[1]); add("N", m[2])} else add("N", t)};
 
-// drill (index.html): bancos externos + banco interno del script principal
+// drill (index.html): todos los bancos son archivos externos (bank-core.js incluido)
 const ih = html("index.html");
 srcs(ih).forEach(run);
-const body = ih.slice(ih.indexOf("<script>\n{") + 10);
-vm.runInContext(body.slice(0, body.indexOf("Q.push(...(window.BANK_Q||[]));")) + "Q.push(...(window.BANK_Q||[]));window.__Q=Q;", ctx);
-ctx.__Q.filter(q => q.lines).forEach(q => {q.lines.forEach(([s, t]) => add(s, t)); add("N", q.q)});
+ctx.BANK_Q.filter(q => q.lines).forEach(q => {q.lines.forEach(([s, t]) => add(s, t)); add("N", q.q)});
 
 // examen (exam.html)
 const eh = html("exam.html");
