@@ -2,3 +2,6 @@
 .omc/
 node_modules/
 _site/
+.agents/
+.claude/
+skills-lock.json
