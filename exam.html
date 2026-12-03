@@ -134,6 +134,7 @@ table.st th{color:var(--mut);font-weight:600;font-size:13px}
 </style>
 <body>
 <div class="wrap" id="app"></div>
+<script src="audio/manifest.js"></script>
 <script src="exam1-listening.js"></script>
 <script src="exam1-grammar.js"></script>
 <script src="exam1-reading.js"></script>
@@ -203,7 +204,23 @@ const MALE=/(alex|daniel|fred|aaron|arthur|david|guy|tom|oliver|rishi|george|rya
 const FEM=/(samantha|karen|moira|tessa|zira|aria|victoria|allison|ava|susan|serena|jenny|libby|kate|female)/i;
 const pickV=(re,skip)=>voices.find(v=>re.test(v.name)&&v!==skip&&/en[-_]US/i.test(v.lang))||voices.find(v=>re.test(v.name)&&v!==skip);
 let speakToken=0;
+const ah=s=>{let a=0x811c9dc5,b=0x9e3779b9;for(const c of s){const k=c.codePointAt(0);a=Math.imul(a^k,16777619);b=Math.imul(b^k,0x5bd1e995);b^=b>>>15}return (a>>>0).toString(16).padStart(8,"0")+(b>>>0).toString(16).padStart(8,"0")};
+// audio pregenerado con Kokoro (tools/gen-audio.mjs); null si falta algún clip
+function clipsFor(lines){const A=window.AUDIO;if(!A)return null;const out=[];for(const [s,t] of lines){const m=s==="N"&&t.match(/^(Question \d+\.) (.+)$/);for(const x of m?[m[1],m[2]]:[t]){const h=ah((A.v[s]||A.v.N)+"|"+x);if(!A.h.has(h))return null;out.push(h)}}return out}
+let curA=null;
 function say(lines){ // lines: [[spk,text]]; devuelve una promesa que se resuelve al terminar
+  const cl=clipsFor(lines);if(!cl)return sayTTS(lines);
+  const tok=++speakToken;
+  try{speechSynthesis.cancel()}catch(e){}
+  return new Promise(res=>{let i=0;
+    const next=()=>{if(tok!==speakToken)return;if(i>=cl.length){curA=null;res();return}
+      const a=curA=new Audio("audio/"+cl[i++]+".m4a");
+      a.onended=()=>setTimeout(next,350);
+      a.onerror=()=>{if(tok===speakToken){a.onerror=null;sayTTS(lines).then(res)}};
+      a.play().catch(()=>a.onerror&&a.onerror())};
+    next()});
+}
+function sayTTS(lines){
   const tok=++speakToken;
   return new Promise(res=>{
     if(!("speechSynthesis" in window)){res();return}
@@ -223,7 +240,7 @@ function say(lines){ // lines: [[spk,text]]; devuelve una promesa que se resuelv
   });
 }
 const wait=ms=>new Promise(r=>setTimeout(r,ms));
-function stopAll(){speakToken++;try{speechSynthesis.cancel()}catch(e){}clearInterval(tick)}
+function stopAll(){speakToken++;if(curA){curA.pause();curA=null}try{speechSynthesis.cancel()}catch(e){}clearInterval(tick)}
 
 // --- estado ---
 let X=null,tick=null,deadline=0;

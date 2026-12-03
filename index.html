@@ -253,6 +253,7 @@ kbd{border:1px solid var(--line);border-radius:4px;padding:0 5px;font-size:13px}
   <main class="main"><div class="card" id="card"></div></main>
 </div>
 
+<script src="audio/manifest.js"></script>
 <script src="bank-listening.js"></script>
 <script src="bank-structure.js"></script>
 <script src="bank-written.js"></script>
@@ -608,8 +609,23 @@ if(hasTTS){loadV();speechSynthesis.onvoiceschanged=loadV}
 const MALE=/(alex|daniel|fred|aaron|arthur|david|guy|tom|oliver|rishi|george|ryan|male)/i;
 const FEM=/(samantha|karen|moira|tessa|zira|aria|victoria|allison|ava|susan|serena|jenny|libby|kate|female)/i;
 const pick=(re,skip)=>voices.find(v=>re.test(v.name)&&v!==skip&&/en[-_]US/i.test(v.lang))||voices.find(v=>re.test(v.name)&&v!==skip);
-function stopAudio(){if(hasTTS){try{speechSynthesis.cancel()}catch(e){}}playing=false}
+const ah=s=>{let a=0x811c9dc5,b=0x9e3779b9;for(const c of s){const k=c.codePointAt(0);a=Math.imul(a^k,16777619);b=Math.imul(b^k,0x5bd1e995);b^=b>>>15}return (a>>>0).toString(16).padStart(8,"0")+(b>>>0).toString(16).padStart(8,"0")};
+// audio pregenerado con Kokoro (tools/gen-audio.mjs); null si falta algún clip
+function clipsFor(lines){const A=window.AUDIO;if(!A)return null;const out=[];for(const [s,t] of lines){const m=s==="N"&&t.match(/^(Question \d+\.) (.+)$/);for(const x of m?[m[1],m[2]]:[t]){const h=ah((A.v[s]||A.v.N)+"|"+x);if(!A.h.has(h))return null;out.push(h)}}return out}
+let curA=null,aTok=0;
+function stopAudio(){aTok++;if(curA){curA.pause();curA=null}if(hasTTS){try{speechSynthesis.cancel()}catch(e){}}playing=false}
 function speak(q){
+  const cl=clipsFor([...q.lines,["N",q.q]]);if(!cl)return speakTTS(q);
+  stopAudio();playing=true;const tok=aTok;let i=0;
+  const next=()=>{if(tok!==aTok)return;if(i>=cl.length){curA=null;playing=false;updPlay();return}
+    const a=curA=new Audio("audio/"+cl[i++]+".m4a");
+    a.playbackRate=rate/0.9; // "Normal" (0.9) = velocidad natural de la voz grabada
+    a.onended=()=>setTimeout(next,350);
+    a.onerror=()=>{if(tok===aTok){a.onerror=null;speakTTS(q)}};
+    a.play().catch(()=>a.onerror&&a.onerror())};
+  next();updPlay();
+}
+function speakTTS(q){
   if(!hasTTS)return;
   stopAudio();
   const m=pick(MALE),f=pick(FEM),n=pick(FEM,f)||f||voices[0];

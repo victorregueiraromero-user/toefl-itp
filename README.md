@@ -5,7 +5,7 @@ Práctica del TOEFL ITP por sección (Listening, Structure, Written Expression, 
 **Usar en línea:** https://victorregueiraromero-user.github.io/toefl-itp/
 
 - 344 preguntas originales con el formato del TOEFL ITP (no son preguntas oficiales de ETS).
-- El Listening usa la voz en inglés del navegador (mejor en Chrome o Safari).
+- El Listening usa audio pregenerado con Kokoro-82M, un modelo de voz open source (Apache 2.0). Si falta algún clip, usa la voz del navegador.
 - El progreso y las preguntas marcadas se guardan en el navegador de cada persona.
 - Para usarlo sin internet: descarga el repositorio y abre `index.html`.
 
@@ -31,3 +31,5 @@ Práctica del TOEFL ITP por sección (Listening, Structure, Written Expression, 
 | `exam.html` | Modo examen |
 | `exam1-*.js`, `exam2-*.js` | Exámenes 1 y 2 (140 preguntas exclusivas cada uno) |
 | `teach-listening.js` | Pista y explicación paso a paso del profesor (Listening) |
+| `audio/` | Clips de voz del Listening y `manifest.js` |
+| `tools/gen-audio.mjs` | Genera los clips: `TTS_MODULES=<carpeta con kokoro-js> node tools/gen-audio.mjs` (macOS). Correrlo cada vez que cambie un texto del Listening |

@@ -268,66 +268,66 @@ L("XL20","No wonder",[["M","The new student center is huge."],["W","No wonder it
 
 // ---------- READING: The Dust Bowl ----------
 R("XR1","Idea principal","dustbowl",0,"What does the passage mainly discuss?",1,[
-["The history of wheat farming in the United States","Solo es parte del párrafo 2."],["The causes and consequences of an environmental disaster",""],["Government programs that encouraged settlement of the plains","Los programas restauraron la tierra, no promovieron colonizar."],["The effects of weather on cities in the eastern United States","Detalle del párrafo 1."]],
+["The way farmers plowed up the native grasslands of the plains", "Es la causa (p2), no todo el texto."], ["The causes, effects, and eventual control of an environmental disaster", ""], ["Federal programs that paid farmers to adopt new methods", "Solo es la respuesta del gobierno (p4)."], ["The migration of families from the plains to the West", "Es una consecuencia del p3."]],
 "El texto explica **qué fue, por qué pasó y cómo se resolvió** el Dust Bowl.","La idea principal cubre todos los párrafos; los distractores toman uno solo.","Resume cada párrafo en 3 palabras. ¿Qué opción cubre los cuatro?"),
 R("XR2","Vocabulario","dustbowl",1,"The word \"trigger\" in paragraph 1 is closest in meaning to",2,[
-["result","Es lo contrario: el trigger va antes."],["warning","Un aviso no provoca el desastre."],["cause",""],["feature","No encaja con 'immediate'."]],
+["result", "Es lo contrario: el trigger va ANTES del desastre."], ["sign", "La sequía no anunció el desastre: lo provocó."], ["cause", ""], ["aspect", "Encaja en la oración, pero no expresa que la sequía lo provocara."]],
 "'Drought was the immediate trigger' = la sequía fue la **causa inmediata**; las raíces eran más antiguas.","Sustituye cada opción en la oración y lee el contraste (Although...).","La oración contrasta la causa inmediata con causas más antiguas."),
 R("XR3","Vocabulario (frase)","dustbowl",1,"The phrase \"had its roots in\" in paragraph 1 is closest in meaning to",0,[
-["originated in",""],["was hidden in","No habla de esconder."],["was solved by","El problema no se resolvió con esas decisiones."],["grew stronger because of","Parecido, pero 'roots' = origen."]],
+["originated in", ""], ["was made worse by", "Tentador, pero 'roots' = origen, no algo que lo empeoró."], ["was predicted by", "Nadie predijo el desastre con esas decisiones."], ["was hidden by", "Que pasara desapercibido es otra idea (p2)."]],
 "'Have its roots in' = **tener su origen en**.","Las metáforas (roots = raíces) suelen significar origen.","Raíces = el origen de algo."),
 R("XR4","Detalle","dustbowl",2,"According to paragraph 2, why did farmers plow up the native grassland?",3,[
-["The government paid them to plant trees.","Eso es del párrafo 4."],["The prairie grasses had died in a drought.","No se dice."],["The soil was too wet for grass.","No se dice."],["High wheat prices made farming profitable.",""]],
+["Unusually wet years had made the soil too moist for grass.", "Los años lluviosos atrajeron colonos; no dañaron el pasto."], ["Inexpensive land had attracted large numbers of settlers.", "Es verdad (p2), pero explica por qué llegaron, no por qué araron."], ["The prairie grasses no longer held moisture during dry periods.", "Lo contrario: el pasto retenía la humedad."], ["High wheat prices made planting wheat attractive.", ""]],
 "'Encouraged by high wheat prices' → **precios altos del trigo**.","Busca la palabra clave (plowed) y lee la oración completa.","Encuentra 'plowed' en el párrafo 2 y lee qué los animó."),
 R("XR5","Referencia","dustbowl",2,"The phrase \"this vulnerability\" in paragraph 2 refers to",1,[
-["the farmers' dependence on high prices","Se menciona antes, pero no es la debilidad del suelo."],["the risk that the topsoil would not be held in place",""],["the lack of rain on the plains","Llovía en ese momento."],["the deep roots of the prairie grasses","Eso protegía el suelo."]],
+["the farmers' dependence on high wheat prices", "Se menciona antes, pero no es la debilidad del suelo."], ["the lack of anything to hold the topsoil in place", ""], ["the region's tendency toward long droughts", "Mientras llovía no había sequía."], ["the removal of the prairie grasses", "Tentador: es la CAUSA de la vulnerabilidad, no la vulnerabilidad."]],
 "La oración anterior: 'little remained to anchor the topsoil' → **el suelo sin sujeción**.","Las referencias apuntan casi siempre a la oración inmediatamente anterior.","Lee la oración justo antes de 'this vulnerability'."),
 R("XR6","Inferencia","dustbowl",2,"It can be inferred from paragraph 2 that the years before 1931 were",0,[
-["wetter than usual for the region",""],["too dry for growing wheat","Lo contrario."],["a time of falling wheat prices","Los precios eran altos."],["when most settlers left the plains","Llegaban, no se iban."]],
+["wetter than was typical for the region", ""], ["a period when wheat prices began to fall", "Los precios eran altos."], ["a time when the grasslands were still unplowed", "Ya se araban millones de acres."], ["when dust storms first began to appear", "Las tormentas empezaron en 1931, cuando fallaron las lluvias."]],
 "'Unusually wet years' y 'As long as the rains continued' → **más lluviosos de lo normal**.","Inferencia = algo que el texto implica claramente, no una suposición tuya.","Busca 'unusually wet' y 'the rains continued'."),
 R("XR7","Vocabulario","dustbowl",3,"The word \"futile\" in paragraph 3 is closest in meaning to",3,[
-["careful","Encaja gramaticalmente, pero no el sentido."],["common","No es el significado."],["desperate","Trampa: encaja con la situación, pero futile = inútil."],["unsuccessful",""]],
+["desperate", "Trampa: encaja con la situación, pero futile = inútil."], ["determined", "Describe el esfuerzo, no el resultado."], ["temporary", "Plausible, pero no dice que fracasara."], ["unsuccessful", ""]],
 "El polvo entraba igual: el intento fue **inútil**.","El distractor más peligroso es el que encaja con el tema pero no con la palabra.","¿Lograron mantener el polvo afuera?"),
 R("XR8","Propósito","dustbowl",1,"Why does the author mention Chicago and New York in paragraph 1?",2,[
-["To compare the plains with large cities","No hay comparación."],["To explain where farmers moved","Se fueron al oeste."],["To show how far the dust traveled",""],["To prove that the drought affected the whole country","Habla del polvo, no de la sequía."]],
+["To contrast conditions in cities with those on the farms", "No hay contraste: es un ejemplo de distancia."], ["To identify where families moved after leaving their farms", "Se fueron al oeste, no al este."], ["To illustrate how far the dust storms reached", ""], ["To show that the drought affected the entire country", "Habla del polvo, no de la sequía."]],
 "'As distant as Chicago and New York' = ejemplo de **qué tan lejos llegó el polvo**.","Pregunta de propósito: '¿para qué lo menciona?', no '¿qué dice?'.","¿Qué idea apoya mencionar ciudades tan lejanas?"),
 R("XR9","EXCEPT","dustbowl",4,"Paragraph 4 mentions all of the following as measures used to restore the land EXCEPT",1,[
-["plowing along the contours of the land","Sí se menciona."],["building dams to store rainwater",""],["rotating crops","Sí se menciona."],["planting rows of trees","Sí se menciona."]],
-"Las presas **no aparecen**. Las otras tres sí.","EXCEPT: tacha las que encuentres; la que queda es la respuesta.","Busca cada opción en el párrafo 4 y tacha las que aparecen."),
+["plowing along the natural contours of the land", "Sí se menciona."], ["leaving fields unplowed so the grass could grow back", ""], ["rotating crops", "Sí se menciona."], ["planting long rows of trees", "Sí se menciona."]],
+"Dejar campos sin arar **no aparece**, aunque suena lógico. Las otras tres sí.","EXCEPT: tacha las que encuentres; la que queda es la respuesta.","Busca cada opción en el párrafo 4 y tacha las que aparecen."),
 R("XR10","Organización","dustbowl",0,"Which of the following best describes the organization of the passage?",0,[
-["A problem is described, its causes are explained, and the response to it is discussed.",""],["Several theories are presented and then rejected.","No hay teorías."],["Events are described in reverse chronological order.","Va en orden cronológico normal."],["Two regions of the country are compared.","No hay comparación."]],
+["A disaster is described, its causes are explained, and the response to it is discussed.", ""], ["The causes of a disaster are listed in order of their importance.", "Solo el p2 trata causas, y no las ordena."], ["A disaster is described, and several explanations for it are compared.", "No compara explicaciones: da una."], ["The effects of a disaster on different states are compared.", "Los estados se mencionan, pero no se comparan."]],
 "P1 problema, P2 causas, P3 consecuencias, P4 respuesta: **problema → causas → solución**.","Para organización, resume la función de cada párrafo.","¿Qué hace cada párrafo? Problema, causa, solución..."),
 
 // ---------- READING: Bird navigation ----------
 R("XR11","Idea principal","birdnav",0,"What is the passage mainly about?",3,[
-["Why some birds migrate at night","Solo del párrafo 3."],["Experiments that changed the routes of migrating birds","Los experimentos son ejemplos, no el tema."],["Differences between songbirds and other birds","No se comparan."],["How birds find their way during migration",""]],
+["The ways birds use the Sun and the stars to navigate", "Incompleta: deja fuera el magnetismo."], ["Experiments that changed the direction of caged birds", "Los experimentos son la evidencia, no el tema."], ["The reasons some birds migrate at night", "Detalle del p3."], ["The various mechanisms that help birds navigate during migration", ""]],
 "Todo el texto trata de **cómo se orientan las aves** (Sol, estrellas, magnetismo).","Una opción demasiado específica (un párrafo) no es idea principal.","El último párrafo menciona 'several sources'. ¿Cuál es el tema de todo?"),
 R("XR12","Vocabulario","birdnav",1,"The word \"feats\" in paragraph 1 is closest in meaning to",0,[
-["accomplishments",""],["journeys","Trampa: encaja con migración, pero feats = logros."],["methods","No es el significado."],["habits","No es el significado."]],
+["accomplishments", ""], ["journeys", "Trampa: encaja con migración, pero feats = logros."], ["skills", "Cercana, pero feat es el logro, no la habilidad."], ["patterns", "Encaja en la oración, pero no es el significado."]],
 "'Feats of navigation' = **logros** de navegación.","Cuidado con la opción que encaja con el tema pero no con la palabra.","Feat = algo difícil que alguien logra."),
 R("XR13","Vocabulario","birdnav",2,"The word \"restless\" in paragraph 2 is closest in meaning to",1,[
-["tired","Lo contrario: no pueden descansar."],["unable to stay still",""],["hungry","No es el significado."],["aggressive","No es el significado."]],
+["alert", "Encaja, pero alert = atento, no inquieto."], ["unable to stay still", ""], ["confused", "No se dice que estuvieran desorientados."], ["noisy", "Encaja con aves enjauladas, pero no es el significado."]],
 "Restless = **inquieto**, no puede quedarse quieto (ganas de migrar).","Prefijos y sufijos ayudan: rest + less = sin descanso.","Divide la palabra: rest + less."),
 R("XR14","Detalle","birdnav",2,"According to paragraph 2, what happened when mirrors were used?",2,[
-["The birds stopped trying to migrate.","No se dice."],["The birds flew in circles.","No se dice."],["The birds changed the direction they faced.",""],["The birds used the stars instead.","Eso es otro experimento."]],
+["The birds became confused and stopped orienting themselves.", "Siguieron orientándose, pero hacia otro lado."], ["The birds oriented themselves using the stars instead.", "Eso es otro experimento (p3)."], ["The birds changed the direction they faced.", ""], ["The birds kept facing their original migratory direction.", "Lo contrario: 'shifted their orientation accordingly'."]],
 "'The birds shifted their orientation accordingly' = **cambiaron su dirección**.","Paráfrasis: shifted orientation = changed direction.","Busca 'mirrors' y lee la oración completa."),
 R("XR15","Inferencia","birdnav",2,"It can be inferred from paragraph 2 that a bird using the Sun to navigate",0,[
-["must take the time of day into account",""],["can migrate only in the morning","No se dice."],["needs no other information","Lo contrario: necesita sentido del tiempo."],["always flies toward the Sun","No se dice."]],
+["must adjust for the time of day", ""], ["can navigate only around noon", "No se dice."], ["cannot also use the Earth's magnetic field", "Contradice p4: combinan fuentes."], ["needs to see the Sun itself, not a reflection", "Lo contrario: las aves siguieron el reflejo del espejo."]],
 "El Sol se mueve, así que el ave necesita **sentido del tiempo**.","Las inferencias se apoyan en una frase concreta (internal sense of time).","Lee la última oración del párrafo 2."),
 R("XR16","Referencia","birdnav",3,"The phrase \"that star\" in paragraph 3 refers to",3,[
-["the North Star","Trampa: la referencia es otra estrella."],["the Sun","No se menciona aquí."],["a star near the North Star","No."],["the star around which the artificial sky rotated",""]],
+["the North Star", "Trampa: es la estrella real; aquí la referencia es otra."], ["the brightest star in the planetarium", "No se menciona el brillo."], ["a star near the North Star", "Los buntings normales usan esas estrellas; no es esta."], ["the star around which the artificial sky rotated", ""]],
 "'Rotated around a different star... used that star' → **la estrella del cielo artificial**.","La referencia está en la misma oración, justo antes.","Lee la oración completa: ¿alrededor de qué estrella giraba ese cielo?"),
 R("XR17","Detalle / conclusión","birdnav",3,"What does the experiment with indigo buntings suggest?",1,[
-["Buntings are born knowing where the North Star is.","Lo contrario: no es heredado."],["Young birds learn which part of the sky to use for direction.",""],["Buntings navigate better in artificial light.","No se dice."],["Adult birds teach young birds to recognize stars.","No se habla de adultos."]],
+["Buntings inherit the ability to recognize the North Star.", "Lo contrario: 'not inherited but learned'."], ["Young birds learn which part of the sky to use as a reference.", ""], ["Buntings raised in a planetarium cannot migrate normally.", "No se dice."], ["The star compass becomes less reliable as birds grow older.", "No se dice; solo que se aprende de joven."]],
 "'Not inherited but learned' → **se aprende** de jóvenes.","Busca expresiones de conclusión: suggests, shows, indicates.","Busca 'This finding suggests'."),
 R("XR18","Vocabulario","birdnav",4,"The word \"overcast\" in paragraph 4 is closest in meaning to",2,[
-["cold","No es el significado."],["windy","No es el significado."],["cloudy",""],["dark","Trampa: es de noche, pero overcast = nublado."]],
+["cold", "No es el significado."], ["stormy", "Tentador: puede haber tormenta, pero overcast solo significa nublado."], ["cloudy", ""], ["moonless", "Trampa: explicaría la oscuridad, pero overcast = nublado."]],
 "Overcast = **nublado**: no se ven Sol ni estrellas.","El contexto ayuda: 'neither the Sun nor the stars are visible'.","Lee lo que sigue: ¿por qué no se verían el Sol ni las estrellas?"),
 R("XR19","Propósito","birdnav",4,"Why does the author mention overcast nights in paragraph 4?",0,[
-["To support the idea that birds can navigate without the Sun or stars",""],["To explain why many birds migrate during the day","No se dice."],["To show that bad weather prevents migration","Lo contrario: siguen volando bien."],["To describe the conditions in laboratory studies","El laboratorio es otra parte."]],
+["To support the idea that birds have another way to find direction", ""], ["To explain why many birds prefer to migrate during the day", "No se dice."], ["To show that bad weather can confuse migrating birds", "Lo contrario: siguen volando bien."], ["To point out a weakness in the planetarium studies", "No conecta con el planetario."]],
 "Si vuelan bien sin Sol ni estrellas, **debe haber otro sistema** (magnetismo).","Propósito = qué idea apoya el ejemplo.","¿Qué demuestra que vuelen bien cuando no ven nada?"),
 R("XR20","Opinión del autor","birdnav",4,"Which of the following statements would the author most likely agree with?",3,[
-["The magnetic field is the only reliable guide for birds.","Contradice 'no single mechanism'."],["Scientists fully understand how birds sense magnetism.","Contradice 'still debate'."],["Birds that migrate at night never use the Sun.","El texto no lo afirma."],["Birds probably use different methods in different conditions.",""]],
+["The magnetic field is the most important guide for most birds.", "No se dice cuál es el más importante."], ["Scientists now understand how birds sense magnetism.", "Contradice 'still debate'."], ["Birds that migrate at night rely only on the stars.", "Contradice p4 (noches nubladas)."], ["Birds probably use different methods in different conditions.", ""]],
 "Última oración: combinan fuentes y usan **la más confiable según las condiciones**.","Las opciones con only, never, fully suelen ser incorrectas.","Lee la última oración del texto."),
 ];
 
