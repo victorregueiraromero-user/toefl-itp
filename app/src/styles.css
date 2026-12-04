@@ -48,6 +48,10 @@ body { @apply bg-bg text-ink font-sans m-0 leading-normal antialiased }
   .bub-on { @apply bg-ink border-ink text-bg } /* rellena con lápiz */
   .pen { @apply absolute pointer-events-none overflow-visible fill-none stroke-bad }
   .pen path { stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round }
+
+  /* Palabra que se puede tocar para ver su significado (solo en la práctica) */
+  .lookup .word { @apply cursor-pointer rounded-sm hover:bg-soft hover:underline hover:decoration-dotted hover:decoration-acc hover:underline-offset-[0.2em] }
+  .lookup .word-on { @apply bg-accbg underline decoration-acc underline-offset-[0.2em] }
 }
 
 /* El profesor corrige: el trazo se dibuja una vez. Sin animación, la marca ya está completa. */

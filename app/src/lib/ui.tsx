@@ -2,6 +2,7 @@
 import type {ReactNode} from "react";
 import {SPEAKER} from "./content";
 import type {Line} from "./audio";
+import {Words} from "./words";
 
 export const L4 = "ABCD";
 
@@ -36,10 +37,10 @@ export function Rich({text}: {text: string}) {
 export function Sentence({text, plain}: {text: string; plain?: boolean}) {
   const parts = text.split(/\{([A-D]):([^}]+)\}/g), out: ReactNode[] = [];
   for (let i = 0; i < parts.length; i += 3) {
-    out.push(parts[i]);
+    out.push(<Words key={"t" + i} text={parts[i]} />);
     if (i + 2 < parts.length) out.push(
       <u key={i} className="relative underline decoration-2 underline-offset-4 decoration-mut">
-        {parts[i + 2]}
+        <Words text={parts[i + 2]} />
         {!plain && <i className="absolute left-1/2 top-full -translate-x-1/2 mt-1 text-xs font-semibold not-italic text-acc">{parts[i + 1]}</i>}
       </u>);
   }
@@ -52,7 +53,7 @@ export function PassageView({title, paragraphs, highlight}: {title: string; para
       <h3 className="font-sans text-[0.9375rem] font-bold text-mut mb-2">{title}</h3>
       {paragraphs.map((p, i) => (
         <p key={i} className={`grid grid-cols-[22px_1fr] gap-2 my-2 ${highlight === i + 1 ? "bg-acc/10 rounded-md -mx-2 px-2 py-1" : ""}`}>
-          <span className="font-sans text-[0.8125rem] font-bold text-mut pt-1">{i + 1}</span><span>{p}</span>
+          <span className="font-sans text-[0.8125rem] font-bold text-mut pt-1">{i + 1}</span><span><Words text={p} /></span>
         </p>))}
     </div>);
 }
@@ -60,7 +61,7 @@ export function PassageView({title, paragraphs, highlight}: {title: string; para
 export function Transcript({lines, prompt}: {lines: Line[]; prompt?: string}) {
   return (
     <div className="mt-3 border-l-[3px] border-line pl-4 font-serif text-base leading-relaxed">
-      {lines.map((l, i) => <div key={i}><b className="font-sans text-[0.8125rem] text-mut mr-1.5">{SPEAKER[l.speaker]}</b>{l.text}</div>)}
-      {prompt && <div><b className="font-sans text-[0.8125rem] text-mut mr-1.5">Narrator</b>{prompt}</div>}
+      {lines.map((l, i) => <div key={i}><b className="font-sans text-[0.8125rem] text-mut mr-1.5">{SPEAKER[l.speaker]}</b><Words text={l.text} /></div>)}
+      {prompt && <div><b className="font-sans text-[0.8125rem] text-mut mr-1.5">Narrator</b><Words text={prompt} /></div>}
     </div>);
 }

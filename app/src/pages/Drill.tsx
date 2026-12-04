@@ -2,7 +2,9 @@
 import {useEffect, useRef, useState, type CSSProperties} from "react";
 import {QUESTIONS, PASSAGES, SECTIONS, LEVELS, SEC_NAME, SEC_LETTER, LEVEL_NAME, strategy, optionText, optionNote, segments,
   type DrillQuestion, type Section, type Level} from "../lib/content";
-import {loadDrill, saveDrill, emptyDrill, type DrillProgress} from "../lib/store";
+import {loadDrill, saveDrill, emptyDrill, loadWords, saveWords, type DrillProgress} from "../lib/store";
+import {keyWords, questionText, sentenceWith} from "../lib/vocab";
+import {Words, WordSheet, KeyWords} from "../lib/words";
 import {play, stop} from "../lib/audio";
 import {shuffle} from "../lib/exam";
 import {L4, Rich, Sentence, PassageView, Transcript, Option} from "../lib/ui";
@@ -34,6 +36,9 @@ export default function Drill() {
   const [speed, setSpeed] = useState(1);
   const [playing, setPlaying] = useState(false);
   const [resetArm, setResetArm] = useState(false);
+  const [saved, setSaved] = useState(loadWords);
+  const [sheet, setSheet] = useState<{w: string; form?: string; ctx: string} | null>(null);
+  const wordEl = useRef<HTMLElement | null>(null); // palabra marcada mientras su significado está abierto
   const panel = useRef<HTMLDialogElement>(null);
   const resultRef = useRef<HTMLHeadingElement>(null), optsRef = useRef<HTMLDivElement>(null);
 
@@ -44,7 +49,7 @@ export default function Drill() {
 
   const update = (fn: (p: DrillProgress) => void) => setProg(p => { const n = structuredClone(p); fn(n); saveDrill(n); return n });
   const toggle = <T,>(set: Set<T>, v: T, keepOne = false) => { const n = new Set(set); n.has(v) ? (!keepOne || n.size > 1) && n.delete(v) : n.add(v); return n };
-  const go = (d: number) => { const t = pos + d; if (t < 0 || t > deck.length) return; stop(); setPlaying(false); setShowTx(false); setPos(t); window.scrollTo({top: 0}) };
+  const go = (d: number) => { const t = pos + d; if (t < 0 || t > deck.length) return; closeWord(); stop(); setPlaying(false); setShowTx(false); setPos(t); window.scrollTo({top: 0}) };
 
   const card = deck[pos], q = card?.q, st = q ? answers[q.id] : undefined, done = !!st?.done;
   const right = card ? card.p.indexOf(q!.answer) : -1;
@@ -65,6 +70,24 @@ export default function Drill() {
     if (playing) { stop(); setPlaying(false); return }
     setPlaying(true);
     play([...q.lines, {speaker: "N", text: q.prompt}], speed).then(() => setPlaying(false));
+  }
+  // La oración de la pregunta donde aparece la palabra se guarda con ella como ejemplo
+  function openWord(w: string, form: string, el?: HTMLElement) {
+    wordEl.current?.classList.remove("word-on"); el?.classList.add("word-on"); wordEl.current = el ?? null;
+    const texts = [...questionText(q!, true), ...(q!.section === "reading" ? PASSAGES.get(q!.passage)!.paragraphs : [])];
+    const f = form.toLowerCase();
+    setSheet({w, form, ctx: sentenceWith(texts.find(t => t.toLowerCase().includes(f)) ?? form, form)});
+  }
+  // si el panel tapa la palabra tocada, la página sube lo justo para dejarla a la vista
+  useEffect(() => {
+    const el = wordEl.current, box = document.querySelector("[aria-labelledby=ws-title] > div");
+    if (!el || !box) return;
+    const over = el.getBoundingClientRect().bottom - (innerHeight - box.getBoundingClientRect().height - 24);
+    if (over > 0) scrollBy({top: over});
+  }, [sheet]);
+  function closeWord() { wordEl.current?.classList.remove("word-on"); wordEl.current = null; setSheet(null) }
+  function toggleSave(w: string, ctx: string) {
+    setSaved(s => { const n = {...s}; if (n[w]) delete n[w]; else n[w] = {ctx, box: 1, due: Date.now()}; saveWords(n); return n });
   }
   function retry() {
     setAnswers(a => { const n = {...a}; delete n[q!.id]; return n });
@@ -144,7 +167,10 @@ export default function Drill() {
         </div>
       </dialog>
 
-      <main style={q ? secColor(q.section) : undefined} className={col}>
+      <main style={q ? secColor(q.section) : undefined} className={`lookup ${col}`} onClick={e => {
+        const el = (e.target as Element).closest<HTMLElement>(".word");
+        if (el && q) openWord(el.dataset.w!, el.textContent!, el);
+      }}>
         <p role="status" className="sr-only">{done ? (st!.ok ? "Correcto" : "Incorrecto. La respuesta es " + L4[right]) : ""}</p>
         {!deck.length ? (
           <div className="py-10 grid gap-3 justify-items-start">
@@ -200,12 +226,19 @@ export default function Drill() {
                 {q.section === "written" ? (
                   <><p className="text-sm text-mut">Identifica la palabra o frase subrayada que es INCORRECTA.</p>
                     <p className="font-serif text-q leading-[2.4] my-3"><Sentence text={q.sentence} /></p></>
-                ) : <p className="font-serif text-q font-medium my-3">{q.section === "listening" && "Q: "}{q.prompt}</p>}
+                ) : <p className="font-serif text-q font-medium my-3">{q.section === "listening" && "Q: "}<Words text={q.prompt} /></p>}
 
                 {!done && q.hint && <p className="border-l-2 border-acc bg-accbg rounded-r-lg text-[0.9375rem] px-4 py-3 my-4"><b>Pista del profesor:</b> <Rich text={q.hint} /></p>}
                 {(() => { const s = strategy(q); return s && (
                   <details className="my-3 text-[0.9375rem]"><summary className="cursor-pointer text-mut">Método para preguntas de {s.t}</summary>
                     <ol className="list-decimal pl-6 mt-2 grid gap-1">{s.s.map((x, i) => <li key={i}><Rich text={x} /></li>)}</ol></details>) })()}
+
+                {!done && (() => { const kw = keyWords(q); return (
+                  <details className="my-3 text-[0.9375rem]">
+                    <summary className="cursor-pointer text-mut">Palabras de esta pregunta{kw.length ? ` (${kw.length})` : ""}</summary>
+                    <p className="text-mut my-2">También puedes tocar cualquier palabra del texto para ver qué significa.</p>
+                    {kw.length > 0 && <KeyWords words={kw} saved={w => !!saved[w]} onOpen={w => openWord(w, w)} />}
+                  </details>) })()}
 
                 <div ref={optsRef} className="grid gap-1 my-5 -mx-3">
                   {card.p.map((oi, d) => {
@@ -239,6 +272,9 @@ export default function Drill() {
                           <li key={d} className="grid grid-cols-[1.5rem_1fr] gap-2"><b className="text-acc">{L4[d]}</b>
                             <span><b>{optionText(q, oi)}</b> <em className="text-mut">{d === right ? (q.section === "written" ? "Aquí está el error." : "Correcta.") : optionNote(q, oi)}</em></span></li>))}
                       </ul>
+                      {(() => { const kw = keyWords(q); return kw.length > 0 && (
+                        <div className="my-4"><b>Palabras de esta pregunta</b>
+                          <div className="mt-1"><KeyWords words={kw} saved={w => !!saved[w]} onOpen={w => openWord(w, w)} /></div></div>) })()}
                       <p className="text-[0.9375rem]"><b>Trampa del examen:</b> {q.trap}</p>
                     </section>
                     <div className="flex flex-wrap items-center gap-3 mt-6">
@@ -250,6 +286,8 @@ export default function Drill() {
               </div>
             </div>
           </>)}
+        {sheet && <div className="h-72" />}
       </main>
+      {sheet && <WordSheet word={sheet.w} form={sheet.form} saved={!!saved[sheet.w]} onSave={() => toggleSave(sheet.w, sheet.ctx)} onClose={closeWord} />}
     </div>);
 }

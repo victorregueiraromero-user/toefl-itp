@@ -14,3 +14,9 @@ export const saveDrill = (s: DrillProgress) => write(DRILL, s);
 
 export const loadExams = (): ExamRecord[] => read<ExamRecord[]>(EXAM) || [];
 export const addExam = (r: ExamRecord) => write(EXAM, [...loadExams(), r].slice(-30));
+
+// Palabras guardadas para repasar. box: caja de repaso (1 a 5), due: cuándo toca verla otra vez (ms).
+export type SavedWord = {ctx: string; box: number; due: number};
+const WORDS = "toeflitp-words-v1";
+export const loadWords = (): Record<string, SavedWord> => read<Record<string, SavedWord>>(WORDS) || {};
+export const saveWords = (w: Record<string, SavedWord>) => write(WORDS, w);

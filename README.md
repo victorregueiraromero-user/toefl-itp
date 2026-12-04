@@ -9,6 +9,12 @@ Práctica del TOEFL ITP por sección (Listening, Structure, Written Expression, 
 - El progreso y las preguntas marcadas se guardan en el navegador de cada persona.
 - Para usarlo en tu computador: `npm install`, `npm run build` y `npx vite preview` (abre la app armada en `_site/`).
 
+## Palabras
+
+En la Práctica se puede tocar cualquier palabra en inglés (enunciado, conversación, lectura u oración) para ver qué significa, escucharla y guardarla. Cada pregunta muestra además sus palabras clave y frases hechas ("I wish I could", "a piece of cake") con su traducción. La pestaña **Mis palabras** busca en el diccionario y repasa las palabras guardadas como tarjetas: las que sabías vuelven en 1, 3, 7 y 16 días; las que no, vuelven en el mismo repaso.
+
+El diccionario está en `content/vocab.json`: cada palabra con su categoría, su significado en español y sus otras formas (`go`: goes, going; `went` aparte). Las entradas marcadas como básicas (`"b": 1`) no se proponen como palabras clave. `npm test` revisa que toda palabra en inglés de la Práctica esté en el diccionario: si agregas una pregunta con palabras nuevas, agrégalas ahí.
+
 ## Modo examen
 
 La pestaña **Modo examen** simula el TOEFL ITP con preguntas que no están en el drill: audio una sola vez, cronómetro por sección, sin pistas, y al final un puntaje estimado con la revisión del profesor. Tiene tres modos: 15 minutos, 45 minutos y completo (formato real: 50 + 40 + 50 preguntas), con dos versiones del examen completo. Incluye una tabla de cuánto vale cada acierto y cuántos necesitas para 450 (aproximación, no la tabla oficial de ETS).
@@ -46,7 +52,8 @@ La pestaña **Modo examen** simula el TOEFL ITP con preguntas que no están en e
 - cada pregunta de Reading apunte a un texto y párrafo que existen;
 - los exámenes tengan el formato real del TOEFL ITP;
 - cada línea del Listening tenga su audio;
-- el JSON esté al día con los `.js`.
+- el JSON esté al día con los `.js`;
+- cada palabra en inglés de la Práctica tenga significado en `content/vocab.json`.
 
 ## Publicación automática (CI/CD)
 
